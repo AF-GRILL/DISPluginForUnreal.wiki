@@ -14,20 +14,20 @@ class ADISGameManager
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  ADISGameManager()` | 
-`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct_fentitystatepdu)` entitystatepduin)` | Delegates the given Entity State PDU to the appropriate DIS Entity actor.
-`public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct_fentitystateupdatepdu)` entitystateupdatepduin)` | Delegates the given Entity State Update PDU to the appropriate DIS Entity actor.
-`public void HandleFirePDU(`[`FFirePDU`](#struct_ffirepdu)` firepduin)` | Delegates the given Fire PDU to the appropriate DIS Entity actor.
-`public void HandleDetonationPDU(`[`FDetonationPDU`](#struct_fdetonationpdu)` detonationpduin)` | Delegates the given Detonation PDU to the appropriate DIS Entity actor.
-`public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct_fremoveentitypdu)` removeentitypduin)` | Delegates the given Remove Entity PDU to the appropriate DIS Entity actor.
-`public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct_fstopfreezepdu)` stopfreezepduin)` | Delegates the given Stop/Freeze PDU to the appropriate DIS Entity actor.
-`public void HandleStartResumePDU(`[`FStartResumePDU`](#struct_fstartresumepdu)` startresumepduin)` | Delegates the given Start/Resume PDU to the appropriate DIS Entity actor.
-`public void AddDISEntityToMap(`[`FEntityID`](#struct_fentityid)` entityidtoadd,aactor * entitytoadd)` | Adds a new entry to the DIS Entity map.
-`public bool RemoveDISEntityFromMap(`[`FEntityID`](#struct_fentityid)` entityidtoremove)` | Removes the entry correlating to the given Entity ID from the DIS Entity map.
+`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct-fentitystatepdu)` entitystatepduin)` | Delegates the given Entity State PDU to the appropriate DIS Entity actor.
+`public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct-fentitystateupdatepdu)` entitystateupdatepduin)` | Delegates the given Entity State Update PDU to the appropriate DIS Entity actor.
+`public void HandleFirePDU(`[`FFirePDU`](#struct-ffirepdu)` firepduin)` | Delegates the given Fire PDU to the appropriate DIS Entity actor.
+`public void HandleDetonationPDU(`[`FDetonationPDU`](#struct-fdetonationpdu)` detonationpduin)` | Delegates the given Detonation PDU to the appropriate DIS Entity actor.
+`public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct-fremoveentitypdu)` removeentitypduin)` | Delegates the given Remove Entity PDU to the appropriate DIS Entity actor.
+`public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct-fstopfreezepdu)` stopfreezepduin)` | Delegates the given Stop/Freeze PDU to the appropriate DIS Entity actor.
+`public void HandleStartResumePDU(`[`FStartResumePDU`](#struct-fstartresumepdu)` startresumepduin)` | Delegates the given Start/Resume PDU to the appropriate DIS Entity actor.
+`public void AddDISEntityToMap(`[`FEntityID`](#struct-fentityid)` entityidtoadd,aactor * entitytoadd)` | Adds a new entry to the DIS Entity map.
+`public bool RemoveDISEntityFromMap(`[`FEntityID`](#struct-fentityid)` entityidtoremove)` | Removes the entry correlating to the given Entity ID from the DIS Entity map.
 `public  UPROPERTY(BlueprintReadWrite,EditAnywhere,Category,Meta)` | 
-`protected TMap< `[`FEntityType`](#struct_fentitytype)`, TSoftClassPtr< AActor > > DISClassMappings` | The mapping between DIS Enumerations and corresponding entity classes.
-`protected std::map< `[`FEntityType`](#struct_fentitytype)`, TSoftClassPtr< AActor > > RawDISClassMappings` | 
-`protected TMap< `[`FEntityID`](#struct_fentityid)`, AActor * > DISActorMappings` | The mapping between DIS Entity IDs and corresponding entity actors.
-`protected std::map< `[`FEntityID`](#struct_fentityid)`, AActor * > RawDISActorMappings` | 
+`protected TMap< `[`FEntityType`](#struct-fentitytype)`, TSoftClassPtr< AActor > > DISClassMappings` | The mapping between DIS Enumerations and corresponding entity classes.
+`protected std::map< `[`FEntityType`](#struct-fentitytype)`, TSoftClassPtr< AActor > > RawDISClassMappings` | 
+`protected TMap< `[`FEntityID`](#struct-fentityid)`, AActor * > DISActorMappings` | The mapping between DIS Entity IDs and corresponding entity actors.
+`protected std::map< `[`FEntityID`](#struct-fentityid)`, AActor * > RawDISActorMappings` | 
 `protected bool AutoConnectReceiveAddresses` | 
 `protected bool AutoConnectSendAddresses` | 
 `protected virtual void BeginPlay()` | 
@@ -47,56 +47,56 @@ class ADISGameManager
 
 
 
-### `public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct_fentitystatepdu)` entitystatepduin)` 
+### `public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct-fentitystatepdu)` entitystatepduin)` 
 
 Delegates the given Entity State PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `EntityStatePDUIn` - The Entity State PDU to pass to the appropriate entity.
 
-### `public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct_fentitystateupdatepdu)` entitystateupdatepduin)` 
+### `public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct-fentitystateupdatepdu)` entitystateupdatepduin)` 
 
 Delegates the given Entity State Update PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `EntityStateUpdatePDUIn` - The Entity State Update PDU to pass to the appropriate entity.
 
-### `public void HandleFirePDU(`[`FFirePDU`](#struct_ffirepdu)` firepduin)` 
+### `public void HandleFirePDU(`[`FFirePDU`](#struct-ffirepdu)` firepduin)` 
 
 Delegates the given Fire PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `FirePDUIn` - The Fire PDU to pass to the appropriate entity.
 
-### `public void HandleDetonationPDU(`[`FDetonationPDU`](#struct_fdetonationpdu)` detonationpduin)` 
+### `public void HandleDetonationPDU(`[`FDetonationPDU`](#struct-fdetonationpdu)` detonationpduin)` 
 
 Delegates the given Detonation PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `DetonationPDUIn` - The Detonation PDU to pass to the appropriate entity.
 
-### `public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct_fremoveentitypdu)` removeentitypduin)` 
+### `public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct-fremoveentitypdu)` removeentitypduin)` 
 
 Delegates the given Remove Entity PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `RemoveEntityPDUIn` - The Remove Entity PDU to pass to the appropriate entity.
 
-### `public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct_fstopfreezepdu)` stopfreezepduin)` 
+### `public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct-fstopfreezepdu)` stopfreezepduin)` 
 
 Delegates the given Stop/Freeze PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `StopFreezePDUIn` - The Stop/Freeze PDU to pass to the appropriate entity.
 
-### `public void HandleStartResumePDU(`[`FStartResumePDU`](#struct_fstartresumepdu)` startresumepduin)` 
+### `public void HandleStartResumePDU(`[`FStartResumePDU`](#struct-fstartresumepdu)` startresumepduin)` 
 
 Delegates the given Start/Resume PDU to the appropriate DIS Entity actor.
 
 #### Parameters
 * `StartResumePDUIn` - The Start/Resume PDU to pass to the appropriate entity.
 
-### `public void AddDISEntityToMap(`[`FEntityID`](#struct_fentityid)` entityidtoadd,aactor * entitytoadd)` 
+### `public void AddDISEntityToMap(`[`FEntityID`](#struct-fentityid)` entityidtoadd,aactor * entitytoadd)` 
 
 Adds a new entry to the DIS Entity map.
 
@@ -106,7 +106,7 @@ Adds a new entry to the DIS Entity map.
 
 * `EntityToAdd` - The entity to add to the entity map.
 
-### `public bool RemoveDISEntityFromMap(`[`FEntityID`](#struct_fentityid)` entityidtoremove)` 
+### `public bool RemoveDISEntityFromMap(`[`FEntityID`](#struct-fentityid)` entityidtoremove)` 
 
 Removes the entry correlating to the given Entity ID from the DIS Entity map.
 
@@ -120,25 +120,25 @@ Returns whether or not an entry was removed.
 
 
 
-### `protected TMap< `[`FEntityType`](#struct_fentitytype)`, TSoftClassPtr< AActor > > DISClassMappings` 
+### `protected TMap< `[`FEntityType`](#struct-fentitytype)`, TSoftClassPtr< AActor > > DISClassMappings` 
 
 The mapping between DIS Enumerations and corresponding entity classes.
 
 
 
-### `protected std::map< `[`FEntityType`](#struct_fentitytype)`, TSoftClassPtr< AActor > > RawDISClassMappings` 
+### `protected std::map< `[`FEntityType`](#struct-fentitytype)`, TSoftClassPtr< AActor > > RawDISClassMappings` 
 
 
 
 
 
-### `protected TMap< `[`FEntityID`](#struct_fentityid)`, AActor * > DISActorMappings` 
+### `protected TMap< `[`FEntityID`](#struct-fentityid)`, AActor * > DISActorMappings` 
 
 The mapping between DIS Entity IDs and corresponding entity actors.
 
 
 
-### `protected std::map< `[`FEntityID`](#struct_fentityid)`, AActor * > RawDISActorMappings` 
+### `protected std::map< `[`FEntityID`](#struct-fentityid)`, AActor * > RawDISActorMappings` 
 
 
 
@@ -339,11 +339,11 @@ Interface used to enforce implementation of DISActors to retreive their DISCompo
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`UDISComponent`](#classUDISComponent)` * GetActorDISComponent()` | 
+`public `[`UDISComponent`](#class-udiscomponent)` * getactordiscomponent()` | 
 
 ## Members
 
-### `public `[`UDISComponent`](#classUDISComponent)` * GetActorDISComponent()` 
+### `public `[`UDISComponent`](#class-udiscomponent)` * getactordiscomponent()` 
 
 
 
@@ -382,11 +382,11 @@ class UDISClassEnumMappings
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public TArray< `[`FDISClassEnumStruct`](#struct_fdisclassenumstruct)` > DISClassEnumArray` | 
+`public TArray< `[`FDISClassEnumStruct`](#struct-fdisclassenumstruct)` > DISClassEnumArray` | 
 
 ## Members
 
-### `public TArray< `[`FDISClassEnumStruct`](#struct_fdisclassenumstruct)` > DISClassEnumArray` 
+### `public TArray< `[`FDISClassEnumStruct`](#struct-fdisclassenumstruct)` > DISClassEnumArray` 
 
 
 
@@ -420,13 +420,13 @@ Currently should be used in conjunction with the DISEntity_Base actor to get ful
 `public FReceivedStopFreezePDU OnReceivedStopFreezePDU` | Called after a Stop/Freeze PDU is received by the component.
 `public FReceivedStartResumePDU OnReceivedStartResumePDU` | Called after a Start/Resume PDU is received by the component.
 `public FGroundClampingUpdate OnGroundClampingUpdate` | Called after Ground Clamping is performed by the component.
-`public `[`FEntityStatePDU`](#struct_fentitystatepdu)` MostRecentEntityStatePDU` | The most recent Entity State PDU that has been received.
-`public `[`FEntityStatePDU`](#struct_fentitystatepdu)` MostRecentDeadReckonedEntityStatePDU` | The most recent Dead Reckoned Entity State PDU that has been calculated.
+`public `[`FEntityStatePDU`](#struct-fentitystatepdu)` MostRecentEntityStatePDU` | The most recent Entity State PDU that has been received.
+`public `[`FEntityStatePDU`](#struct-fentitystatepdu)` MostRecentDeadReckonedEntityStatePDU` | The most recent Dead Reckoned Entity State PDU that has been calculated.
 `public FDateTime LatestEntityStatePDUTimestamp` | The timestamp that the most recent Entity State PDU was received at by the DISComponent.
 `public bool SpawnedFromNetwork` | Whether or not the associated entity was spawned by the network or not.
 `public float DISTimeoutSeconds` | The time to live for the entity.
-`public `[`FEntityType`](#struct_fentitytype)` EntityType` | The Entity Type of the associated entity.
-`public `[`FEntityID`](#struct_fentityid)` EntityID` | The Entity ID of the associated entity.
+`public `[`FEntityType`](#struct-fentitytype)` EntityType` | The Entity Type of the associated entity.
+`public `[`FEntityID`](#struct-fentityid)` EntityID` | The Entity ID of the associated entity.
 `public EForceID EntityForceID` | The Force ID of the associated entity.
 `public FString EntityMarking` | The Entity Marking of the associated entity.
 `public EDISCullingMode DISCullingMode` | Determines what all DIS info should be culled.
@@ -438,13 +438,13 @@ Currently should be used in conjunction with the DISEntity_Base actor to get ful
 `public TEnumAsByte< ETraceTypeQuery > GoundClampingCollisionChannel` | The collision channel to use for ground clamping.
 `public  UDISComponent()` | 
 `public virtual void TickComponent(float DeltaTime,ELevelTick TickType,FActorComponentTickFunction * ThisTickFunction)` | 
-`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct_fentitystatepdu)` newentitystatepdu)` | 
-`public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct_fentitystateupdatepdu)` newentitystateupdatepdu)` | 
-`public void HandleFirePDU(`[`FFirePDU`](#struct_ffirepdu)` firepduin)` | 
-`public void HandleDetonationPDU(`[`FDetonationPDU`](#struct_fdetonationpdu)` detonationpduin)` | 
-`public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct_fremoveentitypdu)` removeentitypduin)` | 
-`public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct_fstopfreezepdu)` stopfreezepduin)` | 
-`public void HandleStartResumePDU(`[`FStartResumePDU`](#struct_fstartresumepdu)` startresumepduin)` | 
+`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct-fentitystatepdu)` newentitystatepdu)` | 
+`public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct-fentitystateupdatepdu)` newentitystateupdatepdu)` | 
+`public void HandleFirePDU(`[`FFirePDU`](#struct-ffirepdu)` firepduin)` | 
+`public void HandleDetonationPDU(`[`FDetonationPDU`](#struct-fdetonationpdu)` detonationpduin)` | 
+`public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct-fremoveentitypdu)` removeentitypduin)` | 
+`public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct-fstopfreezepdu)` stopfreezepduin)` | 
+`public void HandleStartResumePDU(`[`FStartResumePDU`](#struct-fstartresumepdu)` startresumepduin)` | 
 `public void DoDeadReckoning(float DeltaTime)` | 
 `public void GroundClamping()` | Clamps an entity to the ground.
 `protected virtual void BeginPlay()` | 
@@ -507,13 +507,13 @@ Passes ground clamp transforms (if clamping multiple points) as a parameter.
 
 NOTE: Gets called after receiving Entity State PDUs or finishing Dead Reckoning Updates if Ground Clamping is enabled on the DISComponent. Respective Entity State and Dead Reckoning events are called first. Implementing Ground Clamping location updates on top of these event may cause jitter in actor location.
 
-### `public `[`FEntityStatePDU`](#struct_fentitystatepdu)` MostRecentEntityStatePDU` 
+### `public `[`FEntityStatePDU`](#struct-fentitystatepdu)` MostRecentEntityStatePDU` 
 
 The most recent Entity State PDU that has been received.
 
 
 
-### `public `[`FEntityStatePDU`](#struct_fentitystatepdu)` MostRecentDeadReckonedEntityStatePDU` 
+### `public `[`FEntityStatePDU`](#struct-fentitystatepdu)` MostRecentDeadReckonedEntityStatePDU` 
 
 The most recent Dead Reckoned Entity State PDU that has been calculated.
 
@@ -537,13 +537,13 @@ The time to live for the entity.
 
 Gets reset every time a new Entity State PDU is received by the sim.
 
-### `public `[`FEntityType`](#struct_fentitytype)` EntityType` 
+### `public `[`FEntityType`](#struct-fentitytype)` EntityType` 
 
 The Entity Type of the associated entity.
 
 Specifies the kind of entity, the country of design, the domain, the specific identification of the entity, and any extra information necessary for describing the entity.
 
-### `public `[`FEntityID`](#struct_fentityid)` EntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` EntityID` 
 
 The Entity ID of the associated entity.
 
@@ -615,43 +615,43 @@ The collision channel to use for ground clamping.
 
 
 
-### `public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct_fentitystatepdu)` newentitystatepdu)` 
+### `public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct-fentitystatepdu)` newentitystatepdu)` 
 
 
 
 
 
-### `public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct_fentitystateupdatepdu)` newentitystateupdatepdu)` 
+### `public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#struct-fentitystateupdatepdu)` newentitystateupdatepdu)` 
 
 
 
 
 
-### `public void HandleFirePDU(`[`FFirePDU`](#struct_ffirepdu)` firepduin)` 
+### `public void HandleFirePDU(`[`FFirePDU`](#struct-ffirepdu)` firepduin)` 
 
 
 
 
 
-### `public void HandleDetonationPDU(`[`FDetonationPDU`](#struct_fdetonationpdu)` detonationpduin)` 
+### `public void HandleDetonationPDU(`[`FDetonationPDU`](#struct-fdetonationpdu)` detonationpduin)` 
 
 
 
 
 
-### `public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct_fremoveentitypdu)` removeentitypduin)` 
+### `public void HandleRemoveEntityPDU(`[`FRemoveEntityPDU`](#struct-fremoveentitypdu)` removeentitypduin)` 
 
 
 
 
 
-### `public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct_fstopfreezepdu)` stopfreezepduin)` 
+### `public void HandleStopFreezePDU(`[`FStopFreezePDU`](#struct-fstopfreezepdu)` stopfreezepduin)` 
 
 
 
 
 
-### `public void HandleStartResumePDU(`[`FStartResumePDU`](#struct_fstartresumepdu)` startresumepduin)` 
+### `public void HandleStartResumePDU(`[`FStartResumePDU`](#struct-fstartresumepdu)` startresumepduin)` 
 
 
 
@@ -933,9 +933,9 @@ Handles UDP network communications.
 `public FUDPSendSocketStateSignature OnSendSocketClosed` | Called after a send UDP socket has been closed.
 `public virtual void Initialize(FSubsystemCollectionBase & Collection)` | 
 `public virtual void Deinitialize()` | 
-`public bool OpenReceiveSocket(`[`FReceiveSocketSettings`](#struct_freceivesocketsettings)` socketsettings,int32 & receivesocketid,const fstring & iptolistenon,const int32 porttolistenon)` | Opens a new UDP receive socket at the given IP address and port.
+`public bool OpenReceiveSocket(`[`FReceiveSocketSettings`](#struct-freceivesocketsettings)` socketsettings,int32 & receivesocketid,const fstring & iptolistenon,const int32 porttolistenon)` | Opens a new UDP receive socket at the given IP address and port.
 `public bool CloseReceiveSocket(int32 ReceiveSocketIdToClose)` | Closes the opened receive socket.
-`public bool OpenSendSocket(`[`FSendSocketSettings`](#struct_fsendsocketsettings)` socketsettings,int32 & sendsocketid,const fstring & iptosendon,const int32 porttosendon)` | Opens a new UDP send socket at the given IP address and port.
+`public bool OpenSendSocket(`[`FSendSocketSettings`](#struct-fsendsocketsettings)` socketsettings,int32 & sendsocketid,const fstring & iptosendon,const int32 porttosendon)` | Opens a new UDP send socket at the given IP address and port.
 `public bool CloseSendSocket(int32 SendSocketIdToClose)` | Closes the opened send socket.
 `public bool EmitBytes(const TArray< uint8 > & Bytes)` | Sends bytes over the opened send socket.
 `public bool CloseAllReceiveSockets()` | Closes all opened receive sockets.
@@ -945,7 +945,7 @@ Handles UDP network communications.
 `public bool AnyConnectedSockets()` | Checks whether there are any connected receive or send sockets.
 `protected ISocketSubsystem * SocketSubsystem` | 
 `protected TMap< int32, FSocket * > AllSendSockets` | 
-`protected TMap< int32, `[`FReceiveSocketMapValue`](#struct_freceivesocketmapvalue)` > AllReceiveSockets` | 
+`protected TMap< int32, `[`FReceiveSocketMapValue`](#struct-freceivesocketmapvalue)` > AllReceiveSockets` | 
 
 ## Members
 
@@ -991,7 +991,7 @@ Passes the bound IP and port as a parameter.
 
 
 
-### `public bool OpenReceiveSocket(`[`FReceiveSocketSettings`](#struct_freceivesocketsettings)` socketsettings,int32 & receivesocketid,const fstring & iptolistenon,const int32 porttolistenon)` 
+### `public bool OpenReceiveSocket(`[`FReceiveSocketSettings`](#struct-freceivesocketsettings)` socketsettings,int32 & receivesocketid,const fstring & iptolistenon,const int32 porttolistenon)` 
 
 Opens a new UDP receive socket at the given IP address and port.
 
@@ -1016,7 +1016,7 @@ Returns whether or not the receive socket was closed successfully. If none are o
 #### Parameters
 * `ReceiveSocketIdToClose` - The ID of the receive socket to close.
 
-### `public bool OpenSendSocket(`[`FSendSocketSettings`](#struct_fsendsocketsettings)` socketsettings,int32 & sendsocketid,const fstring & iptosendon,const int32 porttosendon)` 
+### `public bool OpenSendSocket(`[`FSendSocketSettings`](#struct-fsendsocketsettings)` socketsettings,int32 & sendsocketid,const fstring & iptosendon,const int32 porttosendon)` 
 
 Opens a new UDP send socket at the given IP address and port.
 
@@ -1091,7 +1091,7 @@ Returns a boolean containing whether or not any sockets are connected.
 
 
 
-### `protected TMap< int32, `[`FReceiveSocketMapValue`](#struct_freceivesocketmapvalue)` > AllReceiveSockets` 
+### `protected TMap< int32, `[`FReceiveSocketMapValue`](#struct-freceivesocketmapvalue)` > AllReceiveSockets` 
 
 
 
@@ -1171,7 +1171,7 @@ The parameter value as defined by the ParameterType variable.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityType`](#struct_fentitytype)` EntityType` | The type of the entity.
+`public `[`FEntityType`](#struct-fentitytype)` EntityType` | The type of the entity.
 `public int32 Warhead` | The type of warhead (0-65,535)
 `public int32 Fuse` | The type of fuse (0-65,535)
 `public int32 Quantity` | The number of bursts represented (0-65,535)
@@ -1181,7 +1181,7 @@ The parameter value as defined by the ParameterType variable.
 
 ## Members
 
-### `public `[`FEntityType`](#struct_fentitytype)` EntityType` 
+### `public `[`FEntityType`](#struct-fentitytype)` EntityType` 
 
 The type of the entity.
 
@@ -1336,16 +1336,16 @@ struct FDetonationPDU
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityID`](#struct_fentityid)` MunitionEntityID` | The ID of the munition or expendable entity.
-`public `[`FEventID`](#struct_feventid)` EventID` | The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.
+`public `[`FEntityID`](#struct-fentityid)` MunitionEntityID` | The ID of the munition or expendable entity.
+`public `[`FEventID`](#struct-feventid)` EventID` | The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.
 `public FVector Velocity` | The velocity of the munition immediately before detonation/impact, the velocity of a non-munition entity immediately before exploding, or the velocity of an expendable immediately before a chaff burst or ignition of a flare.
 `public TArray< double > LocationDouble` | The location of the detonation in world coordinates.
 `public FVector Location` | The location of the detonation in world coordinates.
-`public `[`FBurstDescriptor`](#struct_fburstdescriptor)` BurstDescriptor` | Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
+`public `[`FBurstDescriptor`](#struct-fburstdescriptor)` BurstDescriptor` | Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
 `public FVector LocationInEntityCoords` | The location of the munition detonation, the expendaable detonation, or the non-munition explosion in the entity coordinate system (right-hand system)
 `public EDetonationResult DetonationResult` | The result of the detonation as denoted in SISO-REF-010-2015 UID 62.
 `public int32 Pad` | Unused padding.
-`public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
+`public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
 `public inline  FDetonationPDU()` | 
 `public inline virtual  ~FDetonationPDU()` | 
 `public inline void SetupFromOpenDIS(DIS::DetonationPdu * DetonationPDUIn)` | 
@@ -1354,13 +1354,13 @@ struct FDetonationPDU
 
 ## Members
 
-### `public `[`FEntityID`](#struct_fentityid)` MunitionEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` MunitionEntityID` 
 
 The ID of the munition or expendable entity.
 
 
 
-### `public `[`FEventID`](#struct_feventid)` EventID` 
+### `public `[`FEventID`](#struct-feventid)` EventID` 
 
 The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.
 
@@ -1384,7 +1384,7 @@ The location of the detonation in world coordinates.
 
 
 
-### `public `[`FBurstDescriptor`](#struct_fburstdescriptor)` BurstDescriptor` 
+### `public `[`FBurstDescriptor`](#struct-fburstdescriptor)` BurstDescriptor` 
 
 Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
 
@@ -1408,7 +1408,7 @@ Unused padding.
 
 
 
-### `public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` 
+### `public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` 
 
 A set of parameter values for each variable parameter record that is included.
 
@@ -1457,7 +1457,7 @@ Struct used to map an Unreal actor to one or more DIS enumerations.
 --------------------------------|---------------------------------------------
 `public FString FriendlyName` | 
 `public TSoftClassPtr< AActor > DISEntity` | 
-`public TArray< `[`FEntityType`](#struct_fentitytype)` > AssociatedDISEnumerations` | 
+`public TArray< `[`FEntityType`](#struct-fentitytype)` > AssociatedDISEnumerations` | 
 
 ## Members
 
@@ -1473,7 +1473,7 @@ Struct used to map an Unreal actor to one or more DIS enumerations.
 
 
 
-### `public TArray< `[`FEntityType`](#struct_fentitytype)` > AssociatedDISEnumerations` 
+### `public TArray< `[`FEntityType`](#struct-fentitytype)` > AssociatedDISEnumerations` 
 
 
 
@@ -1642,12 +1642,12 @@ Stores the vectors pointing to the East, North, and Up directions respectively.
 `public int32 Entity` | 
 `public inline  FEntityID()` | 
 `public inline  FEntityID(DIS::EntityID EntityID)` | 
-`public inline bool operator==(const `[`FEntityID`](#struct_fentityid)` other) const` | 
-`public inline bool operator!=(const `[`FEntityID`](#struct_fentityid)` other) const` | 
-`public inline bool operator<(const `[`FEntityID`](#struct_fentityid)` other) const` | 
-`public inline bool operator>(const `[`FEntityID`](#struct_fentityid)` other) const` | 
-`public inline bool operator<=(const `[`FEntityID`](#struct_fentityid)` other) const` | 
-`public inline bool operator>=(const `[`FEntityID`](#struct_fentityid)` other) const` | 
+`public inline bool operator==(const `[`FEntityID`](#struct-fentityid)` other) const` | 
+`public inline bool operator!=(const `[`FEntityID`](#struct-fentityid)` other) const` | 
+`public inline bool operator<(const `[`FEntityID`](#struct-fentityid)` other) const` | 
+`public inline bool operator>(const `[`FEntityID`](#struct-fentityid)` other) const` | 
+`public inline bool operator<=(const `[`FEntityID`](#struct-fentityid)` other) const` | 
+`public inline bool operator>=(const `[`FEntityID`](#struct-fentityid)` other) const` | 
 `public inline FString ToString()` | 
 `public inline DIS::EntityID ToOpenDIS() const` | 
 `public inline uint64 ToUInt64() const` | 
@@ -1684,37 +1684,37 @@ Stores the vectors pointing to the East, North, and Up directions respectively.
 
 
 
-### `public inline bool operator==(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator==(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
 
 
-### `public inline bool operator!=(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator!=(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
 
 
-### `public inline bool operator<(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator<(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
 
 
-### `public inline bool operator>(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator>(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
 
 
-### `public inline bool operator<=(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator<=(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
 
 
-### `public inline bool operator>=(const `[`FEntityID`](#struct_fentityid)` other) const` 
+### `public inline bool operator>=(const `[`FEntityID`](#struct-fentityid)` other) const` 
 
 
 
@@ -1808,29 +1808,29 @@ Represents the position and state of one entity in the world.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityID`](#struct_fentityid)` EntityID` | The site, application, and unique identifier for this entity.
+`public `[`FEntityID`](#struct-fentityid)` EntityID` | The site, application, and unique identifier for this entity.
 `public EForceID ForceID` | Enumeration to distinguish different teams or sides in a scenario.
 `public TArray< double > EntityLocationDouble` | The location of the entity in ECEF - double (64-bit) precision.
 `public FVector EntityLocation` | The location of the entity in ECEF - floating point (32-bit) precision.
 `public FRotator EntityOrientation` | The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.
 `public FString Marking` | String representing the name of the entity (Maximum 11 characters).
 `public FVector EntityLinearVelocity` | The entity's linear velocity in meters per second.
-`public `[`FDeadReckoningParameters`](#struct_fdeadreckoningparameters)` DeadReckoningParameters` | The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.
-`public `[`FEntityType`](#struct_fentitytype)` EntityType` | The type of the entity.
+`public `[`FDeadReckoningParameters`](#struct-fdeadreckoningparameters)` DeadReckoningParameters` | The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.
+`public `[`FEntityType`](#struct-fentitytype)` EntityType` | The type of the entity.
 `public int32 EntityAppearance` | A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.
 `public int32 Capabilities` | A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.
-`public `[`FEntityType`](#struct_fentitytype)` AlternativeEntityType` | The type of the entity as it should appear to entities of other forces.
-`public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
+`public `[`FEntityType`](#struct-fentitytype)` AlternativeEntityType` | The type of the entity as it should appear to entities of other forces.
+`public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
 `public inline  FEntityStatePDU()` | Constructor.
 `public inline virtual  ~FEntityStatePDU()` | Destructor.
 `public inline void SetupFromOpenDIS(DIS::EntityStatePdu * EntityStatePDUIn)` | Creates an instance of this struct using an OpenDIS EntityStatePdu class.
 `public inline void ToOpenDIS(DIS::EntityStatePdu & EntityStatePDUOut)` | Creates an instance of an OpenDIS EntityStatePdu class from this struct.
 `public inline virtual TArray< uint8 > ToBytes()` | Converts the data in this struct to bytes digestible by OpenDIS.
-`public inline `[`FEntityStatePDU`](#struct_fentitystatepdu)` & operator=(`[`fentitystateupdatepdu`](#structfentitystateupdatepdu)` entitystateupdatepduin)` | compares two [fentitystatepdu](#structfentitystatepdu) objects.
+`public inline `[`FEntityStatePDU`](#struct-fentitystatepdu)` & operator=(`[`fentitystateupdatepdu`](#structfentitystateupdatepdu)` entitystateupdatepduin)` | compares two [fentitystatepdu](#structfentitystatepdu) objects.
 
 ## Members
 
-### `public `[`FEntityID`](#struct_fentityid)` EntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` EntityID` 
 
 The site, application, and unique identifier for this entity.
 
@@ -1872,13 +1872,13 @@ The entity's linear velocity in meters per second.
 
 
 
-### `public `[`FDeadReckoningParameters`](#struct_fdeadreckoningparameters)` DeadReckoningParameters` 
+### `public `[`FDeadReckoningParameters`](#struct-fdeadreckoningparameters)` DeadReckoningParameters` 
 
 The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.
 
 
 
-### `public `[`FEntityType`](#struct_fentitytype)` EntityType` 
+### `public `[`FEntityType`](#struct-fentitytype)` EntityType` 
 
 The type of the entity.
 
@@ -1896,13 +1896,13 @@ A series of enumerations used to describe the capabilities of the entity accordi
 
 
 
-### `public `[`FEntityType`](#struct_fentitytype)` AlternativeEntityType` 
+### `public `[`FEntityType`](#struct-fentitytype)` AlternativeEntityType` 
 
 The type of the entity as it should appear to entities of other forces.
 
 
 
-### `public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` 
+### `public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` 
 
 A set of parameter values for each variable parameter record that is included.
 
@@ -1940,12 +1940,12 @@ Converts the data in this struct to bytes digestible by OpenDIS.
 
 
 
-### `public inline `[`FEntityStatePDU`](#struct_fentitystatepdu)` & operator=(`[`fentitystateupdatepdu`](#structfentitystateupdatepdu)` entitystateupdatepduin)` 
+### `public inline `[`FEntityStatePDU`](#struct-fentitystatepdu)` & operator=(`[`fentitystateupdatepdu`](#structfentitystateupdatepdu)` entitystateupdatepduin)` 
 
-Compares two [FEntityStatePDU](#struct_fentitystatepdu) objects.
+Compares two [FEntityStatePDU](#struct-fentitystatepdu) objects.
 
 #### Parameters
-* `EntityStateUpdatePDUIn` Other [FEntityStatePDU](#struct_fentitystatepdu) object that is being compared to
+* `EntityStateUpdatePDUIn` Other [FEntityStatePDU](#struct-fentitystatepdu) object that is being compared to
 
 # struct `FEntityStateUpdatePDU` 
 
@@ -1962,14 +1962,14 @@ A minimal set of nonstatic information about one entity in the world.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityID`](#struct_fentityid)` EntityID` | The site, application, and unique identifier for this entity.
+`public `[`FEntityID`](#struct-fentityid)` EntityID` | The site, application, and unique identifier for this entity.
 `public TArray< double > EntityLocationDouble` | The location of the entity in ECEF - double (64-bit) precision.
 `public FVector EntityLocation` | The location of the entity in ECEF - floating point (32-bit) precision.
 `public FRotator EntityOrientation` | The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.
 `public FVector EntityLinearVelocity` | The entity's linear velocity in meters per second.
 `public int32 EntityAppearance` | A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.
 `public int32 Padding1` | An 8 bit field of unused padding.
-`public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
+`public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` | A set of parameter values for each variable parameter record that is included.
 `public inline  FEntityStateUpdatePDU()` | Constructor.
 `public inline virtual  ~FEntityStateUpdatePDU()` | Destructor.
 `public inline void SetupFromOpenDIS(DIS::EntityStateUpdatePdu * EntityStateUpdatePDUIn)` | Creates an instance of this struct using an OpenDIS EntityStateUpdatePdu class.
@@ -1978,7 +1978,7 @@ A minimal set of nonstatic information about one entity in the world.
 
 ## Members
 
-### `public `[`FEntityID`](#struct_fentityid)` EntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` EntityID` 
 
 The site, application, and unique identifier for this entity.
 
@@ -2020,7 +2020,7 @@ An 8 bit field of unused padding.
 
 
 
-### `public TArray< `[`FArticulationParameters`](#struct_farticulationparameters)` > ArticulationParameters` 
+### `public TArray< `[`FArticulationParameters`](#struct-farticulationparameters)` > ArticulationParameters` 
 
 A set of parameter values for each variable parameter record that is included.
 
@@ -2078,13 +2078,13 @@ Description of a specific DIS entity.
 `public int32 Extra` | Extra information required to describe a particular entity.
 `public inline  FEntityType()` | 
 `public inline  FEntityType(DIS::EntityType EntityType)` | 
-`public inline `[`FEntityType`](#struct_fentitytype)` fillwildcards(const `[`fentitytype`](#structfentitytype)` other)` | 
-`public inline bool operator==(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
-`public inline bool operator!=(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
-`public inline bool operator<(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
-`public inline bool operator>(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
-`public inline bool operator<=(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
-`public inline bool operator>=(const `[`FEntityType`](#struct_fentitytype)` & other) const` | 
+`public inline `[`FEntityType`](#struct-fentitytype)` fillwildcards(const `[`fentitytype`](#structfentitytype)` other)` | 
+`public inline bool operator==(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
+`public inline bool operator!=(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
+`public inline bool operator<(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
+`public inline bool operator>(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
+`public inline bool operator<=(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
+`public inline bool operator>=(const `[`FEntityType`](#struct-fentitytype)` & other) const` | 
 `public inline FString ToString() const` | 
 `public inline uint64 ToUInt64() const` | 
 `public inline FString ToBitString() const` | 
@@ -2146,43 +2146,43 @@ Extra information required to describe a particular entity.
 
 
 
-### `public inline `[`FEntityType`](#struct_fentitytype)` fillwildcards(const `[`fentitytype`](#structfentitytype)` other)` 
+### `public inline `[`FEntityType`](#struct-fentitytype)` fillwildcards(const `[`fentitytype`](#structfentitytype)` other)` 
 
 
 
 
 
-### `public inline bool operator==(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator==(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
 
 
-### `public inline bool operator!=(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator!=(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
 
 
-### `public inline bool operator<(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator<(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
 
 
-### `public inline bool operator>(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator>(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
 
 
-### `public inline bool operator<=(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator<=(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
 
 
-### `public inline bool operator>=(const `[`FEntityType`](#struct_fentitytype)` & other) const` 
+### `public inline bool operator>=(const `[`FEntityType`](#struct-fentitytype)` & other) const` 
 
 
 
@@ -2284,13 +2284,13 @@ Information about a munition being fired.
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public int32 FireMissionIndex` | The index number of the fire mission.
-`public `[`FEntityID`](#struct_fentityid)` MunitionEntityID` | The entity id of the fired munition or expendable.
+`public `[`FEntityID`](#struct-fentityid)` MunitionEntityID` | The entity id of the fired munition or expendable.
 `public float Range` | The range that an entity's fire control system has assumed in computing the fire control solution in meters.
 `public FVector Velocity` | The velocity of the fired munition at the point whenn the issuing simulation application intends the externally visable effects of the launch to first become apparent represented in world coordinates in meters per second.
 `public TArray< double > LocationDouble` | The location from which the munition was launched in world coordinates.
 `public FVector Location` | The location from which the munition was launched in world coordinates.
-`public `[`FEventID`](#struct_feventid)` EventID` | The event ID generated by the firing entity to associate related firing and detonation events.
-`public `[`FBurstDescriptor`](#struct_fburstdescriptor)` BurstDescriptor` | Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
+`public `[`FEventID`](#struct-feventid)` EventID` | The event ID generated by the firing entity to associate related firing and detonation events.
+`public `[`FBurstDescriptor`](#struct-fburstdescriptor)` BurstDescriptor` | Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
 `public inline  FFirePDU()` | 
 `public inline virtual  ~FFirePDU()` | 
 `public inline void SetupFromOpenDIS(DIS::FirePdu * FirePDUIn)` | 
@@ -2305,7 +2305,7 @@ The index number of the fire mission.
 
 
 
-### `public `[`FEntityID`](#struct_fentityid)` MunitionEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` MunitionEntityID` 
 
 The entity id of the fired munition or expendable.
 
@@ -2335,13 +2335,13 @@ The location from which the munition was launched in world coordinates.
 
 
 
-### `public `[`FEventID`](#struct_feventid)` EventID` 
+### `public `[`FEventID`](#struct-feventid)` EventID` 
 
 The event ID generated by the firing entity to associate related firing and detonation events.
 
 
 
-### `public `[`FBurstDescriptor`](#struct_fburstdescriptor)` BurstDescriptor` 
+### `public `[`FBurstDescriptor`](#struct-fburstdescriptor)` BurstDescriptor` 
 
 Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor.
 
@@ -2738,13 +2738,13 @@ Zero-filled array of padding.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FReceiveSocketSettings`](#struct_freceivesocketsettings)` SocketSettings` | 
+`public `[`FReceiveSocketSettings`](#struct-freceivesocketsettings)` SocketSettings` | 
 `public  UPROPERTY(BlueprintReadWrite,EditAnywhere,Category,Meta)` | 
 `public  UPROPERTY(BlueprintReadWrite,EditAnywhere,Category,Meta)` | 
 
 ## Members
 
-### `public `[`FReceiveSocketSettings`](#struct_freceivesocketsettings)` SocketSettings` 
+### `public `[`FReceiveSocketSettings`](#struct-freceivesocketsettings)` SocketSettings` 
 
 
 
@@ -2940,13 +2940,13 @@ Converts the data in this struct to bytes digestible by OpenDIS.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FSendSocketSettings`](#struct_fsendsocketsettings)` SocketSettings` | 
+`public `[`FSendSocketSettings`](#struct-fsendsocketsettings)` SocketSettings` | 
 `public  UPROPERTY(BlueprintReadWrite,EditAnywhere,Category,Meta)` | 
 `public  UPROPERTY(BlueprintReadWrite,EditAnywhere,Category,Meta)` | 
 
 ## Members
 
-### `public `[`FSendSocketSettings`](#struct_fsendsocketsettings)` SocketSettings` 
+### `public `[`FSendSocketSettings`](#struct-fsendsocketsettings)` SocketSettings` 
 
 
 
@@ -3021,8 +3021,8 @@ Common struct for RemoveEntity, Start/Resume, and Stop/Freeze PDUs.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityID`](#struct_fentityid)` OriginatingEntityID` | The site, application, and reference number of the originating simulation or entity.
-`public `[`FEntityID`](#struct_fentityid)` ReceivingEntityID` | The site, application, and reference number of the receiving simulation or entity.
+`public `[`FEntityID`](#struct-fentityid)` OriginatingEntityID` | The site, application, and reference number of the originating simulation or entity.
+`public `[`FEntityID`](#struct-fentityid)` ReceivingEntityID` | The site, application, and reference number of the receiving simulation or entity.
 `public inline  FSimulationManagementFamilyPDU()` | 
 `public inline virtual  ~FSimulationManagementFamilyPDU()` | 
 `public inline void SetupFromOpenDIS(DIS::SimulationManagementFamilyPdu * SimFamilyPDUIn)` | 
@@ -3031,13 +3031,13 @@ Common struct for RemoveEntity, Start/Resume, and Stop/Freeze PDUs.
 
 ## Members
 
-### `public `[`FEntityID`](#struct_fentityid)` OriginatingEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` OriginatingEntityID` 
 
 The site, application, and reference number of the originating simulation or entity.
 
 
 
-### `public `[`FEntityID`](#struct_fentityid)` ReceivingEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` ReceivingEntityID` 
 
 The site, application, and reference number of the receiving simulation or entity.
 
@@ -3088,8 +3088,8 @@ Requests the start or resume of an exercise.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FClockTime`](#struct_fclocktime)` RealWorldTime` | The real-world time at which the entity/exercise is to start/resume in the exercise.
-`public `[`FClockTime`](#struct_fclocktime)` SimulationTime` | The shared time being simulated within a simulation exercise.
+`public `[`FClockTime`](#struct-fclocktime)` RealWorldTime` | The real-world time at which the entity/exercise is to start/resume in the exercise.
+`public `[`FClockTime`](#struct-fclocktime)` SimulationTime` | The shared time being simulated within a simulation exercise.
 `public int64 RequestID` | The specific and unique start/resume request being made by the simulation.
 `public inline  FStartResumePDU()` | 
 `public inline virtual  ~FStartResumePDU()` | 
@@ -3099,13 +3099,13 @@ Requests the start or resume of an exercise.
 
 ## Members
 
-### `public `[`FClockTime`](#struct_fclocktime)` RealWorldTime` 
+### `public `[`FClockTime`](#struct-fclocktime)` RealWorldTime` 
 
 The real-world time at which the entity/exercise is to start/resume in the exercise.
 
 
 
-### `public `[`FClockTime`](#struct_fclocktime)` SimulationTime` 
+### `public `[`FClockTime`](#struct-fclocktime)` SimulationTime` 
 
 The shared time being simulated within a simulation exercise.
 
@@ -3162,7 +3162,7 @@ Requests to stop or freeze an exercise.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FClockTime`](#struct_fclocktime)` RealWorldTime` | The real-world time at which the entity/exercise is to start/resume in the exercise.
+`public `[`FClockTime`](#struct-fclocktime)` RealWorldTime` | The real-world time at which the entity/exercise is to start/resume in the exercise.
 `public EReason Reason` | The reason that an entity or exercise was stopped/frozen.
 `public int32 FrozenBehavior` | Specification of the internal behavior of the simulation and its appearance while frozen to other participants of the exercise.
 `public int32 PaddingOne` | Unused padding.
@@ -3175,7 +3175,7 @@ Requests to stop or freeze an exercise.
 
 ## Members
 
-### `public `[`FClockTime`](#struct_fclocktime)` RealWorldTime` 
+### `public `[`FClockTime`](#struct-fclocktime)` RealWorldTime` 
 
 The real-world time at which the entity/exercise is to start/resume in the exercise.
 
@@ -3250,8 +3250,8 @@ Common struct for Fire and Detonation PDUs.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FEntityID`](#struct_fentityid)` FiringEntityID` | The ID of the firing entity.
-`public `[`FEntityID`](#struct_fentityid)` TargetEntityID` | The ID of the intended target if known.
+`public `[`FEntityID`](#struct-fentityid)` FiringEntityID` | The ID of the firing entity.
+`public `[`FEntityID`](#struct-fentityid)` TargetEntityID` | The ID of the intended target if known.
 `public inline  FWarfareFamilyPDU()` | 
 `public inline virtual  ~FWarfareFamilyPDU()` | 
 `public inline void SetupFromOpenDIS(DIS::WarfareFamilyPdu * WarfareFamilyPDUIn)` | 
@@ -3260,13 +3260,13 @@ Common struct for Fire and Detonation PDUs.
 
 ## Members
 
-### `public `[`FEntityID`](#struct_fentityid)` FiringEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` FiringEntityID` 
 
 The ID of the firing entity.
 
 
 
-### `public `[`FEntityID`](#struct_fentityid)` TargetEntityID` 
+### `public `[`FEntityID`](#struct-fentityid)` TargetEntityID` 
 
 The ID of the intended target if known.
 
@@ -3313,18 +3313,18 @@ The ID of the intended target if known.
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public `[`FLatLonHeightFloat`](#struct_flatlonheightfloat)` WorldOriginLLH` | 
-`public `[`FNorthEastDown`](#struct_fnortheastdown)` WorldOriginNED` | 
+`public `[`FLatLonHeightFloat`](#struct-flatlonheightfloat)` WorldOriginLLH` | 
+`public `[`FNorthEastDown`](#struct-fnortheastdown)` WorldOriginNED` | 
 
 ## Members
 
-### `public `[`FLatLonHeightFloat`](#struct_flatlonheightfloat)` WorldOriginLLH` 
+### `public `[`FLatLonHeightFloat`](#struct-flatlonheightfloat)` WorldOriginLLH` 
 
 
 
 
 
-### `public `[`FNorthEastDown`](#struct_fnortheastdown)` WorldOriginNED` 
+### `public `[`FNorthEastDown`](#struct-fnortheastdown)` WorldOriginNED` 
 
 
 
