@@ -14,7 +14,7 @@ class ADISGameManager
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public  ADISGameManager()` | 
-`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#structFEntityStatePDU)` EntityStatePDUIn)` | Delegates the given Entity State PDU to the appropriate DIS Entity actor.
+`public void HandleEntityStatePDU(`[`FEntityStatePDU`](#struct-fentitystatepdu)` EntityStatePDUIn)` | Delegates the given Entity State PDU to the appropriate DIS Entity actor.
 `public void HandleEntityStateUpdatePDU(`[`FEntityStateUpdatePDU`](#structFEntityStateUpdatePDU)` EntityStateUpdatePDUIn)` | Delegates the given Entity State Update PDU to the appropriate DIS Entity actor.
 `public void HandleFirePDU(`[`FFirePDU`](#structFFirePDU)` FirePDUIn)` | Delegates the given Fire PDU to the appropriate DIS Entity actor.
 `public void HandleDetonationPDU(`[`FDetonationPDU`](#structFDetonationPDU)` DetonationPDUIn)` | Delegates the given Detonation PDU to the appropriate DIS Entity actor.
