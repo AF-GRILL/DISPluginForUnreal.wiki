@@ -22,7 +22,7 @@ class UDeadReckoning_BPFL
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Private|Static Const|double|[MIN_ROTATION_RATE](#min-rotation-rate)||
 
@@ -32,7 +32,7 @@ class UDeadReckoning_BPFL
 
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Private|Static|[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)|[CalculateDeadReckonedEulerAnglesFromQuaternion](#calculatedeadreckonedeuleranglesfromquaternion)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AngularVelocityVector, [FQuat](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FQuat/__ctor/) EntityRotationQuaternion, float DeltaTime)|Calculates the Psi, Theta, Phi orientation for the entity from the given orientation quaternion. Utilized as a final step in converting quaternion OtherParameters to an orientation|
 |Private|Static|void|[CalculateDeadReckonedOrientation](#calculatedeadreckonedorientation)(double PsiRadians, double ThetaRadians, double PhiRadians, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AngularVelocityVector, float DeltaTime, double& OutPsiRadians, double& OutThetaRadians, double& OutPhiRadians)|Calculates the new orientation vector using the given velocity, acceleration, and time increment|

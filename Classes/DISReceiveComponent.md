@@ -26,7 +26,7 @@ class UDISReceiveComponent
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Public||float|[DeadReckoningSmoothingPeriodSeconds](#dead-reckoning-smoothing-period-seconds)|Number of seconds to smooth between dead reckoned information and packet information if dead reckoning is enabled|
 |Private||float|[DeltaTimeSinceLastPDU](#delta-time-since-last-pdu)|The time in seconds since the last PDU was received|
@@ -70,13 +70,13 @@ class UDISReceiveComponent
 
 ## Constructors
 
-||Name|Description|
+|Access|Name|Description|
 |---|---|---|
 |Public|[UDISReceiveComponent](#udisreceivecompontent-default-constructor)()|Default constructor|
 
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Protected|virtual|void|[BeginPlay](#begin-play)()|Called when the game starts|
 |Public||void|[DoDeadReckoning](#do-dead-reckoning)(float DeltaTime)|Calculates the dead reckoned PDU with given time DeltaTime|
@@ -554,7 +554,7 @@ Called  when the game starts.
 ### Do Dead Reckoning
 
 ```cpp
-public DoDeadReckoning
+public void DoDeadReckoning
 (
   float DeltaTime
 )

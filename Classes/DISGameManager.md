@@ -23,7 +23,7 @@ class ADISGameManager
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Public||int32|[ApplicationID](#applicationid)|The Application ID of this application instance|
 |Protected||bool|[AutoConnectReceiveAddresses](#autoconnectreceiveaddresses)|Whether to automatically connect to all receive IP addresses|
@@ -46,7 +46,7 @@ class ADISGameManager
 
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Public||bool|[AddDISEntityToMap](#adddisentitytomap)([FEntityID](EntityID) EntityIDToAdd, [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/) EntityToAdd)|Adds a new entry to the DIS Entity map|
 |Public||[ADISGameManager](DISGameManager)|[ADISGameManager](#adisgamemanager)|Default constructor|

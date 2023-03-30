@@ -27,7 +27,7 @@ None
 
 ## Functions 
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Public||[UDISReceiveComponent](DISReceiveComponent)*|GetActorDISReceiveComponent()|Gets this actor's DIS Receive Component if one exists|
 |Public||[UDISSendComponent](DISSendComponent)*

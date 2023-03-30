@@ -4,7 +4,7 @@ A class to handle receiving PDUs and triggers the appropriate events
 
 ```cpp
 class UPDUProcessor
-  : public UGameInstaceSubsystem
+  : public UGameInstanceSubsystem
 ```
 
 ## Includes
@@ -19,7 +19,7 @@ class UPDUProcessor
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Private||DIS::Endian|[BigEndian](#big-endian)|The state of the endianness|
 |Private|const|unsigned int|[PDU_TYPE_POSITION](#pdu_type_position)||
@@ -40,15 +40,11 @@ class UPDUProcessor
 |FStartResumePDUProcessed|[OnStartResumePDUProcessed](#on-start-resume-pdu-processed)([FStartResumePDU](StartResumePDU) StartResumePDU)|Called after a Start/Resume PDU is processed|
 |FStopFreezePDUProcessed|[OnStopFreezePDUProcessed](#on-stop-freeze-pdu-processed)([FStopFreezePDU](StopFreezePDU) StopFreezePDU)|Called after a Stop/Freeze PDU is processed|
 
-[Back to Top](#pdu-processor)
-
----
-
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
-|Public|virtual|void|[Deinitialize](#deinitialize)||
+|Public|virtual|void|[Deinitialize](#deinitialize)()||
 |Protected||void|[HandleOnReceivedUDPBytes](#handle-on-receive-udp-bytes)(const [TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>& Bytes, const [FString](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/FString/)& IPAddress)||
 |Public|virtual|void|[Initialize](#initialize)([FSubsystemCollectionBase](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Subsystems/FSubsystemCollectionBase/)& Collection)||
 |Public||void|[ProcessDISPacket](#process-dis-packets)([TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\> InData)||

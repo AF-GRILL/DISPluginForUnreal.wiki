@@ -12,7 +12,7 @@ struct FArticulationParameters
 
 ## Members
 
-||Name|Description|
+|Type|Name|Description|
 |---:|---|---|
 |[FEntityType](EntityType)|[AttachedPartType](#attachedparttype)|The type of the entity. Will only be utilized if the Parameter Type Designator is an attached part (1)|
 |int32|[ChangeIndicator](#changeindicator)|Indicates the change of any paramater for any articulated part. Increments by 1 for each change|

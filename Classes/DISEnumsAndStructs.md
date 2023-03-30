@@ -37,7 +37,7 @@ None
 
 ## Enums
 
-||Name|Description|
+|Type|Name|Description|
 |---|---|---|
 |uint8|[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|Algorthim to use in computing dead reckoning|
 |uint8|[EDetonationResult](DetonationResult)|The result of a detonation|

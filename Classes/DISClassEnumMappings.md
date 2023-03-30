@@ -20,7 +20,7 @@ class UDISClasEnumMappings
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Public||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FDISClassEnumStruct](DISClassEnumStruct)\>|[DISClassEnumArray](#disclassenumarray)|Array of mappings between DIS enumerations and associated actors|
 

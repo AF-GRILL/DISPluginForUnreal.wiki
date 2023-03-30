@@ -27,7 +27,7 @@ class UDISSendComponent
 
 ## Members
 
-||||Name|Description|
+|Access||Type|Name|Description|
 |---|---|---:|---|---|
 |Public||[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|The dead reckoning algorithm to use|
 |Public||float|[DeadReckoningOrientationThresholdDegrees](#dead-reckoning-orientation-threshold-degrees)|If the dead reckoning orientation deviates more than this value away from the actual orientation, a new Entity State PDU will be sent|
@@ -64,17 +64,13 @@ class UDISSendComponent
 
 ## Constructors
 
-||Name|Description|
+|Access|Name|Description|
 |---|---|---|
 |Public|[UDISSendComponent](#udissendcompontent-default-constructor)()|Default constructor|
 
-[Back to Top](#dis-send-component)
-
----
-
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Protected|virtual|void|[BeginPlay](#begin-play)()|Called when the game starts|
 |Public||[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[CalculateAngularVelocity](#calculate-angular-velocity)()|Calculates the Angular Velocity of the entity that this component is attached to|

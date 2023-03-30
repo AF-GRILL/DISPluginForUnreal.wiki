@@ -27,7 +27,7 @@ None
 
 ## Functions
 
-||||Name|Description|
+|Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Public|static|[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ConvertDetonationPDUToBytes](#convert-detonation-pdu-to-bytes)([FDetonationPDU](DetonationPDU) DetonationPDUIn)|Converts a detonation PDU into bytes|
 |Public|static|[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ConvertEntityInfoFamilyPDUToBytes](#convert-entity-info-family-pdu-to-bytes)([FEntityInformationFamilyPDU](EntityInformationFamilyPDU) EntityInfoFamilyPDUIn)|Converts an entity information family PDU into bytes|
