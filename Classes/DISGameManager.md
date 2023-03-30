@@ -11,10 +11,10 @@ class ADISGameManager
 
 * [map](https://cplusplus.com/reference/map/map/)
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
-* [DISEnumsAndStructs.h](./DISEnumsAndStructs)
-* [PDUMasterInclude.h](./PDUMasterInclude)
-* [DISClassEnumMappings](./DISClassEnumMappings)
-* [UDPSubsystem](./UDPSubsystem)
+* [DISEnumsAndStructs.h](DISEnumsAndStructs)
+* [PDUMasterInclude.h](PDUMasterInclude)
+* [DISClassEnumMappings](DISClassEnumMappings)
+* [UDPSubsystem](UDPSubsystem)
 * [GameFramework/Info.h](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AInfo/)
 
 [Back to Top](#dis-game-manger)
@@ -28,15 +28,15 @@ class ADISGameManager
 |Public||int32|[ApplicationID](#applicationid)|The Application ID of this application instance|
 |Protected||bool|[AutoConnectReceiveAddresses](#autoconnectreceiveaddresses)|Whether to automatically connect to all receive IP addresses|
 |Protected||bool|[AutoConnectSendAddresses](#autoconnectsendaddresses)|Whether to automatically connect to all send IP addresses|
-|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityID](../Structs/EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[DISActorMappings](#disactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
-|Public||[UDISClassEnumMappings](./DISClassEnumMappings)*|[DISClassEnum](#disclassenum)|The DIS Enumeration Mapping to use for this manager|
-|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityType](../Structs/EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[DISClassMappings](#disclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
+|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityID](EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[DISActorMappings](#disactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
+|Public||[UDISClassEnumMappings](DISClassEnumMappings)*|[DISClassEnum](#disclassenum)|The DIS Enumeration Mapping to use for this manager|
+|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[DISClassMappings](#disclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
 |Public||int32|[ExerciseID](#exerciseid)|The Exercise ID of the DIS sim|
 |Private||[AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferencingSystem](#georeferencingsystem)|The Unreal GeoReferencing sytem to use for the DIS sim|
-|Protected||std::map\<[FEntityID](../Structs/EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[RawDISActorMappings](#rawdisactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
-|Protected||std::map\<[FEntityType](../Structs/EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[RawDISClassMappings](#rawdisclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
-|Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FReceiveSocketInfo](../Structs/ReceiveSocketInfo)\>|[ReceiveSocketsToSetup](#receivesocketstosetup)|Receive sockets to auto setup|
-|Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FSendSocketInfo](../Structs/SendSocketInfo)\>|[SendSocketsToSetup](#sendsocketstosetup)|Send sockets to auto setup|
+|Protected||std::map\<[FEntityID](EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[RawDISActorMappings](#rawdisactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
+|Protected||std::map\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[RawDISClassMappings](#rawdisclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
+|Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FReceiveSocketInfo](ReceiveSocketInfo)\>|[ReceiveSocketsToSetup](#receivesocketstosetup)|Receive sockets to auto setup|
+|Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FSendSocketInfo](SendSocketInfo)\>|[SendSocketsToSetup](#sendsocketstosetup)|Send sockets to auto setup|
 |Public||int32|[SiteID](#siteid)|The Site ID of this application instance|
 |Public|Static Const|[FName](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/UObject/FName/)|[SPAWNED_FROM_NETWORK_TAG](#spawned-from-network-tag)|Name used to tag entities that have been spawned from the network|
 
@@ -48,21 +48,21 @@ class ADISGameManager
 
 ||||Name|Description|
 |---|---|---:|---|---|
-|Public||bool|[AddDISEntityToMap](#adddisentitytomap)([FEntityID](../Structs/EntityID) EntityIDToAdd, [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/) EntityToAdd)|Adds a new entry to the DIS Entity map|
-|Public||[ADISGameManager](./DISGameManager)|[ADISGameManager](#adisgamemanager)|Default constructor|
+|Public||bool|[AddDISEntityToMap](#adddisentitytomap)([FEntityID](EntityID) EntityIDToAdd, [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/) EntityToAdd)|Adds a new entry to the DIS Entity map|
+|Public||[ADISGameManager](DISGameManager)|[ADISGameManager](#adisgamemanager)|Default constructor|
 |Protected|Virtual|void|[BeginPlay](#beginplay)()|Overridable native event for when play begins for this actor|
-|Private||[UDISReceiveComponent](./DISReceiveComponent)*|[GetAssociatedDISComponent](#getassociateddiscomponent)([FEntityID](../Structs/EntityID) EntityIDIn)|Retrieves the DISReceiveComponent attached to the actor of the given ID|
-|Public|Static|[ADISGameManager](./DISGameManager)|[GetDISGameManager](#getdisgamemanager)([UObject](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/UObject/)* WorldContextObject)|Gets a reference to the DIS Game Manager actor in the current open level|
-|Public||void|[HandleDetonationPDU](#handledetonationpdu)([FDetonationPDU](../Structs/DetonationPDU) DetonationPDUIn)|Delegates the given Detonation PDU to the appropriate DIS Entity actor|
-|Public||void|[HandleEntityStatePDU](#handleentitystatepdu)([FEntityStatePDU](../Structs/EntityStatePDU) EntityStatePDUIn)|Delegates the given Entity State PDU to the appropriate DIS Entity actor|
-|Public||void|[HandleEntityStateUpdatePDU](#handleentitystateupdatepdu)([FEntityStateUpdatePDU](../Structs/EntityStateUpdatePDU) EntityStateUpdatePDUIn)|Delegates the given Entity State Update PDU to the appropriate DIS Entity actor|
-|Public||void|[HandleFirePDU](#handlefirepdu)([FFirePDU](../Structs/FirePDU) FirePDUIn)|Delegates the given Fire PDU to the appropriate DIS Entity actor|
+|Private||[UDISReceiveComponent](DISReceiveComponent)*|[GetAssociatedDISComponent](#getassociateddiscomponent)([FEntityID](EntityID) EntityIDIn)|Retrieves the DISReceiveComponent attached to the actor of the given ID|
+|Public|Static|[ADISGameManager](DISGameManager)|[GetDISGameManager](#getdisgamemanager)([UObject](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/UObject/)* WorldContextObject)|Gets a reference to the DIS Game Manager actor in the current open level|
+|Public||void|[HandleDetonationPDU](#handledetonationpdu)([FDetonationPDU](DetonationPDU) DetonationPDUIn)|Delegates the given Detonation PDU to the appropriate DIS Entity actor|
+|Public||void|[HandleEntityStatePDU](#handleentitystatepdu)([FEntityStatePDU](EntityStatePDU) EntityStatePDUIn)|Delegates the given Entity State PDU to the appropriate DIS Entity actor|
+|Public||void|[HandleEntityStateUpdatePDU](#handleentitystateupdatepdu)([FEntityStateUpdatePDU](EntityStateUpdatePDU) EntityStateUpdatePDUIn)|Delegates the given Entity State Update PDU to the appropriate DIS Entity actor|
+|Public||void|[HandleFirePDU](#handlefirepdu)([FFirePDU](FirePDU) FirePDUIn)|Delegates the given Fire PDU to the appropriate DIS Entity actor|
 |Protected||void|[HandleOnDISEntityDestroyed](#handleondisentitydestroyed)([AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)* DestroyedActor)|Handles removal of the given actor from the DIS scenario mappings|
-|Public||void|[HandleRemoveEntityPDU](#handleremoveentitypdu)([FRemoveEntityPDU](../Structs/RemoveEntityPDU) RemoveEntityPDUIn)|Delegates the given Remove Entity PDU to the appropriate DIS Entity actor|
-|Public||void|[HandleStartResumePDU](#handlestartresumepdu)([FStartResumePDU](../Structs/StartResumePDU) StartResumePDUIn)|Delegates the given Start/Resume PDU to the appropriate DIS Entity actor|
-|Public||void|[HandleStopFreezePDU](#handlestopfreezepdu)([FStopFreezePDU](../Structs/StopFreezePDU) StopFreezePDUIn)|Delegates the given Stop/Freeze PDU to the appropriate DIS Entity actor|
-|Public||bool|[RemoveDISEntityFromMap](#removedisentityfrommap)([FEntityID](../Structs/EntityID) EntityIDToRemove)|Removes the entry correlating to the given Entity ID from the DIS Entity map|
-|Private||void|[SpawnNewEntityFromEntityState](#spawnnewentityfromentitystate)([FEntityStatePDU](../Structs/EntityStatePDU) EntityStatePDUIn)|Spawns a new Unreal actor for given Entity State PDU if mapping exists|
+|Public||void|[HandleRemoveEntityPDU](#handleremoveentitypdu)([FRemoveEntityPDU](RemoveEntityPDU) RemoveEntityPDUIn)|Delegates the given Remove Entity PDU to the appropriate DIS Entity actor|
+|Public||void|[HandleStartResumePDU](#handlestartresumepdu)([FStartResumePDU](StartResumePDU) StartResumePDUIn)|Delegates the given Start/Resume PDU to the appropriate DIS Entity actor|
+|Public||void|[HandleStopFreezePDU](#handlestopfreezepdu)([FStopFreezePDU](StopFreezePDU) StopFreezePDUIn)|Delegates the given Stop/Freeze PDU to the appropriate DIS Entity actor|
+|Public||bool|[RemoveDISEntityFromMap](#removedisentityfrommap)([FEntityID](EntityID) EntityIDToRemove)|Removes the entry correlating to the given Entity ID from the DIS Entity map|
+|Private||void|[SpawnNewEntityFromEntityState](#spawnnewentityfromentitystate)([FEntityStatePDU](EntityStatePDU) EntityStatePDUIn)|Spawns a new Unreal actor for given Entity State PDU if mapping exists|
 |Protected|virtual|void|[Tick](#tick)(float DeltaTime)|Function called every frame on this Actor|
 
 [Back to Top](#dis-game-manger)
@@ -73,8 +73,8 @@ class ADISGameManager
 
 |Name|Description|
 |---|---|
-|[FReceiveSocketInfo](../Structs/ReceiveSocketInfo)||
-|[FSendSocketInfo](../Structs/SendSocketInfo)||
+|[FReceiveSocketInfo](ReceiveSocketInfo)||
+|[FSendSocketInfo](SendSocketInfo)||
 
 [Back to Top](#dis-game-manger)
 

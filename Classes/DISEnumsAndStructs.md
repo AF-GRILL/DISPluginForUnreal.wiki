@@ -39,14 +39,14 @@ None
 
 ||Name|Description|
 |---|---|---|
-|uint8|[EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm)|Algorthim to use in computing dead reckoning|
-|uint8|[EDetonationResult](../Enums/DetonationResult)|The result of a detonation|
-|uint8|[EDISCullingMode](../Enums/DISCullingMode)|Type of entity culling to perform|
-|uint8|[EEntityStateSendingMode](../Enums/EntityStateSendingMode)|Type of PDU to send for entity state updates|
-|uint8|[EForceID](../Enums/ForceID)|Force identifier for an entity|
-|uint8|[EGroundClampingMode](../Enums/GroundClampingMode)|Type of ground clamping to use for an entity when available|
-|uint8|[EPDUType](../Enums/PDUType)|Designator for the type of PDU|
-|uint8|[EReason](../Enums/Reason)|Reason for the Stop/Freeze PDU|
+|uint8|[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|Algorthim to use in computing dead reckoning|
+|uint8|[EDetonationResult](DetonationResult)|The result of a detonation|
+|uint8|[EDISCullingMode](DISCullingMode)|Type of entity culling to perform|
+|uint8|[EEntityStateSendingMode](EntityStateSendingMode)|Type of PDU to send for entity state updates|
+|uint8|[EForceID](ForceID)|Force identifier for an entity|
+|uint8|[EGroundClampingMode](GroundClampingMode)|Type of ground clamping to use for an entity when available|
+|uint8|[EPDUType](PDUType)|Designator for the type of PDU|
+|uint8|[EReason](Reason)|Reason for the Stop/Freeze PDU|
 
 [Back to Top](#dis-enums-and-structs)
 
@@ -56,22 +56,22 @@ None
 
 |Name|Description|
 |---|---|
-|[FArticulationParameters](../Structs/ArticulationParameters)||
-|[FBurstDescriptor](../Structs/BurstDescriptor)||
-|[FClockTime](../Structs/ClockTime)||
-|[FDeadReckoningParameters](../Structs/DeadReckoningParameters)||
-|[FEarthCenteredEarthFixedDouble](../Structs/EarthCenteredEarthFixedDouble)||
-|[FEarthCenteredEarthFixedFloat](../Structs/EarthCenteredEarthFixedFloat)||
-|[FEastNorthUp](../Structs/EastNorthUp)||
-|[FEntityID](../Structs/EntityID)||
-|[FEntityType](../Structs/EntityType)||
-|[FEventID](../Structs/EventID)||
-|[FHeadingPitchRoll](../Structs/HeadingPitchRoll)||
-|[FLatLonHeightDouble](../Structs/LatLonHeightDouble)||
-|[FLatLonHeightFloat](../Structs/LatLonHeightFloat)||
-|[FNorthEastDown](../Structs/NorthEastDown)||
-|[FPsiThetaPhi](../Structs/PsiThetaPhi)||
-|[FWorldOrigin](../Structs/WorldOrigin)||
+|[FArticulationParameters](ArticulationParameters)||
+|[FBurstDescriptor](BurstDescriptor)||
+|[FClockTime](ClockTime)||
+|[FDeadReckoningParameters](DeadReckoningParameters)||
+|[FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble)||
+|[FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)||
+|[FEastNorthUp](EastNorthUp)||
+|[FEntityID](EntityID)||
+|[FEntityType](EntityType)||
+|[FEventID](EventID)||
+|[FHeadingPitchRoll](HeadingPitchRoll)||
+|[FLatLonHeightDouble](LatLonHeightDouble)||
+|[FLatLonHeightFloat](LatLonHeightFloat)||
+|[FNorthEastDown](NorthEastDown)||
+|[FPsiThetaPhi](PsiThetaPhi)||
+|[FWorldOrigin](WorldOrigin)||
 
 [Back to Top](#dis-enums-and-structs)
 

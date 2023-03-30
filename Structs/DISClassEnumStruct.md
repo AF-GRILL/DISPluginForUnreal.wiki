@@ -16,7 +16,7 @@ Mapping of a DIS enumeration to a friendly name and an Unreal actor
 |---|---|---|
 |[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|FriendlyName|Name of the DIS entity to display to the user|
 |[TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>|DISEntity|The Unreal actor that should display for this DIS enumeration|
-|[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<[FEntityType](../Structs/EntityType)\>|AssociatedDISEnumerations|The DIS enumeration to associate with the friendly name and actor|
+|[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<[FEntityType](EntityType)\>|AssociatedDISEnumerations|The DIS enumeration to associate with the friendly name and actor|
 
 [Back to Top](#disclassenumstruct)
 

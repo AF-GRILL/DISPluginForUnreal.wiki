@@ -11,8 +11,8 @@ class UDISClasEnumMappings
 
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
-* [DISEnumsAndStructs.h](./DISEnumsAndStructs)
-* [DISInterface.h](./DISInterface)
+* [DISEnumsAndStructs.h](DISEnumsAndStructs)
+* [DISInterface.h](DISInterface)
 
 [Back to Top](#dis-class-enum-mappings)
 
@@ -22,7 +22,7 @@ class UDISClasEnumMappings
 
 ||||Name|Description|
 |---|---|---:|---|---|
-|Public||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FDISClassEnumStruct](../Structs/DISClassEnumStruct)\>|[DISClassEnumArray](#disclassenumarray)|Array of mappings between DIS enumerations and associated actors|
+|Public||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FDISClassEnumStruct](DISClassEnumStruct)\>|[DISClassEnumArray](#disclassenumarray)|Array of mappings between DIS enumerations and associated actors|
 
 [Back to Top](#dis-class-enum-mappings)
 
@@ -32,7 +32,7 @@ class UDISClasEnumMappings
 
 |Name|Description|
 |---|---|
-|[DISClassEnumStruct](../Structs/DISClassEnumStruct)|Mapping of a DIS enumeration to a friendly name and an Unreal actor|
+|[DISClassEnumStruct](DISClassEnumStruct)|Mapping of a DIS enumeration to a friendly name and an Unreal actor|
 
 [Back to Top](#dis-class-enum-mappings)
 
