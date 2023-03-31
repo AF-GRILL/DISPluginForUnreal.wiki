@@ -44,10 +44,10 @@ class UPDUProcessor
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|
-|Public|virtual|void|[Deinitialize](#deinitialize)()||
-|Protected||void|[HandleOnReceivedUDPBytes](#handle-on-receive-udp-bytes)(const [TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>& Bytes, const [FString](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/FString/)& IPAddress)||
-|Public|virtual|void|[Initialize](#initialize)([FSubsystemCollectionBase](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Subsystems/FSubsystemCollectionBase/)& Collection)||
-|Public||void|[ProcessDISPacket](#process-dis-packets)([TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\> InData)||
+|Public|virtual|void|[Deinitialize](#deinitialize)()|Deinitializes the subsystem.|
+|Protected||void|[HandleOnReceivedUDPBytes](#handle-on-receive-udp-bytes)(const [TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>& Bytes, const [FString](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/FString/)& IPAddress)|Helper function for processing DIS packets. Binds to OnReceivedBytes from the [UDPSubsystem](./UDPSubsystem).|
+|Public|virtual|void|[Initialize](#initialize)([FSubsystemCollectionBase](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Subsystems/FSubsystemCollectionBase/)& Collection)|Initializes the subsystem.|
+|Public||void|[ProcessDISPacket](#process-dis-packets)([TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\> InData)|Processes a given DIS packet to determine the type of packet. Delegates handling of the packet to whatever is bound to the associated PDU type's OnPDUProcessed event.|
 
 [Back to Top](#pdu-processor)
 
@@ -73,6 +73,8 @@ The state of the endianness
 private const unsigned int PDU_TYPE_POSITION = 2
 ```
 
+The position of the PDU Type variable in a UDP packet.
+
 [Back to Top](#pdu-processor)
 
 ---
@@ -86,7 +88,10 @@ public FDetonationPDUProcessed OnDetonationPDUProcessed
 Category: `GRILL DIS|PDU Processor|Events`
 
 Called after a Detonation PDU is processed.  
-Passes the Detonation PDU as a parameter.
+
+|Parameter|Description|
+|---|---|
+|DetonationPDU|The Detonation PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -100,7 +105,29 @@ public FEntityStatePDUProcessed OnEntityStatePDUProcessed
 
 Category: `GRILL DIS|PDU Processor|Events`
 
-Description
+Called after an Entity State PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|EntityStatePDU|The Entity State PDU to be passed to the listeners.|
+
+[Back to Top](#pdu-processor)
+
+---
+
+### On Entity State Update PDU Processed
+
+```cpp
+public FEntityStateUpdatePDUProcessed OnEntityStateUpdatePDUProcessed
+```
+
+Category: `GRILL DIS|PDU Processor|Events`
+
+Called after an Entity State Update PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|EntityStateUpdatePDU|The Entity State Update PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -114,8 +141,11 @@ public FFirePDUProcessed OnFirePDUProcessed
 
 Category: `GRILL DIS|PDU Processor|Events`
 
-Called after a Fire PDU is processed.  
-Passes the Fire PDU as a parameter.
+Called after a Fire PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|FirePDU|The Fire PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -129,8 +159,11 @@ public FRemoveEntityPDUProcessed OnRemoveEntityPDUProcessed
 
 Category: `GRILL DIS|PDU Processor|Events`
 
-Called after a Remove Entity PDU is processed.  
-Passes the Remove Entity PDU as a parameter.
+Called after a Remove Entity PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|RemoveEntityPDU|The Remove Entity PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -144,8 +177,11 @@ public FStartResumePDUProcessed OnStartResumePDUProcessed
 
 Category: `GRILL DIS|PDU Processor|Events`
 
-Called after a Start/Resume PDU is processed.  
-Passes the Start Resume PDU as a parameter.
+Called after a Start/Resume PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|StartResumePDU|The Start Resume PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -159,8 +195,11 @@ public FStopFreezePDUProcessed OnStopFreezePDUProcessed
 
 Category: `GRILL DIS|PDU Processor|Events`
 
-Called after a Stop/Freeze PDU is processed.  
-Passes the Stop Freeze PDU as a parameter.
+Called after a Stop/Freeze PDU is processed.
+
+|Parameter|Description|
+|---|---|
+|StopFreezePDU|The Stop Freeze PDU to be passed to the listeners.|
 
 [Back to Top](#pdu-processor)
 
@@ -169,10 +208,10 @@ Passes the Stop Freeze PDU as a parameter.
 ### Deinitialize
 
 ```cpp
-public
+public virtual void Deinitialize() override
 ```
 
-Description
+Deinitializes the subsystem.
 
 [Back to Top](#pdu-processor)
 
@@ -181,10 +220,19 @@ Description
 ### Handle On Receive UDP Bytes
 
 ```cpp
-protected
+protected void HandleOnReceivedUDPBytes
+(
+	const TArray<uint8>& Bytes,
+	const FString& IPAddress
+)
 ```
 
-Description
+Helper function for processing DIS packets. Binds to [OnReceivedBytes](./UDPSubsystem/#on-received-bytes) from the [UDPSubsystem](./UDPSubsystem).
+
+|Parameter|Description|
+|---|---|
+|Bytes|The received UDP bytes to process into a DIS packet.|
+|IPAddress|The IP address the UDP bytes were received from.|
 
 [Back to Top](#pdu-processor)
 
@@ -194,10 +242,14 @@ Description
 ### Initialize
 
 ```cpp
-public
+public virtual void Initialize(FSubsystemCollectionBase& Collection) override
 ```
 
-Description
+Initializes the subsystem.
+
+|Parameter|Description|
+|---|---|
+|Collection|The collection of all subsystems.|
 
 [Back to Top](#pdu-processor)
 
@@ -207,12 +259,19 @@ Description
 ### Process DIS Packets
 
 ```cpp
-public
+public void ProcessDISPacket
+(
+	TArray<uint8> InData
+)
 ```
 
 Category: `GRILL DIS|PDU Processor`
 
-Description
+Processes a given DIS packet to determine the type of packet. Delegates handling of the packet to whatever is bound to the associated PDU type's OnPDUProcessed event.
+
+|Parameter|Description|
+|---|---|
+|InData|The UDP data to process into a DIS packet.|
 
 [Back to Top](#pdu-processor)
 

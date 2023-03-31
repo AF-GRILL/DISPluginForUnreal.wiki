@@ -425,12 +425,17 @@ Gets the IDs of the connected send sockets, if any.
 ### Initialize
 
 ```cpp
-public virtual void Initialize(FSubsystemCollectionBase& Collection) override
+public virtual void Initialize
+(
+	FSubsystemCollectionBase& Collection
+) override
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Initialization of the subsystem.
+
+|Parameter|Description|
+|---|---|
+|Collection|The collection of all subsystems.|
 
 [Back to Top](#pdu-processor)
 
