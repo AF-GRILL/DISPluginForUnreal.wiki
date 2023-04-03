@@ -1,4 +1,4 @@
-# DIS Game Manger
+# DIS Game Manager
 
 DIS Game Manager
 
@@ -17,7 +17,7 @@ class ADISGameManager
 * [UDPSubsystem](UDPSubsystem)
 * [GameFramework/Info.h](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AInfo/)
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -33,6 +33,7 @@ class ADISGameManager
 |Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[DISClassMappings](#disclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
 |Public||int32|[ExerciseID](#exerciseid)|The Exercise ID of the DIS sim|
 |Private||[AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferencingSystem](#georeferencingsystem)|The Unreal GeoReferencing sytem to use for the DIS sim|
+|Public||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*, [FInitialDISConditions](../Structs/InitialDISConditions)\>|[InitialEntityConditions](#initial-entity-conditions)|Mapping for actor components to look up info on themselves during initialization.|
 |Protected||std::map\<[FEntityID](EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[RawDISActorMappings](#rawdisactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
 |Protected||std::map\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[RawDISClassMappings](#rawdisclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
 |Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FReceiveSocketInfo](ReceiveSocketInfo)\>|[ReceiveSocketsToSetup](#receivesocketstosetup)|Receive sockets to auto setup|
@@ -40,7 +41,7 @@ class ADISGameManager
 |Public||int32|[SiteID](#siteid)|The Site ID of this application instance|
 |Public|Static Const|[FName](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/UObject/FName/)|[SPAWNED_FROM_NETWORK_TAG](#spawned-from-network-tag)|Name used to tag entities that have been spawned from the network|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -65,7 +66,7 @@ class ADISGameManager
 |Private||void|[SpawnNewEntityFromEntityState](#spawnnewentityfromentitystate)([FEntityStatePDU](EntityStatePDU) EntityStatePDUIn)|Spawns a new Unreal actor for given Entity State PDU if mapping exists|
 |Protected|virtual|void|[Tick](#tick)(float DeltaTime)|Function called every frame on this Actor|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -73,10 +74,11 @@ class ADISGameManager
 
 |Name|Description|
 |---|---|
-|[FReceiveSocketInfo](ReceiveSocketInfo)||
-|[FSendSocketInfo](SendSocketInfo)||
+|[FInitialDISConditions](../Structs/InitialDISConditions)|Contains initial conditions for new DIS Entities. These are looked up on the [DIS Receive Component](./DISReceiveComponent) during initialization.|
+|[FReceiveSocketInfo](../Structs/ReceiveSocketInfo)|Contains all needed information for UDP receive sockets.|
+|[FSendSocketInfo](../Structs/SendSocketInfo)|Contains all needed information for UDP send sockets.|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -90,7 +92,7 @@ int32 ApplicationID = 0
 
 The Application ID of this application instance. Valid Application IDs range from 0 to 65535.
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -104,7 +106,7 @@ Whether to automatically connect to all receive IP addresses.
 
 Category: `GRILL DIS|Game Manager|Networking`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -118,7 +120,7 @@ Whether to automatically connect to all send IP addresses
 
 Category: `GRILL DIS|Game Manager|Networking`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -132,7 +134,7 @@ The mapping between DIS Entity IDs and corresponding entity actors.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -146,7 +148,7 @@ The DIS Enumeration Mapping to use for this manager. This dictates the entity en
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -160,7 +162,7 @@ The mapping between DIS Enumerations and corresponding entity classes.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -174,7 +176,7 @@ The Exercise ID of the DIS sim. Valid Exercise IDs range from 0 to 255.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -186,7 +188,19 @@ private AGeoReferencingSystem* GeoReferencingSystem
 
 The Unreal GeoReferencing sytem to use for the DIS sim.
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
+
+---
+
+### Initial Entity Conditions
+
+```cpp
+public TMap<AActor*, FInitialDISConditions> InitialEntityConditions
+```
+
+Mapping for actor components to look up info on themselves during initialization.
+
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -200,7 +214,7 @@ The mapping between DIS Entity IDs and corresponding entity actors.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -214,7 +228,7 @@ The mapping between DIS Enumerations and corresponding entity classes.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -228,7 +242,7 @@ Receive sockets to auto setup. Only available if [AutoConnectReceiveAddresses](#
 
 Category: `GRILL DIS|Game Manager|Networking`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -242,7 +256,7 @@ Send sockets to auto setup. Only available if [AutoConnectSendAddresses](#autoco
 
 Category: `GRILL DIS|Game Manager|Networking`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -256,7 +270,7 @@ The Site ID of this application instance. Valid Site IDs range from 0 to 65535.
 
 Category: `GRILL DIS|Game Manager`
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -268,7 +282,7 @@ public static const FName  static const FName SPAWNED_FROM_NETWORK_TAG
 
 Name used to tag entities that have been spawned from the network.
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -295,7 +309,7 @@ Category: `GRILL DIS|Game Manager`
 |---|
 |True if the addition to the map was successful|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -307,7 +321,7 @@ public ADISGameManager()
 
 Default constructor.
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -321,7 +335,7 @@ Overridable native event for when play begins for this actor.
 
 <https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/BeginPlay/>
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -344,7 +358,7 @@ Retrieves the DISReceiveComponent attached to the actor of the given ID.
 |---|
 |The DISReceiveComponent attached to the actor of the given ID|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -369,7 +383,7 @@ Category: `GRILL DIS|Game Manager`
 |---|
 |The reference to the Game Manager if one is found. Returns null if nothing is found or if multiple exist in the level|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -390,7 +404,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |DetonationPDUIn|The Detonation PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -411,7 +425,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |EntityStatePDUIn|The Entity State PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -432,7 +446,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |EntityStateUpdatePDUIn|The Entity State Update PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -453,7 +467,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |FirePDUIn|The Fire PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -472,7 +486,7 @@ Handles removal of the given actor from the DIS scenario mappings.
 |---|---|
 |DestroyedActor|Actor that was destroyed as part of the DIS scenario|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -493,7 +507,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |RemoveEntityPDUIn|The Remove Entity PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -514,7 +528,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |StartResumePDUIn|The Start/Resume PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -535,7 +549,7 @@ Category: `GRILL DIS|Game Manager`
 |---|---|
 |StopFreezePDUIn|The Stop/Freeze PDU to pass to the appropriate entity|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -560,7 +574,7 @@ Category: `GRILL DIS|Game Manager`
 |---|
 |True if an entry was removed, false otherwise|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -579,7 +593,7 @@ Spawns a new Unreal actor for given Entity State PDU if mapping exists.
 |---|---|
 |EntityStatePDUIn|The entity state PDU representing the entity to spawn|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---
 
@@ -600,6 +614,6 @@ Function called every frame on this Actor. Override this function to implement c
 |---|---|
 |DeltaTime|Game time elapsed during last frame modified by the time dilation|
 
-[Back to Top](#dis-game-manger)
+[Back to Top](#dis-game-manager)
 
 ---

@@ -101,9 +101,9 @@ class UDISSendComponent
 public EDeadReckoningAlgorithm DeadReckoningAlgorithm = EDeadReckoningAlgorithm::Static
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`
-
 The dead reckoning algorithm to use.
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`
 
 [Back to Top](#dis-send-component)
 
@@ -115,11 +115,11 @@ The dead reckoning algorithm to use.
 public float DeadReckoningOrientationThresholdDegrees = 3
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`  
-Minimum Value: `0`
-
 The orientation threshold to use for dead reckoning. If the dead reckoning orientation deviates more than this value away from the actual orientation, a new Entity State PDU will be sent.  
 This value should be in degrees.
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`  
+Minimum Value: `0`
 
 [Back to Top](#dis-send-component)
 
@@ -131,11 +131,11 @@ This value should be in degrees.
 public float DeadReckoningPositionThresholdMeters = 1
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`  
-Minimum Value: `0`
-
 The position threshold to use for dead reckoning. If the dead reckoning position deviates more than this value away from the actual position in any axis, a new Entity State PDU will be sent.  
 This value should be in meters.
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`  
+Minimum Value: `0`
 
 [Back to Top](#dis-send-component)
 
@@ -171,11 +171,11 @@ A reference to the DIS game manager.
 public float DISHeartbeatSeconds = 5.0f
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`  
-Minimum Value: `0`
-
 How often an Entity State PDU should be sent out for this entity.  
 Timer gets reset if an Entity State PDU gets sent out by this component by another means (ex: threshold clipping).
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`  
+Minimum Value: `0`
 
 [Back to Top](#dis-send-component)
 
@@ -187,10 +187,10 @@ Timer gets reset if an Entity State PDU gets sent out by this component by anoth
 public int32 EntityAppearance = 0
 ```
 
+Specifies the dynamic changes to the entities appearance attributes.
+
 Category: `GRILL DIS|DIS Send Component|DIS Settings`  
 Minimum Value: `0`
-
-Specifies the dynamic changes to the entities appearance attributes.
 
 [Back to Top](#dis-send-component)
 
@@ -202,10 +202,10 @@ Specifies the dynamic changes to the entities appearance attributes.
 public int32 EntityCapabilities = 0
 ```
 
+The DIS Capabilities that the entity should have. Int representation of a collection of boolean fields which describe the capabilities of the entity.
+
 Category: `GRILL DIS|DIS Send Component|DIS Settings`  
 Minimum Value: `0`
-
-The DIS Capabilities that the entity should have. Int representation of a collection of boolean fields which describe the capabilities of the entity.
 
 [Back to Top](#dis-send-component)
 
@@ -217,9 +217,9 @@ The DIS Capabilities that the entity should have. Int representation of a collec
 public EForceID EntityForceID
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Info`
-
 The Force ID of the associated entity. Specifies the team or side the DIS entity is on.
+
+Category: `GRILL DIS|DIS Send Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -231,9 +231,9 @@ The Force ID of the associated entity. Specifies the team or side the DIS entity
 public FEntityID EntityID
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Info`
-
 The Entity ID of the associated entity. Each Entity ID should be unique to an entity in the sim.
+
+Category: `GRILL DIS|DIS Send Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -245,10 +245,10 @@ The Entity ID of the associated entity. Each Entity ID should be unique to an en
 public FString EntityMarking
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Info`
-
 The Entity Marking of the associated entity. Designates a friendly name for the DIS entity.  
 Max of 11 characters should be used. If more than 11 are used, it will be truncated.
+
+Category: `GRILL DIS|DIS Send Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -260,11 +260,11 @@ Max of 11 characters should be used. If more than 11 are used, it will be trunca
 public float EntityStateCalculationRate = 0.1f
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`  
-Minimum Value: `0.01`
-
 The rate at which the timer that calculates the current linear velocity, linear acceleration, and angular acceleration of the entity gets executed.  
 The values calculated by this timer get utilized when forming an Entity State PDU.
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`  
+Minimum Value: `0.01`
 
 [Back to Top](#dis-send-component)
 
@@ -276,11 +276,11 @@ The values calculated by this timer get utilized when forming an Entity State PD
 public EEntityStateSendingMode EntityStatePDUSendingMode
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Settings`
-
 The sending mode that this entity should use for Entity State PDUs.  
 Dictates if none are sent, Entity State PDUs are sent, or Entity State Update PDUs are sent.  
 Distribution of Entity State PDUs are handled internally by the DIS Component via the overridable "SendEntityStatePDU" function.
+
+Category: `GRILL DIS|DIS Send Component|DIS Settings`
 
 [Back to Top](#dis-send-component)
 
@@ -292,10 +292,10 @@ Distribution of Entity State PDUs are handled internally by the DIS Component vi
 public FEntityType EntityType
 ```
 
-Category: `GRILL DIS|DIS Send Component|DIS Info`
-
 The Entity Type of the associated entity. Specifies the kind of entity, the country of design,  
 the domain, the specific identification of the entity, and any extra information necessary for describing the entity.
+
+Category: `GRILL DIS|DIS Send Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -415,9 +415,9 @@ The Unreal rotation at the last calculation step.
 public FEntityStatePDU MostRecentDeadReckonedEntityStatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The most recent Dead Reckoned Entity State PDU that has been calculated.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -429,9 +429,9 @@ The most recent Dead Reckoned Entity State PDU that has been calculated.
 public FEntityStatePDU MostRecentEntityStatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The most recent Entity State PDU that has been received.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-send-component)
 
@@ -503,10 +503,10 @@ Called  when the game starts.
 public FVector CalculateAngularVelocity()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Calculates the Angular Velocity of the entity that this component is attached to.  
 Returns an FVector containing the angular velocity in radians per second.
+
+Category: `GRILL DIS|DIS Send Component`
 
 [Back to Top](#dis-send-component)
 
@@ -523,9 +523,9 @@ public void CalculateBodyLinearVelocityAndAcceleration
 )
 ```
 
-Category: `GRILL DIS|DIS Send Component`
+Calculates the Linear Velocity and Linear Acceleration of the entity that this component is attached to. Calculates them in terms of entity body coordinates. 
 
-Calculates the Linear Velocity and Linear Acceleration of the entity that this component is attached to. Calculates them in terms of entity body coordinates.  
+Category: `GRILL DIS|DIS Send Component` 
 
 |Parameter|Description|
 |---|---|
@@ -547,9 +547,9 @@ public void CalculateECEFLinearVelocityAndAcceleration
 )
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Calculates the Linear Velocity and Linear Acceleration of the entity that this component is attached to. Calculates them in terms of ECEF coordinates.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Parameter|Description|
 |---|---|
@@ -566,9 +566,9 @@ Calculates the Linear Velocity and Linear Acceleration of the entity that this c
 public bool CheckDeadReckoningThreshold()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Compares the current Dead Reckoning location/orientation to the actual location/orientation of the entity.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Returns|
 |---|
@@ -584,9 +584,9 @@ Compares the current Dead Reckoning location/orientation to the actual location/
 public bool CheckOrientationMatrixThreshold()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Checks whether or not the orientation threshold between the actual orientation and Dead Reckoning orientation has been exceeded. Utilizes matrices to calculate it.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Returns|
 |---|
@@ -602,9 +602,9 @@ Checks whether or not the orientation threshold between the actual orientation a
 public bool CheckOrientationQuaternionThreshold()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Checks whether or not the orientation threshold between the actual orientation and Dead Reckoning orientation has been exceeded. Utilizes quaternions to calculate it.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Returns|
 |---|
@@ -662,9 +662,9 @@ Overridable function called whenever this actor is being removed from a level.
 public FEntityStatePDU FormEntityStatePDU()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Forms an Entity State PDU based on current known information about the Entity.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Returns|
 |---|
@@ -680,9 +680,9 @@ Forms an Entity State PDU based on current known information about the Entity.
 public bool SendEntityStatePDU()
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Attempts to send an updated Entity State or Entity State Update PDU. Checks Dead Reckoning threshold prior to sending.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Returns|
 |---|
@@ -701,9 +701,9 @@ public void SetDeadReckoningAlgorithm
 )
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Updates the Dead Reckoning algorithm being used by the Send Component.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Parameter|Description|
 |---|---|
@@ -722,9 +722,9 @@ public void SetEntityAppearance
 )
 ```
 
-Category: `GRILL DIS|DIS Send Component`
-
 Updates the appearance of the entity.
+
+Category: `GRILL DIS|DIS Send Component`
 
 |Parameter|Description|
 |---|---|

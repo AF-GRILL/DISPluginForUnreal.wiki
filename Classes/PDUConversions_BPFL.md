@@ -56,9 +56,9 @@ public static TArray<uint8> ConvertDetonationPDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a detonation PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -77,9 +77,9 @@ public static TArray<uint8> ConvertEntityInfoFamilyPDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts an information family PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -102,9 +102,9 @@ public static TArray<uint8> ConvertEntityStatePDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts an entity state PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -127,9 +127,9 @@ public static TArray<uint8> ConvertEntityStateUpdatePDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts an entity state update PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Paramerter|Description|
 |---|---|
@@ -152,9 +152,9 @@ public static TArray<uint8> ConvertFirePDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a fire PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -177,9 +177,9 @@ public static TArray<uint8> ConvertPDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a PDU into bytes
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -225,9 +225,9 @@ public static TArary<uint8> ConvertSimManagementFamilyPDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a simulation management family PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -250,9 +250,9 @@ public static TArary<uint8> ConvertStartResumePDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a start/resume PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -275,9 +275,9 @@ public static TArary<uint8> ConvertStopFreezePDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a stop/freeze PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|
@@ -300,9 +300,9 @@ public static TArary<uint8> ConvertWarfareFamilyPDUToBytes
 )
 ```
 
-Category: `GRILL DIS|PDU Conversions`
-
 Converts a warfare family PDU into bytes.
+
+Category: `GRILL DIS|PDU Conversions`
 
 |Parameter|Description|
 |---|---|

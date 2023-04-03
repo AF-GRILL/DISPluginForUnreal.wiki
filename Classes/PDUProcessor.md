@@ -85,9 +85,9 @@ The position of the PDU Type variable in a UDP packet.
 public FDetonationPDUProcessed OnDetonationPDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
+Called after a Detonation PDU is processed.
 
-Called after a Detonation PDU is processed.  
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -103,9 +103,9 @@ Called after a Detonation PDU is processed.
 public FEntityStatePDUProcessed OnEntityStatePDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after an Entity State PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -121,9 +121,9 @@ Called after an Entity State PDU is processed.
 public FEntityStateUpdatePDUProcessed OnEntityStateUpdatePDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after an Entity State Update PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -139,9 +139,9 @@ Called after an Entity State Update PDU is processed.
 public FFirePDUProcessed OnFirePDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after a Fire PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -157,9 +157,9 @@ Called after a Fire PDU is processed.
 public FRemoveEntityPDUProcessed OnRemoveEntityPDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after a Remove Entity PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -175,9 +175,9 @@ Called after a Remove Entity PDU is processed.
 public FStartResumePDUProcessed OnStartResumePDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after a Start/Resume PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -193,9 +193,9 @@ Called after a Start/Resume PDU is processed.
 public FStopFreezePDUProcessed OnStopFreezePDUProcessed
 ```
 
-Category: `GRILL DIS|PDU Processor|Events`
-
 Called after a Stop/Freeze PDU is processed.
+
+Category: `GRILL DIS|PDU Processor|Events`
 
 |Parameter|Description|
 |---|---|
@@ -265,9 +265,9 @@ public void ProcessDISPacket
 )
 ```
 
-Category: `GRILL DIS|PDU Processor`
-
 Processes a given DIS packet to determine the type of packet. Delegates handling of the packet to whatever is bound to the associated PDU type's OnPDUProcessed event.
+
+Category: `GRILL DIS|PDU Processor`
 
 |Parameter|Description|
 |---|---|

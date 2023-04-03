@@ -106,10 +106,10 @@ class UDISReceiveComponent
 public float DeadReckoningSmoothingPeriodSeconds = 0.5f
 ```
 
+Number of seconds to smooth between dead reckoned information and packet information if dead reckoning is enabled.
+
 Category: `GRILL DIS|DIS Receive Component|DIS Settings`  
 Edit Condition: ```PerformDeadReckoning && PerformDeadReckoningSmoothing```
-
-Number of seconds to smooth between dead reckoned information and packet information if dead reckoning is enabled.
 
 [Back to Top](#dis-receive-component)
 
@@ -133,9 +133,9 @@ The time in seconds since the last PDU was received.
 public float DISCullingDistance = 0.0f
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 The distance in Unreal units from the camera that culling should begin happening.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -147,10 +147,10 @@ The distance in Unreal units from the camera that culling should begin happening
 EDISCullingMode DISCullingMode = EDISCullingMode::None
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 Determines what all DIS info should be culled. Allows for updates to happen less frequently for entities that aren't currently important.  
 The distance that culling should happen is handled by the DISCullingDistance variable.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -162,9 +162,9 @@ The distance that culling should happen is handled by the DISCullingDistance var
 public float DISTimeoutSeconds = 30.0f
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 The time to live for the entity. Gets reset every time a new Entity State PDU is received by the sim.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -188,9 +188,9 @@ The difference between the entity's current and previous ECEF locations.
 public EForceID EntityForceID
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The Force ID of the associated entity. Specifies the team or side the DIS entity is on.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -202,9 +202,9 @@ The Force ID of the associated entity. Specifies the team or side the DIS entity
 public FEntityID EntityID
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The Entity ID of the associated entity. Each Entity ID should be unique to an entity in the sim.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -216,10 +216,10 @@ The Entity ID of the associated entity. Each Entity ID should be unique to an en
 public FString EntityMarking
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The Entity Marking of the associated entity. Designates a friendly name for the DIS entity.  
 Max of 11 characters should be used. If more than 11 are used, it will be truncated.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -243,9 +243,9 @@ The difference between the entity's current and previous rotations.
 public FEntityType EntityType
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The Entity Type of the associated entity. Specifies the kind of entity, the country of design, the domain, the specific identification of the entity, and any extra information necessary for describing the entity.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -269,9 +269,9 @@ A reference to the Unreal Engine georeferencing system.
 public TEnumAsByte<ETraceTypeQuery> GoundClampingCollisionChannel = UEngineTypes::ConvertToTraceType(ECollisionChannel::ECC_Visibility)
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 The collision channel to use for ground clamping.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -283,9 +283,9 @@ The collision channel to use for ground clamping.
 public FDateTime LatestEntityStatePDUTimestamp
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The timestamp that the most recent Entity State PDU was received at by the DISComponent.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -297,9 +297,9 @@ The timestamp that the most recent Entity State PDU was received at by the DISCo
 public FEntityStatePDU MostRecentDeadReckonedEntityStatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The most recent Dead Reckoned Entity State PDU that has been calculated.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -311,9 +311,9 @@ The most recent Dead Reckoned Entity State PDU that has been calculated.
 public FEntityStatePDU MostRecentEntityStatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 The most recent Entity State PDU that has been received.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -337,9 +337,9 @@ The number of entity state pdus that have been received for this entity.
 public bool PerformDeadReckoning = true
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 Whether or not dead reckoning should be performed for this entity.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -351,11 +351,11 @@ Whether or not dead reckoning should be performed for this entity.
 public bool PerformDeadReckoningSmoothing = true
 ```
 
+Whether or not dead reckoning should be locally smoothed for this entity.
+
 Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 Edit Condition: `PerformDeadReckoning`
-
-Whether or not dead reckoning should be locally smoothed for this entity.
 
 [Back to Top](#dis-receive-component)
 
@@ -367,9 +367,9 @@ Whether or not dead reckoning should be locally smoothed for this entity.
 public EGroundClampingMode PerformGroundClamping = EGroundClampingMode::GroundClampWithDISOptions
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Settings`
-
 Determines how this entity should be ground clamped.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Settings`
 
 [Back to Top](#dis-receive-component)
 
@@ -381,9 +381,9 @@ Determines how this entity should be ground clamped.
 public bool SpawnedFromNetwork = false
 ```
 
-Category: `GRILL DIS|DIS Receive Component|DIS Info`
-
 Whether or not the associated entity was spawned by the network or not.
+
+Category: `GRILL DIS|DIS Receive Component|DIS Info`
 
 [Back to Top](#dis-receive-component)
 
@@ -395,10 +395,10 @@ Whether or not the associated entity was spawned by the network or not.
 public FDeadReckoningUpdate OnDeadReckoningUpdate
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a dead reckoning update is performed by the component.  
 Passes out an Entity State PDU with updated dead reckoning variables as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -410,13 +410,13 @@ Passes out an Entity State PDU with updated dead reckoning variables as a parame
 public FGroundClampingUpdate OnGroundClampingUpdate
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after Ground Clamping is performed by the component.  
 Passes ground clamp transforms (if clamping multiple points) as a parameter.
 
 NOTE: Gets called after receiving Entity State PDUs or finishing Dead Reckoning Updates if Ground Clamping is enabled on the DISComponent.  
 Respective Entity State and Dead Reckoning events are called first. Implementing Ground Clamping location updates on top of these event may cause jitter in actor location.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -428,10 +428,10 @@ Respective Entity State and Dead Reckoning events are called first. Implementing
 public FReceivedDetonationPDU OnReceivedDetonationPDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a Detonation PDU is received by the component.  
 Passes the Detonation PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -443,10 +443,10 @@ Passes the Detonation PDU that was received as a parameter.
 public FReceivedEntityStatePDU OnReceivedEntityStatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after an Entity State PDU is received by the component. The component updates associated variables prior to broadcasting this event.  
 Passes the Entity State PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -458,10 +458,10 @@ Passes the Entity State PDU that was received as a parameter.
 public FReceivedEntityStateUpdatePDU OnReceivedEntityStateUpdatePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after an Entity State Update PDU is received by the component. The component updates associated variables prior to broadcasting this event.  
 Passes the Entity State Update PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -473,10 +473,10 @@ Passes the Entity State Update PDU that was received as a parameter.
 public FReceivedFirePDU OnReceivedFirePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a Fire PDU is received by the component.  
 Passes the Fire PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -488,10 +488,10 @@ Passes the Fire PDU that was received as a parameter.
 public FReceivedRemoveEntityPDU OnReceivedRemoveEntityPDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a Remove Entity PDU is received by the component.  
 Passes the Remove Entity PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -503,10 +503,10 @@ Passes the Remove Entity PDU that was received as a parameter.
 public FReceivedStartResumePDU OnReceivedStartResumePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a Start/Resume PDU is received by the component.  
 Passes the Start/Resume PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -518,10 +518,10 @@ Passes the Start/Resume PDU that was received as a parameter.
 public FReceivedStopFreezePDU OnReceivedStopFreezePDU
 ```
 
-Category: `GRILL DIS|DIS Receive Component|Event`
-
 Called after a Stop/Freeze PDU is received by the component.  
 Passes the Stop/Freeze PDU that was received as a parameter.
+
+Category: `GRILL DIS|DIS Receive Component|Event`
 
 [Back to Top](#dis-receive-component)
 
@@ -576,9 +576,9 @@ Calculates the dead reckoned PDU with given time DeltaTime.
 public void GroundClamping()
 ```
 
-Category: `GRILL DIS|DIS Receive Component`
-
 Clamps an entity to the ground. Should call OnGroundClampingUpdate event when finished.
+
+Category: `GRILL DIS|DIS Receive Component`
 
 [Back to Top](#dis-receive-component)
 

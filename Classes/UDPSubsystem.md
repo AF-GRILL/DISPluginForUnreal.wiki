@@ -68,6 +68,18 @@ class UUDPSubsystem
 
 ---
 
+## Stucts
+
+|Name|Description|
+|---|---|
+|[FReceiveSocketMapValue](../Structs/ReceiveSocketMapValue)|Contains all needed information for UDP send sockets.|
+|[FReceiveSocketSettings](../Structs/ReceiveSocketSettings)|Contains related settings needed for UDP receive sockets.|
+|[FSendSocketSettings](../Structs/SendSocketSettings)|Contains related settings needed for UDP send sockets.|
+
+[Back to Top](#udp-subsystem)
+
+---
+
 ## Details
 
 ### All Receive Sockets
@@ -148,9 +160,9 @@ The total number of send sockets that have been opened whether closed or not.
 public FUDPMessageSignature OnReceivedBytes
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Called after bytes are received by a bound UDP socket.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -167,9 +179,9 @@ Called after bytes are received by a bound UDP socket.
 public FUDPReceiveSocketStateSignature OnReceiveSocketClosed
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Called after a receive UDP socket has been closed.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -187,9 +199,9 @@ Called after a receive UDP socket has been closed.
 public FUDPReceiveSocketStateSignature OnReceiveSocketOpened
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Called after a new receive UDP socket is opened.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -207,9 +219,9 @@ Called after a new receive UDP socket is opened.
 public FUDPSendSocketStateSignature OnSendSocketClosed
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Called after a send UDP socket has been closed.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -229,9 +241,9 @@ Called after a send UDP socket has been closed.
 public FUDPSendSocketStateSignature OnSendSocketOpened
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Called after a send UDP socket has been opened.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -251,9 +263,9 @@ Called after a send UDP socket has been opened.
 public bool AnyConnectedSockets()
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Checks whether there are any connected receive or send sockets.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Returns|
 |---|
@@ -269,9 +281,9 @@ Checks whether there are any connected receive or send sockets.
 public bool CloseAllReceiveSockets()
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Closes all opened receive sockets.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Returns|
 |---|
@@ -287,9 +299,9 @@ Closes all opened receive sockets.
 public bool CloseAllSendSockets()
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Closes all opened send sockets.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Returns|
 |---|
@@ -308,9 +320,9 @@ public bool CloseReceiveSocket
 )
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Closes the opened receive socket with the given ID.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -333,9 +345,9 @@ public bool CloseSendSocket
 )
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Closes the opened send socket with the given ID.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -370,9 +382,9 @@ public bool EmitBytes
 )
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Sends bytes over all opened send sockets.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -392,9 +404,9 @@ Sends bytes over all opened send sockets.
 public TArray<int32> GetConnectedReceiveSocketIDs()
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Gets the IDs of the connected receive sockets, if any.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Returns|
 |---|
@@ -410,9 +422,9 @@ Gets the IDs of the connected receive sockets, if any.
 public TArray<int32> GetConnectedSendSocketIDs()
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Gets the IDs of the connected send sockets, if any.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Returns|
 |---|
@@ -453,9 +465,9 @@ public bool OpenReceiveSocket
 )
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Opens a new UDP receive socket at the given IP address and port. Closes an opened connection if there was one prior to creating a new one.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|
@@ -484,9 +496,9 @@ public bool OpenSendSocket
 )
 ```
 
-Category: `GRILL DIS|UDP Subsystem|Events`
-
 Opens a new UDP send socket at the given IP address and port. Closes an opened connection if there was one prior to creating a new one.
+
+Category: `GRILL DIS|UDP Subsystem|Events`
 
 |Parameter|Description|
 |---|---|

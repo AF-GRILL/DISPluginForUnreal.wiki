@@ -12,13 +12,13 @@ struct FReceiveSocketSettings
 
 ## Members
 
-|Access||Name|Description|
-||---:|---|---|
-|||bool|[AllowLoopback](#allow-loopback)|Whether or not this receive socket should receive traffic loopback.|
-|||int32|[BufferSize](#buffer-size)|The byte size of the buffer for this receive socket.|
-|||bool|[ReceiveDataOnGameThread](#receive-data-on-game-thread)| Whether we should process our data on the gamethread or the UDP thread.|
-|||[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[SocketDescription](#socket-description)|The description of this receive socket.|
-|||bool|[UseMulticast](#use-multicast)|Whether or not this receive socket will be utilizing multicast.|
+|Type|Name|Description|
+|---:|---|---|
+|bool|[AllowLoopback](#allow-loopback)|Whether or not this receive socket should receive traffic loopback.|
+|int32|[BufferSize](#buffer-size)|The byte size of the buffer for this receive socket.|
+|bool|[ReceiveDataOnGameThread](#receive-data-on-game-thread)| Whether we should process our data on the gamethread or the UDP thread.|
+|[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[SocketDescription](#socket-description)|The description of this receive socket.|
+|bool|[UseMulticast](#use-multicast)|Whether or not this receive socket will be utilizing multicast.|
 
 [Back to Top](#receive-socket-settings)
 

@@ -1,4 +1,4 @@
-# ArticulationParameters
+# Articulation Parameters
 
 Articulation Parameters
 
@@ -6,7 +6,7 @@ Articulation Parameters
 struct FArticulationParameters
 ```
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -21,18 +21,23 @@ struct FArticulationParameters
 |float|[ParameterValue](#parametervalue)|The parameter value as defined by the ParameterType variable. Will only be utilized if the Parameter Type Designator is an articulated part (0)|
 |int32|[PartAttachedTo](#partattachedto)|The ID of the part to which this part is attached|
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
+## Constructors
+
+|Name|Description|
+|---|---|
+|[FArticulationParameters](#farticulationparameters)()|Default constructor|
+
 ## Functions
 
-||Name|Description|
+|Return|Name|Description|
 |---:|---|---|
-||[FArticulationParameters](#farticulationparameters)()|Default constructor|
 |[DIS::ArticulationParameter](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1ArticulationParameter.html)|[ToOpenDIS](#toopendis)()|Conversion to OpenDIS ArticulationParameter struct|
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -48,7 +53,7 @@ The type of the entity. Will only be utilized if the Parameter Type Designator i
 
 Category: `GRILL DIS|Structs`
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -64,7 +69,7 @@ Category: `GRILL DIS|Structs`
 
 Range: [0, 255]
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -78,7 +83,7 @@ The type class (multiples of 32 in the range 1,024 - 4,294,967,264) and type met
 
 Category: `GRILL DIS|Structs`
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -88,13 +93,13 @@ Category: `GRILL DIS|Structs`
 int32 ParameterTypeDesignator
 ```
 
-Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field.
-
 Category: `GRILL DIS|Structs`
 
 Range: [0, 1]
 
-[Back to Top](#articulationparameters)
+Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field.
+
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -104,11 +109,11 @@ Range: [0, 1]
 float ParameterValue
 ```
 
-The parameter value as defined by the ParameterType variable. Will only be utilized if the Parameter Type Designator is an articulated part (0).
-
 Category: `GRILL DIS|Structs`
 
-[Back to Top](#articulationparameters)
+The parameter value as defined by the ParameterType variable. Will only be utilized if the Parameter Type Designator is an articulated part (0).
+
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -118,13 +123,13 @@ Category: `GRILL DIS|Structs`
 int32 PartAttachedTo
 ```
 
-The ID of the part to which this part is attached.
-
 Category: `GRILL DIS|Structs`
 
 Range: [0, 65535]
 
-[Back to Top](#articulationparameters)
+The ID of the part to which this part is attached.
+
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -136,7 +141,7 @@ FArctiulationParameters()
 
 Default constructor
 
-[Back to Top](#articulationparameters)
+[Back to Top](#articulation-parameters)
 
 ---
 
@@ -148,6 +153,10 @@ DIS::ArticulationParameter ToOpenDIS() const
 
 Conversion to OpenDIS ArticulationParameter struct.
 
-[Back to Top](#articulationparameters)
+|Returns|
+|---|
+|The OpenDIS ArticulationParameter struct representation of this [FArctiulationParameters](#articulation-parameters).|
+
+[Back to Top](#articulation-parameters)
 
 ---

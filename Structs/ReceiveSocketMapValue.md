@@ -12,10 +12,10 @@ struct FReceiveSocketMapValue
 
 ## Members
 
-|Access||Name|Description|
-||---:|---|---|
-|||[FSocket](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Sockets/FSocket/)*|[ReceiveSocket](#receive-socket)|The receive socket associated with this mapping value|
-|||[FUdpSocketReceiver](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Networking/Common/FUdpSocketReceiver/)*|[UDPReceiver](#udp-receiver)|The UDP socket receiver associated with this mapping value|
+|Type|Name|Description|
+|---:|---|---|
+|[FSocket](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Sockets/FSocket/)*|[ReceiveSocket](#receive-socket)|The receive socket associated with this mapping value|
+|[FUdpSocketReceiver](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Networking/Common/FUdpSocketReceiver/)*|[UDPReceiver](#udp-receiver)|The UDP socket receiver associated with this mapping value|
 
 [Back to Top](#receive-socket-map-value)
 
