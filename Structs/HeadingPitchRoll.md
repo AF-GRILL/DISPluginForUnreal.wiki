@@ -1,6 +1,6 @@
 # Heading Pitch Roll
 
-Heading Pitch Roll
+Contains information for the 3-dimensional rotation values for heading, pitch, and roll.
 
 ```cpp
 struct FHeadingPitchRoll

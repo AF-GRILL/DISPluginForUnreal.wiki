@@ -1,6 +1,6 @@
 # Dead Reckoning BPFL
 
-Dead Reckoning Blueprint Function Library
+Dead Reckoning Blueprint Function Library. Houses functions for performing dead reckoning.
 
 ```cpp
 class UDeadReckoning_BPFL

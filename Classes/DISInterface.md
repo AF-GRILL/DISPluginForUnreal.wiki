@@ -1,6 +1,6 @@
 # DIS Interface
 
-DIS Interface
+The DIS Interface is used for getting the DIS Send and Receive components from needed DIS Entities.
 
 ```cpp
 class UDISInterface

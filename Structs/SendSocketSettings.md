@@ -1,6 +1,6 @@
 # Send Socket Settings
 
-Send Socket Settings
+Settings that all UDP Send Sockets should contain.
 
 ```cpp
 struct FSendSocketSettings

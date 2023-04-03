@@ -1,6 +1,6 @@
 # Dead Reckoning Parameters
 
-Dead Reckoning Parameters
+Contains information for performing dead reckoning in the DIS standard.
 
 ```cpp
 struct FDeadReckoningParameters

@@ -1,6 +1,6 @@
 # Articulation Parameters
 
-Articulation Parameters
+Represents the specification of articulation parameters for movable parts and attached parts of a DIS entity
 
 ```cpp
 struct FArticulationParameters

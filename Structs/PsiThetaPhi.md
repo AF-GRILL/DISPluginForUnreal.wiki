@@ -1,6 +1,6 @@
 # Psi Theta Phi
 
-Psi Theta Phi
+Contains information for the 3-dimensional rotation values for psi, theta, and phi.
 
 ```cpp
 struct FPsiThetaPhi
@@ -27,7 +27,7 @@ struct FPsiThetaPhi
 |Name|Description|
 |---|---|
 |[FPsiThetaPhi](#fpsithetaphi-default)()|Default constructor|
-|[FPsiThetaPhi](#fpsithetaphi-float)(const float Psi, const float Theta, const float Phi)|Constructor that takes in float-precision psi, theta, phi values|
+|[FPsiThetaPhi](#fpsithetaphi-float)(const float Psi, const float Theta, const float Phi)|Constructor that takes in float-precision psi, theta, phi values.|
 |[FPsiThetaPhi](#fpsithetaphi-unreal)|Constructor that takes in an [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/) value.|
 
 [Back to Top](#psi-theta-phi)

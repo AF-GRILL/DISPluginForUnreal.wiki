@@ -1,10 +1,10 @@
 # DISClassEnumStruct
 
+Mapping of a DIS enumeration to a friendly name and an Unreal actor
+
 ```cpp
 struct FDISClassEnumStruct
 ```
-
-Mapping of a DIS enumeration to a friendly name and an Unreal actor
 
 [Back to Top](#disclassenumstruct)
 

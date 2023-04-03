@@ -1,6 +1,6 @@
 # Send Socket Info
 
-Send Socket Info
+Contains information for setting up a send socket.
 
 ```cpp
 struct FSendSocketInfo

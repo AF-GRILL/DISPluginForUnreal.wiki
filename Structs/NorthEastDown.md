@@ -1,6 +1,6 @@
 # North East Down
 
-North East Down
+Container for vectors for north, east, and down directions.
 
 ```cpp
 struct FNorthEastDown

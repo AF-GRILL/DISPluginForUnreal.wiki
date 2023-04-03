@@ -1,6 +1,6 @@
 # PDU Conversions BPFL
 
-PDU Conversions Blueprint Function Library
+PDU Conversions Blueprint Function Library. Houses functions for converting PDU structs to bytes prior to sending out via a UDP send socket.
 
 ```cpp
 class UPDUConversions_BPFL

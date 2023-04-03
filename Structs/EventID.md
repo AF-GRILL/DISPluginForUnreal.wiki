@@ -1,6 +1,6 @@
 # Event ID
 
-Event ID
+Container for Event ID information. An Event ID is utilized to identify various events that occur in a DIS scenario.
 
 ```cpp
 struct FEventID

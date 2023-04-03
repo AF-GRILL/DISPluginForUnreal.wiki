@@ -1,6 +1,8 @@
 # DIS Game Manager
 
-DIS Game Manager
+The DIS Game Manager contains the main portion of logic for the GRILL DIS plugin.
+It handles the tracking of DIS Entities in the game, spawning of new ones, and delegation of DIS packets to the appropriate DIS Entity.
+It also provides the main interface in the Details panel in Unreal Engine for users to modify DIS settings in.
 
 ```cpp
 class ADISGameManager
@@ -39,7 +41,6 @@ class ADISGameManager
 |Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FReceiveSocketInfo](ReceiveSocketInfo)\>|[ReceiveSocketsToSetup](#receivesocketstosetup)|Receive sockets to auto setup|
 |Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FSendSocketInfo](SendSocketInfo)\>|[SendSocketsToSetup](#sendsocketstosetup)|Send sockets to auto setup|
 |Public||int32|[SiteID](#siteid)|The Site ID of this application instance|
-|Public|Static Const|[FName](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/UObject/FName/)|[SPAWNED_FROM_NETWORK_TAG](#spawned-from-network-tag)|Name used to tag entities that have been spawned from the network|
 
 [Back to Top](#dis-game-manager)
 
@@ -269,18 +270,6 @@ public int32 SiteID = 0
 The Site ID of this application instance. Valid Site IDs range from 0 to 65535.
 
 Category: `GRILL DIS|Game Manager`
-
-[Back to Top](#dis-game-manager)
-
----
-
-### SPAWNED FROM NETWORK TAG
-
-```cpp
-public static const FName  static const FName SPAWNED_FROM_NETWORK_TAG
-```
-
-Name used to tag entities that have been spawned from the network.
 
 [Back to Top](#dis-game-manager)
 

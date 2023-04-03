@@ -1,6 +1,6 @@
 # Receive Socket Map Value
 
-Receive Socket Map Value
+Contains info for UDP Receive sockets that have been set up and their associated UDP receivers.
 
 ```cpp
 struct FReceiveSocketMapValue

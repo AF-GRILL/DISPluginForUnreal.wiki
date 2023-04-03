@@ -1,6 +1,6 @@
 # Clock Time
 
-Clock Time
+Represents time measurements for the DIS standard.
 
 ```cpp
 struct FClockTime

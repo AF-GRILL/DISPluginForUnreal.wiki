@@ -1,6 +1,6 @@
 # Entity ID
 
-Entity ID
+Container for Entity ID information. Each Entity in a DIS exercise shall be assigned an Entity ID unique to the exercise.
 
 ```cpp
 struct FEntityID

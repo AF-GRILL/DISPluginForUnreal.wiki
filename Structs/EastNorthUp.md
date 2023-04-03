@@ -1,6 +1,6 @@
 # East North Up
 
-East North Up
+Container for vectors for east, north, and up directions.
 
 ```cpp
 struct FEastNorthUp

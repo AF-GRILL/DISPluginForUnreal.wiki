@@ -1,6 +1,6 @@
 # World Origin
 
-World Origin
+Holds geospatial variables pertaining to the location and orientation of the Unreal Engine world origin.
 
 ```cpp
 struct FWorldOrigin

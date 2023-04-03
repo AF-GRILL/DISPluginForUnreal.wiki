@@ -1,6 +1,6 @@
 # Receive Socket Settings
 
-Receive Socket Settings
+Settings that all UDP Receive Sockets should contain.
 
 ```cpp
 struct FReceiveSocketSettings

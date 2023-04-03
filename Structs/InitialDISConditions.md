@@ -1,6 +1,6 @@
 # Initial DIS Conditions
 
-Initial DIS Conditions
+Contains the initial information that a new DIS Entity was spawned using. Currently utilized for DIS entities to look up info on themselves during initialization.
 
 ```cpp
 struct FInitialDISConditions

@@ -1,6 +1,6 @@
 # Earth Centered Earth Fixed Double
 
-Earth Centered Earth Fixed (ECEF) Double
+Contains Earth Centered Earth Fixed (ECEF) coordinates in double-precision (64-bit).
 
 ```cpp
 struct FEarthCenteredEarthFixedDouble

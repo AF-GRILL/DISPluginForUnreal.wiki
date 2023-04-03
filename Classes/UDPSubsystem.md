@@ -1,6 +1,6 @@
 # UDP Subsystem
 
-A class to handle receiving PDUs and triggers the appropriate events
+A class to handle receiving and sending data via UDP sockets and triggers the appropriate events
 
 ```cpp
 class UUDPSubsystem

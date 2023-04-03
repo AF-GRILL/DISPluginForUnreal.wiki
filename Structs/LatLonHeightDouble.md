@@ -1,6 +1,6 @@
 # Lat Lon Height Double
 
-Latitude, Longitude, Height Double
+Container for Latitude, Longitude, and Height coordinates in double-precision (64-bit).
 
 ```cpp
 struct FLatLonHeightDouble

@@ -1,6 +1,6 @@
 # Burst Descriptor
 
-Burst Descriptor
+Represents the firing of a round or a burst of ammunition in the DIS standard.
 
 ```cpp
 struct FBurstDescriptor

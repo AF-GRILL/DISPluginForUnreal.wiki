@@ -1,6 +1,6 @@
 # Lat Lon Height Float
 
-Latitude, Longitude, Height Float
+Container for Latitude, Longitude, and Height coordinates in float-precision (32-bit).
 
 ```cpp
 struct FLatLonHeightFloat

@@ -1,6 +1,6 @@
 # Earth Centered Earth Fixed Float
 
-Earth Centered Earth Fixed (ECEF) Float
+Contains Earth Centered Earth Fixed (ECEF) coordinates in float-precision (32-bit).
 
 ```cpp
 struct FEarthCenteredEarthFixedFloat

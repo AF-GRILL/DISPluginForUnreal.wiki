@@ -1,6 +1,6 @@
 # DIS Class Enum Mappings
 
-DIS Class Enumberation Mappings
+DIS Class Enumeration Mappings. Used to set up mappings between DIS Entity Types and their associated Unreal Engine actors.
 
 ```cpp
 class UDISClasEnumMappings

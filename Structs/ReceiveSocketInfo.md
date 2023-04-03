@@ -1,6 +1,6 @@
 # Receive Socket Info
 
-Receive Socket Info
+Contains information for setting up a receive socket.
 
 ```cpp
 struct FReceiveSocketInfo

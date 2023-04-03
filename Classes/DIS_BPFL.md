@@ -1,6 +1,6 @@
 # DIS BPFL
 
-DIS Blueprint Function Library
+DIS Blueprint Function Library. Houses functions for common geospatial conversions and for common PDU accessor functions.
 
 ```cpp
 class UDIS_BPFL

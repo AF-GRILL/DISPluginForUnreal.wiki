@@ -1,6 +1,6 @@
 # Entity Type
 
-Entity Type
+Container for Entity Type information. Specifies the type of an entity in a DIS exercise.
 
 ```cpp
 struct FEntityType
