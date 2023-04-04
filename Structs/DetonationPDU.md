@@ -24,7 +24,7 @@ struct FDetonationPDU
 |---:|---|---|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
 |[FBurstDescriptor](./BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
-|[EDetonationResult](../Enums/DetonationResult)|[DetonationResult](#detonationresult)|The result of the detonation as denoted in SISO-REF-010-2015 UID 62|
+|[EDetonationResult](DetonationResult)|[DetonationResult](#detonationresult)|The result of the detonation as denoted in SISO-REF-010-2015 UID 62|
 |[FEventID](./EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Location](#location)|The location of the detonation in world coordinates in float-precision.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[LocationDouble](#locationdouble)|The location of the detonation in world coordinates in double-precision.|

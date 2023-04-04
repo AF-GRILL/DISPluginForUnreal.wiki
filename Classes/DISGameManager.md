@@ -35,7 +35,7 @@ class ADISGameManager
 |Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[DISClassMappings](#disclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
 |Public||int32|[ExerciseID](#exerciseid)|The Exercise ID of the DIS sim|
 |Private||[AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferencingSystem](#georeferencingsystem)|The Unreal GeoReferencing sytem to use for the DIS sim|
-|Public||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*, [FInitialDISConditions](../Structs/InitialDISConditions)\>|[InitialEntityConditions](#initial-entity-conditions)|Mapping for actor components to look up info on themselves during initialization.|
+|Public||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*, [FInitialDISConditions](InitialDISConditions)\>|[InitialEntityConditions](#initial-entity-conditions)|Mapping for actor components to look up info on themselves during initialization.|
 |Protected||std::map\<[FEntityID](EntityID), [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)*\>|[RawDISActorMappings](#rawdisactormappings)|The mapping between DIS Entity IDs and corresponding entity actors|
 |Protected||std::map\<[FEntityType](EntityType), [TSoftClassPtr](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/TSoftClassPtr/__ctor/)\<[AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/)\>\>|[RawDISClassMappings](#rawdisclassmappings)|The mapping between DIS Enumerations and corresponding entity classes|
 |Protected||[TArray](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/TArrays/)\<[FReceiveSocketInfo](ReceiveSocketInfo)\>|[ReceiveSocketsToSetup](#receivesocketstosetup)|Receive sockets to auto setup|
@@ -75,9 +75,9 @@ class ADISGameManager
 
 |Name|Description|
 |---|---|
-|[FInitialDISConditions](../Structs/InitialDISConditions)|Contains initial conditions for new DIS Entities. These are looked up on the [DIS Receive Component](./DISReceiveComponent) during initialization.|
-|[FReceiveSocketInfo](../Structs/ReceiveSocketInfo)|Contains all needed information for UDP receive sockets.|
-|[FSendSocketInfo](../Structs/SendSocketInfo)|Contains all needed information for UDP send sockets.|
+|[FInitialDISConditions](InitialDISConditions)|Contains initial conditions for new DIS Entities. These are looked up on the [DIS Receive Component](./DISReceiveComponent) during initialization.|
+|[FReceiveSocketInfo](ReceiveSocketInfo)|Contains all needed information for UDP receive sockets.|
+|[FSendSocketInfo](SendSocketInfo)|Contains all needed information for UDP send sockets.|
 
 [Back to Top](#dis-game-manager)
 

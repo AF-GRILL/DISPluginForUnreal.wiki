@@ -15,7 +15,7 @@ struct FSendSocketSettings
 |Type|Name|Description|
 |---:|---|---|
 |int32|[BufferSize](#buffer-size)|The byte size of the buffer for this send socket.|
-|[EConnectionType](../Enums/ConnectionType)|[SendSocketConnectionType](#send-socket-connection-type)|Connection type to use for this send socket.|
+|[EConnectionType](ConnectionType)|[SendSocketConnectionType](#send-socket-connection-type)|Connection type to use for this send socket.|
 |[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[SocketDescription](#socket-description)|The description of this send socket.|
 
 [Back to Top](#send-socket-settings)

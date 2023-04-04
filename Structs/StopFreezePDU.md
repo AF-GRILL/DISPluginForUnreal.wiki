@@ -25,7 +25,7 @@ struct FStopFreezePDU
 |int32|[FrozenBehavior](#frozenbehavior)|Specification of the internal behavior of the simulation and its appearance while frozen to other participants of the exercise|
 |int32|[PaddingOne](#paddingone)|Unused padding|
 |[FClockTime](./ClockTime)|[RealWorldTime](#realworldtime)|The real-world time at which the entity/exercise is to stop/freeze in the exercise.|
-|[EReason](../Enums/Reason)|[Reason](#reason)|The reason that an entity or exercise was stopped/frozen.|
+|[EReason](Reason)|[Reason](#reason)|The reason that an entity or exercise was stopped/frozen.|
 |int64|[RequestID](#requestid)|The specific and unique stop/freeze request being made by the simulation.|
 
 [Back to Top](#stop-freeze-pdu)

@@ -33,7 +33,7 @@ struct FEntityStatePDU
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[EntityLocationDouble](#entitylocationdouble)|The location of the entity in ECEF - double (64-bit) precision.|
 |[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityOrientation](#entityorientation)|The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.|
 |[FEntityType](./EntityType)|[EntityType](#entitytype)|The type of the entity|
-|[EForceID](../Enums/ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
+|[EForceID](ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
 |[FString](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/StringHandling/FString/)|[Marking](#marking)|String representing the name of the entity (Maximum 11 characters).|
 
 [Back to Top](#entity-state-pdu)

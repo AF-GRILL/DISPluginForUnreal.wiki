@@ -14,7 +14,7 @@ struct FDeadReckoningParameters
 
 |Type|Name|Description|
 |---:|---|---|
-|[EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|The type of dead reackoning algorithm used by the entity (0 - 9).|
+|[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|The type of dead reackoning algorithm used by the entity (0 - 9).|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityAngularVelocity](#entity-angular-velocity)|The entity's angular acceleration in radians per second about each of the entity's own coordinate axes. Positive acceleration is defined by the right hand rule.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearAcceleration](#entity-linear-acceleration)|The entity's linear acceleration in m/s^2 in either the World Coordinate System or the Entity's Coordinate System depending on the [DeadReckoningAlgorithm](#dead-reckoning-algorithm) field.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[OtherParameters](#other-parameters)|Field used to specify other dead reckoning parameters which are currently undefined.|
