@@ -50,12 +50,12 @@ struct FEntityType
 
 |Return|Name|Description|
 |---:|---|---|
-|bool|[operator!=](#operator==)(const [FEntityType](#entity-id) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
+|bool|[operator==](#operator==)(const [FEntityType](#entity-id) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
 |bool|[operator!=](#operator!=)(const [FEntityType](#entity-id) Other)|Overloads the != operator. Compares two Entity Types to see if they are not equal.|
-|bool|[operator!=](#operator<)(const [FEntityType](#entity-id) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
-|bool|[operator!=](#operator>)(const [FEntityType](#entity-id) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
-|bool|[operator!=](#operator<=)(const [FEntityType](#entity-id) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
-|bool|[operator!=](#operator>=)(const [FEntityType](#entity-id) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
+|bool|[operator<](#operator<)(const [FEntityType](#entity-id) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
+|bool|[operator>](#operator>)(const [FEntityType](#entity-id) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
+|bool|[operator<=](#operator<=)(const [FEntityType](#entity-id) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
+|bool|[operator>=](#operator>=)(const [FEntityType](#entity-id) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
 
 [Back to Top](#entity-type)
 
@@ -366,6 +366,10 @@ Overloads the == operator. Compares two Entity Types to see if they are equal.
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
 
+|Returns|
+|---|
+|Whether or not the two [FEntityType](#entity-type) structs are equivalent.|
+
 [Back to Top](#entity-type)
 
 ---
@@ -384,6 +388,10 @@ Overloads the != operator. Compares two Entity Types to see if they are not equa
 |Parameter|Description|
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
+
+|Returns|
+|---|
+|Whether or not the two [FEntityType](#entity-type) structs not equivalent.|
 
 [Back to Top](#entity-type)
 
@@ -404,6 +412,10 @@ Overloads the < operator. Compares two Entity Types to see if this Entity Type i
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
 
+|Returns|
+|---|
+|Whether or not this [FEntityType](#entity-type) struct is less than the passed [FEntityType](#entity-type).|
+
 [Back to Top](#entity-type)
 
 ---
@@ -422,6 +434,10 @@ Overloads the > operator. Compares two Entity Types to see if this Entity Type i
 |Parameter|Description|
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
+
+|Returns|
+|---|
+|Whether or not this [FEntityType](#entity-type) struct is greater than the passed [FEntityType](#entity-type).|
 
 [Back to Top](#entity-type)
 
@@ -442,6 +458,10 @@ Overloads the <= operator. Compares two Entity Types to see if this Entity Type 
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
 
+|Returns|
+|---|
+|Whether or not this [FEntityType](#entity-type) struct is less than or equal to the passed [FEntityType](#entity-type).|
+
 [Back to Top](#entity-type)
 
 ---
@@ -460,6 +480,10 @@ Overloads the >= operator. Compares two Entity Types to see if this Entity Type 
 |Parameter|Description|
 |---|---|
 |other|The [FEntityType](#entity-type) struct to compare this [FEntityType](#entity-type) struct to.|
+
+|Returns|
+|---|
+|Whether or not this [FEntityType](#entity-type) struct is greater than or equal to the passed [FEntityType](#entity-type).|
 
 [Back to Top](#entity-type)
 

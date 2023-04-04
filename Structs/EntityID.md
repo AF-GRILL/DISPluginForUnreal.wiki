@@ -42,12 +42,12 @@ struct FEntityID
 
 |Return|Name|Description|
 |---:|---|---|
-|bool|[operator!=](#operator==)(const [FEntityID](#entity-id) Other)|Overloads the == operator. Compares two Entity IDs to see if they are equal.|
+|bool|[operator==](#operator==)(const [FEntityID](#entity-id) Other)|Overloads the == operator. Compares two Entity IDs to see if they are equal.|
 |bool|[operator!=](#operator!=)(const [FEntityID](#entity-id) Other)|Overloads the != operator. Compares two Entity IDs to see if they are not equal.|
-|bool|[operator!=](#operator<)(const [FEntityID](#entity-id) Other)|Overloads the < operator. Compares two Entity IDs to see if this Entity ID is less than the passed Entity ID.|
-|bool|[operator!=](#operator>)(const [FEntityID](#entity-id) Other)|Overloads the > operator. Compares two Entity IDs to see if this Entity ID is greater than the passed Entity ID.|
-|bool|[operator!=](#operator<=)(const [FEntityID](#entity-id) Other)|Overloads the <= operator. Compares two Entity IDs to see if this Entity ID is less than or equal to the passed Entity ID.|
-|bool|[operator!=](#operator>=)(const [FEntityID](#entity-id) Other)|Overloads the >= operator. Compares two Entity IDs to see if this Entity ID is greater than or equal to the passed Entity ID.|
+|bool|[operator<](#operator<)(const [FEntityID](#entity-id) Other)|Overloads the < operator. Compares two Entity IDs to see if this Entity ID is less than the passed Entity ID.|
+|bool|[operator>](#operator>)(const [FEntityID](#entity-id) Other)|Overloads the > operator. Compares two Entity IDs to see if this Entity ID is greater than the passed Entity ID.|
+|bool|[operator<=](#operator<=)(const [FEntityID](#entity-id) Other)|Overloads the <= operator. Compares two Entity IDs to see if this Entity ID is less than or equal to the passed Entity ID.|
+|bool|[operator>=](#operator>=)(const [FEntityID](#entity-id) Other)|Overloads the >= operator. Compares two Entity IDs to see if this Entity ID is greater than or equal to the passed Entity ID.|
 
 [Back to Top](#entity-id)
 
@@ -220,6 +220,10 @@ Overloads the == operator. Compares two Entity IDs to see if they are equal.
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
 
+|Returns|
+|---|
+|Whether or not the two [FEntityID](#entity-id) structs are equivalent.|
+
 [Back to Top](#entity-id)
 
 ---
@@ -238,6 +242,10 @@ Overloads the != operator. Compares two Entity IDs to see if they are not equal.
 |Parameter|Description|
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
+
+|Returns|
+|---|
+|Whether or not the two [FEntityID](#entity-id) structs are not equivalent.|
 
 [Back to Top](#entity-id)
 
@@ -258,6 +266,10 @@ Overloads the < operator. Compares two Entity IDs to see if this Entity ID is le
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
 
+|Returns|
+|---|
+|Whether or not this [FEntityID](#entity-id) struct is less than the passed [FEntityID](#entity-id).|
+
 [Back to Top](#entity-id)
 
 ---
@@ -276,6 +288,10 @@ Overloads the > operator. Compares two Entity IDs to see if this Entity ID is gr
 |Parameter|Description|
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
+
+|Returns|
+|---|
+|Whether or not this [FEntityID](#entity-id) struct is greater than the passed [FEntityID](#entity-id).|
 
 [Back to Top](#entity-id)
 
@@ -296,6 +312,10 @@ Overloads the <= operator. Compares two Entity IDs to see if this Entity ID is l
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
 
+|Returns|
+|---|
+|Whether or not this [FEntityID](#entity-id) struct is less than or equal to the passed [FEntityID](#entity-id).|
+
 [Back to Top](#entity-id)
 
 ---
@@ -314,6 +334,10 @@ Overloads the >= operator. Compares two Entity IDs to see if this Entity ID is g
 |Parameter|Description|
 |---|---|
 |other|The [FEntityID](#entity-id) struct to compare this [FEntityID](#entity-id) struct to.|
+
+|Returns|
+|---|
+|Whether or not this [FEntityID](#entity-id) struct is greater than or equal to the passed [FEntityID](#entity-id).|
 
 [Back to Top](#entity-id)
 
