@@ -22,9 +22,9 @@ struct FEntityStateUpdatePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](#./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
 |int32|[EntityAppearance](#entityappearance)|A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.|
-|[FEntityID](#./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
+|[FEntityID](./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearVelocity](#entitylinearvelocity)|The entity's linear velocity in meters per second.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLocation](#location)|The location of the entity in ECEF - floating point (32-bit) precision.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[EntityLocationDouble](#entitylocationdouble)|The location of the entity in ECEF - double (64-bit) precision.|

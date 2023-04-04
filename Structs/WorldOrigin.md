@@ -14,8 +14,8 @@ struct FWorldOrigin
 
 |Type|Name|Description|
 |---:|---|---|
-|[FLatLonHeightFloat](#./LatLonHeightFloat)|[WorldOriginLLH](#worldoriginllh)|The lat, lon, height location of the Unreal Engine world origin.|
-|[FNorthEastDown](#./NorthEastDown)|[WorldOriginNED](#worldoriginned)|The north, east, down vectors of the Unreal Engine world origin.|
+|[FLatLonHeightFloat](./LatLonHeightFloat)|[WorldOriginLLH](#worldoriginllh)|The lat, lon, height location of the Unreal Engine world origin.|
+|[FNorthEastDown](./NorthEastDown)|[WorldOriginNED](#worldoriginned)|The north, east, down vectors of the Unreal Engine world origin.|
 
 [Back to Top](#world-origin)
 

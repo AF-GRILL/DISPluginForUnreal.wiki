@@ -12,7 +12,7 @@ struct FWarfareFamilyPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/WarfareFamilyPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1WarfareFamilyPdu.html)
-* [PDUs/GRILL_PDU.h](#./PDU)
+* [PDUs/GRILL_PDU.h](./PDU)
 
 [Back to Top](warfare-family-pdu)
 
@@ -22,8 +22,8 @@ struct FWarfareFamilyPDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityID](#./EntityID)|[FiringEntityID](#firingentityid)|The ID of the firing entity.|
-|[FEntityID](#./EntityID)|[TargetEntityID](#targetentityid)|The ID of the intended target if known.|
+|[FEntityID](./EntityID)|[FiringEntityID](#firingentityid)|The ID of the firing entity.|
+|[FEntityID](./EntityID)|[TargetEntityID](#targetentityid)|The ID of the intended target if known.|
 
 [Back to Top](warfare-family-pdu)
 

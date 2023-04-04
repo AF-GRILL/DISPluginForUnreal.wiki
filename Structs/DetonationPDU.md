@@ -22,14 +22,14 @@ struct FDetonationPDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](#./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
-|[FBurstDescriptor](#./BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
-|[EDetonationResult](#../Enums/DetonationResult)|[DetonationResult](#detonationresult)|The result of the detonation as denoted in SISO-REF-010-2015 UID 62|
-|[FEventID](#./EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
+|[FBurstDescriptor](./BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
+|[EDetonationResult](../Enums/DetonationResult)|[DetonationResult](#detonationresult)|The result of the detonation as denoted in SISO-REF-010-2015 UID 62|
+|[FEventID](./EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Location](#location)|The location of the detonation in world coordinates in float-precision.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[LocationDouble](#locationdouble)|The location of the detonation in world coordinates in double-precision.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[LocationInEntityCoords](#locationinentitycoords)|The location of the munition detonation, the expendaable detonation, or the non-munition explosion in the entity coordinate system (right-hand system).|
-|[FEntityID](#./EntityID)|[MunitionEntityID](#munitionentityid)|The ID of the munition or expendable entity.|
+|[FEntityID](./EntityID)|[MunitionEntityID](#munitionentityid)|The ID of the munition or expendable entity.|
 |int32|[Pad](#pad)|Unused padding|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Velocity](#velocity)|The velocity of the munition immediately before detonation/impact, the velocity of a non-munition entity immediately before exploding, or the velocity of an expendable immediately before a chaff burst or ignition of a flare. Velocity is represented in world coordinates in meters per second.|
 

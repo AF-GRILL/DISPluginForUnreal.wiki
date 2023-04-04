@@ -12,7 +12,7 @@ struct FStartResumePDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/StartResumePdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StartResumePdu.html)
-* [PDUs/SimManagementFamily/GRILL_SimulationManagementFamilyPDU.h](#./SimulationManagementFamilyPDU)
+* [PDUs/SimManagementFamily/GRILL_SimulationManagementFamilyPDU.h](./SimulationManagementFamilyPDU)
 
 [Back to Top](#start-resume-pdu)
 
@@ -22,9 +22,9 @@ struct FStartResumePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FClockTime](#./ClockTime)|[RealWorldTime](#realworldtime)|The real-world time at which the entity/exercise is to start/resume in the exercise.|
+|[FClockTime](./ClockTime)|[RealWorldTime](#realworldtime)|The real-world time at which the entity/exercise is to start/resume in the exercise.|
 |int64|[RequestID](#requestid)|The specific and unique start/resume request being made by the simulation.|
-|[FClockTime](#./ClockTime)|[SimulationTime](#simulationtime)|The shared time being simulated within a simulation exercise.|
+|[FClockTime](./ClockTime)|[SimulationTime](#simulationtime)|The shared time being simulated within a simulation exercise.|
 
 [Back to Top](#start-resume-pdu)
 
