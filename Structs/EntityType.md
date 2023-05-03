@@ -50,12 +50,12 @@ struct FEntityType
 
 |Return|Name|Description|
 |---:|---|---|
-|bool|[operator==](#operator==)(const [FEntityType](#entity-id) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
-|bool|[operator!=](#operator!=)(const [FEntityType](#entity-id) Other)|Overloads the != operator. Compares two Entity Types to see if they are not equal.|
-|bool|[operator<](#operator<)(const [FEntityType](#entity-id) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
-|bool|[operator>](#operator>)(const [FEntityType](#entity-id) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
-|bool|[operator<=](#operator<=)(const [FEntityType](#entity-id) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
-|bool|[operator>=](#operator>=)(const [FEntityType](#entity-id) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
+|bool|[operator==](#operator)(const [FEntityType](#entity-id) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
+|bool|[operator!=](#operator-1)(const [FEntityType](#entity-id) Other)|Overloads the != operator. Compares two Entity Types to see if they are not equal.|
+|bool|[operator<](#operator-2)(const [FEntityType](#entity-id) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
+|bool|[operator>](#operator-3)(const [FEntityType](#entity-id) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
+|bool|[operator<=](#operator-4)(const [FEntityType](#entity-id) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
+|bool|[operator>=](#operator-5)(const [FEntityType](#entity-id) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
 
 [Back to Top](#entity-type)
 

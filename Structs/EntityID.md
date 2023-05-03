@@ -42,12 +42,12 @@ struct FEntityID
 
 |Return|Name|Description|
 |---:|---|---|
-|bool|[operator==](#operator==)(const [FEntityID](#entity-id) Other)|Overloads the == operator. Compares two Entity IDs to see if they are equal.|
-|bool|[operator!=](#operator!=)(const [FEntityID](#entity-id) Other)|Overloads the != operator. Compares two Entity IDs to see if they are not equal.|
-|bool|[operator<](#operator<)(const [FEntityID](#entity-id) Other)|Overloads the < operator. Compares two Entity IDs to see if this Entity ID is less than the passed Entity ID.|
-|bool|[operator>](#operator>)(const [FEntityID](#entity-id) Other)|Overloads the > operator. Compares two Entity IDs to see if this Entity ID is greater than the passed Entity ID.|
-|bool|[operator<=](#operator<=)(const [FEntityID](#entity-id) Other)|Overloads the <= operator. Compares two Entity IDs to see if this Entity ID is less than or equal to the passed Entity ID.|
-|bool|[operator>=](#operator>=)(const [FEntityID](#entity-id) Other)|Overloads the >= operator. Compares two Entity IDs to see if this Entity ID is greater than or equal to the passed Entity ID.|
+|bool|[operator==](#operator)(const [FEntityID](#entity-id) Other)|Overloads the == operator. Compares two Entity IDs to see if they are equal.|
+|bool|[operator!=](#operator-1)(const [FEntityID](#entity-id) Other)|Overloads the != operator. Compares two Entity IDs to see if they are not equal.|
+|bool|[operator<](#operator-2)(const [FEntityID](#entity-id) Other)|Overloads the < operator. Compares two Entity IDs to see if this Entity ID is less than the passed Entity ID.|
+|bool|[operator>](#operator-3)(const [FEntityID](#entity-id) Other)|Overloads the > operator. Compares two Entity IDs to see if this Entity ID is greater than the passed Entity ID.|
+|bool|[operator<=](#operator-4)(const [FEntityID](#entity-id) Other)|Overloads the <= operator. Compares two Entity IDs to see if this Entity ID is less than or equal to the passed Entity ID.|
+|bool|[operator>=](#operator-5)(const [FEntityID](#entity-id) Other)|Overloads the >= operator. Compares two Entity IDs to see if this Entity ID is greater than or equal to the passed Entity ID.|
 
 [Back to Top](#entity-id)
 
