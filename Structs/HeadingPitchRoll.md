@@ -26,8 +26,8 @@ struct FHeadingPitchRoll
 
 |Name|Description|
 |---|---|
-|[FHeadingPitchRoll](#fheadingpitchpoll-default)()|Default constructor|
-|[FHeadingPitchRoll](#fheadingpitchpoll)(const float Heading, const float Pitch, const float Roll)|Constructor that takes in float-precision heading, pitch, and roll values|
+|[FHeadingPitchRoll](#fheadingpitchroll)()|Default constructor|
+|[FHeadingPitchRoll](#fheadingpitchroll-1)(const float Heading, const float Pitch, const float Roll)|Constructor that takes in float-precision heading, pitch, and roll values|
 
 [Back to Top](#heading-pitch-roll)
 
@@ -77,7 +77,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FHeadingPitchRoll (default)
+### FHeadingPitchRoll
 
 ```cpp
 FHeadingPitchRoll()

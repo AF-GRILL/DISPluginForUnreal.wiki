@@ -26,8 +26,8 @@ struct FLatLonHeightDouble
 
 |Name|Description|
 |---|---|
-|[FLatLonHeightDouble](#flatlonheightdouble-default)()|Default constructor|
-|[FLatLonHeightDouble](#flatlonheightdouble)(const double Latitude, const double Longitude, const double Height)|Constructor that takes in double-precision lat, long, and height values|
+|[FLatLonHeightDouble](#flatlonheightdouble)()|Default constructor|
+|[FLatLonHeightDouble](#flatlonheightdouble-1)(const double Latitude, const double Longitude, const double Height)|Constructor that takes in double-precision lat, long, and height values|
 
 [Back to Top](#lat-lon-height-double)
 
@@ -71,7 +71,7 @@ The longitude value in double precision.
 
 ---
 
-### FLatLonHeightDouble (default)
+### FLatLonHeightDouble
 
 ```cpp
 FLatLonHeightDouble()

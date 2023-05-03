@@ -25,8 +25,8 @@ struct FReceiveSocketMapValue
 
 |Access|Name|Description|
 |---:|---|---|
-||[FReceiveSocketMapValue](#freceivesocketmapvalue-default)()|Default constructor|
-||[FReceiveSocketMapValue](#freceivesocketmapvalue)([FSocket](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Sockets/FSocket/)* NewReceiveSocket, [FUdpSocketReceiver](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Networking/Common/FUdpSocketReceiver/)* NewUdpReceiver)|Constructor taking in both the receive socket and UDP receiver|
+||[FReceiveSocketMapValue](#freceivesocketmapvalue)()|Default constructor|
+||[FReceiveSocketMapValue](#freceivesocketmapvalue-1)([FSocket](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Sockets/FSocket/)* NewReceiveSocket, [FUdpSocketReceiver](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Networking/Common/FUdpSocketReceiver/)* NewUdpReceiver)|Constructor taking in both the receive socket and UDP receiver|
 
 ## Functions
 
@@ -63,7 +63,7 @@ The UDP socket receiver to be used alongside this struct mapping.
 
 ---
 
-### FReceiveSocketMapValue (Default)
+### FReceiveSocketMapValue
 
 ```cpp
 FReceiveSocketMapValue()
@@ -109,3 +109,5 @@ Closes the receive socket and stops the associated UDP receiver.
 |True if the socket and receiver were closed.|
 
 [Back to Top](#receive-socket-map-value)
+
+---

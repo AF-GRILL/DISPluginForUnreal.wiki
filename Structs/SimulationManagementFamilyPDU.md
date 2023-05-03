@@ -36,9 +36,10 @@ struct FSimulationManagementFamilyPDU
 |[FSimulationManagementFamilyPDU](#fsimulationmanagementfamilypdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FSimulationManagementFamilyPDU](#~fsimulationmanagementfamilypdu)()|Default destructor|
+|[~FSimulationManagementFamilyPDU](#fsimulationmanagementfamilypdu-1)()|Default destructor|
 
 ## Functions
 
@@ -68,7 +69,7 @@ Category: `GRILL DIS|Structs|PDUs|SimManagementFamily`
 
 ---
 
-### RequestID
+### ReceivingEntityID
 
 ```cpp
 FEntityID ReceivingEntityID

@@ -25,9 +25,10 @@ struct FEntityInformationFamilyPDU
 |[FEntityInformationFamilyPDU](#fentityinformationfamilypdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FEntityInformationFamilyPDU](#~fentityinformationfamilypdu)()|Default destructor|
+|[~FEntityInformationFamilyPDU](#fentityinformationfamilypdu-1)()|Default destructor|
 
 ## Functions
 

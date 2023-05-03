@@ -42,9 +42,10 @@ struct FFirePDU
 |[FFirePDU](#ffirepdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FFirePDU](#~ffirepdu)()|Default destructor|
+|[~FFirePDU](#ffirepdu-1)()|Default destructor|
 
 ## Functions
 

@@ -26,8 +26,8 @@ struct FEastNorthUp
 
 |Name|Description|
 |---|---|
-|[FEastNorthUp](#feastnorthup-default)()|Default constructor|
-|[FEastNorthUp](#feastnorthup)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) EastVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NorthVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UpVector)|Constructor that takes in the east, north and up vectors|
+|[FEastNorthUp](#feastnorthup)()|Default constructor|
+|[FEastNorthUp](#feastnorthup-1)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) EastVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NorthVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UpVector)|Constructor that takes in the east, north and up vectors|
 
 [Back to Top](#east-north-up)
 
@@ -77,7 +77,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FEastNorthUp (default)
+### FEastNorthUp
 
 ```cpp
 FEastNorthUp()

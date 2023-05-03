@@ -26,8 +26,8 @@ struct FEntityID
 
 |Name|Description|
 |---|---|
-|[FEntityID](#fentityid-default)()|Default constructor|
-|[FEntityID](#fentityid)([DIS::EntityID](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityID.html) EntityID)|Constructor that takes in the OpenDIS EntityID struct|
+|[FEntityID](#fentityid)()|Default constructor|
+|[FEntityID](#fentityid-1)([DIS::EntityID](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityID.html) EntityID)|Constructor that takes in the OpenDIS EntityID struct|
 
 ## Functions
 
@@ -103,7 +103,7 @@ Range: [0, 65535]
 
 ---
 
-### FEntityID (default)
+### FEntityID
 
 ```cpp
 FEntityID()

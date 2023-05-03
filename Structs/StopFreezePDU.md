@@ -39,9 +39,10 @@ struct FStopFreezePDU
 |[FStopFreezePDU](#fstopfreezepdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FStopFreezePDU](#~fstopfreezepdu)()|Default destructor|
+|[~FStopFreezePDU](#fstopfreezepdu-1)()|Default destructor|
 
 ## Functions
 
@@ -202,4 +203,3 @@ Conversion to OpenDIS StopFreezePdu struct
 [Back to Top](#stop-freeze-pdu)
 
 ---
-

@@ -238,7 +238,6 @@ Helper function for processing DIS packets. Binds to [OnReceivedBytes](./UDPSubs
 
 ---
 
-
 ### Initialize
 
 ```cpp
@@ -254,7 +253,6 @@ Initializes the subsystem.
 [Back to Top](#pdu-processor)
 
 ---
-
 
 ### Process DIS Packets
 
@@ -276,4 +274,3 @@ Category: `GRILL DIS|PDU Processor`
 [Back to Top](#pdu-processor)
 
 ---
-

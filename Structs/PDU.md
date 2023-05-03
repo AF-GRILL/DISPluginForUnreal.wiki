@@ -41,9 +41,10 @@ struct FPDU
 |[FPDU](#fpdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FPDU](#~fpdu)()|Default destructor|
+|[~FPDU](#fpdu-1)()|Default destructor|
 
 ## Functions
 
@@ -70,7 +71,7 @@ The DIS Exercise ID that this PDU is associated with.
 
 Category: `GRILL DIS|Structs|PDUs`
 
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
 
 ---
 
@@ -82,7 +83,19 @@ uint8 Length
 
 Length, in bytes, of the PDU.
 
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
+
+---
+
+### PDUType
+
+```cpp
+EPDUType PduType
+```
+
+Type of pdu, unique for each PDU struct
+
+[Back to Top](#pdu)
 
 ---
 
@@ -94,19 +107,7 @@ uint8 Padding
 
 Zero-filled array of padding.
 
-[Back to Top](#detonation-pdu)
-
----
-
-### LocationInEntityCoords
-
-```cpp
-EPDUType PduType
-```
-
-Type of pdu, unique for each PDU struct.
-
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
 
 ---
 
@@ -118,7 +119,7 @@ uint8 ProtocolFamily
 
 Value that refers to the protocol family, e.g. SimulationManagement, etc.
 
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
 
 ---
 
@@ -130,7 +131,7 @@ uint8 ProtocolVersion
 
 The version of the protocol. 5=DIS-1995, 6=DIS-1998.
 
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
 
 ---
 
@@ -142,7 +143,7 @@ uint8 Timestamp
 
 Timestamp, either relative or UTC. This field shall specify the time which the data in the PDU is valid.
 
-[Back to Top](#detonation-pdu)
+[Back to Top](#pdu)
 
 ---
 
@@ -172,7 +173,7 @@ Default destructor.
 
 ### DISDataStreamToBytes
 
-```
+```cpp
 TArray<uint8> DISDataStreamToBytes
 (
 	DIS::DataStream DataStream

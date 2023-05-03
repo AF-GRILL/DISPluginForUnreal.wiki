@@ -26,8 +26,8 @@ struct FEventID
 
 |Name|Description|
 |---|---|
-|[FEventID](#feventid-default)()|Default constructor|
-|[FEventID](#feventid)([DIS::EventID](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EventID.html) EventID)|Constructor that takes in the OpenDIS EventID struct|
+|[FEventID](#feventid)()|Default constructor|
+|[FEventID](#feventid-1)([DIS::EventID](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EventID.html) EventID)|Constructor that takes in the OpenDIS EventID struct|
 
 ## Functions
 
@@ -89,7 +89,7 @@ Range: [0, 65535]
 
 ---
 
-### FEventID (default)
+### FEventID
 
 ```cpp
 FEventID()

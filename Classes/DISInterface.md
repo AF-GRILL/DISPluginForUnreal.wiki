@@ -25,7 +25,7 @@ None
 
 ---
 
-## Functions 
+## Functions
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|

@@ -44,9 +44,10 @@ struct FDetonationPDU
 |[FDetonationPDU](#fdetonationpdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FDetonationPDU](#~fdetonationpdu)()|Default destructor|
+|[~FDetonationPDU](#fdetonationpdu)()|Default destructor|
 
 ## Functions
 

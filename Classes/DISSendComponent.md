@@ -66,7 +66,7 @@ class UDISSendComponent
 
 |Access|Name|Description|
 |---|---|---|
-|Public|[UDISSendComponent](#udissendcompontent-default-constructor)()|Default constructor|
+|Public|[UDISSendComponent](#udissendcompontent)()|Default constructor|
 
 ## Functions
 
@@ -473,7 +473,7 @@ A handle to the time that triggers entity state update calculations.
 
 ---
 
-### UDISSendCompontent Default Constructor
+### UDISSendCompontent
 
 ```cpp
 public UDISSendComponent()
@@ -523,15 +523,15 @@ public void CalculateBodyLinearVelocityAndAcceleration
 )
 ```
 
-Calculates the Linear Velocity and Linear Acceleration of the entity that this component is attached to. Calculates them in terms of entity body coordinates. 
+Calculates the Linear Velocity and Linear Acceleration of the entity that this component is attached to. Calculates them in terms of entity body coordinates.
 
-Category: `GRILL DIS|DIS Send Component` 
+Category: `GRILL DIS|DIS Send Component`
 
 |Parameter|Description|
 |---|---|
 |AngularVelocity|The current angular velocity of the entity|
-|BodyLinearVelocity|The linear velocity of the entity in Body coordinates| 
-|BodyLinearAcceleration|The linear acceleration of the entity in Body coordinates| 
+|BodyLinearVelocity|The linear velocity of the entity in Body coordinates|
+|BodyLinearAcceleration|The linear acceleration of the entity in Body coordinates|
 
 [Back to Top](#dis-send-component)
 

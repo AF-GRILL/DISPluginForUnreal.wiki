@@ -25,8 +25,8 @@ struct FInitialDISConditions
 
 |Name|Description|
 |---|---|
-|[FInitialDISConditions](#finitialdisconditions-default)()|Default constructor|
-|[FInitialDISConditions](#finitialdisconditions)([FEntityStatePDU](./EntityStatePDU) EntityStatePDU, bool SpawnedFromNetwork)|Constructor that takes in an Entity State PDU and a boolean.|
+|[FInitialDISConditions](#finitialdisconditions)()|Default constructor|
+|[FInitialDISConditions](#finitialdisconditions-1)([FEntityStatePDU](./EntityStatePDU) EntityStatePDU, bool SpawnedFromNetwork)|Constructor that takes in an Entity State PDU and a boolean.|
 
 [Back to Top](#initial-dis-conditions)
 
@@ -58,7 +58,7 @@ Whether or not this DIS Entity was spawned from a received network packet.
 
 ---
 
-### FInitialDISConditions (default)
+### FInitialDISConditions
 
 ```cpp
 FInitialDISConditions()

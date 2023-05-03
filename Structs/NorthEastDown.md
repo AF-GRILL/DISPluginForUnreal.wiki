@@ -26,8 +26,8 @@ struct FNorthEastDown
 
 |Name|Description|
 |---|---|
-|[FNorthEastDown](#fnortheastdown-default)()|Default constructor|
-|[FNorthEastDown](#fnortheastdown)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NorthVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) EastVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) DownVector)|Constructor that takes in the north, east, and down vectors|
+|[FNorthEastDown](#fnortheastdown)()|Default constructor|
+|[FNorthEastDown](#fnortheastdown-1)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NorthVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) EastVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) DownVector)|Constructor that takes in the north, east, and down vectors|
 
 [Back to Top](#north-east-down)
 
@@ -77,7 +77,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FNorthEastDown (default)
+### FNorthEastDown
 
 ```cpp
 FNorthEastDown()

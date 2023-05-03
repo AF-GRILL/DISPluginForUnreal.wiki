@@ -26,8 +26,8 @@ struct FEarthCenteredEarthFixedFloat
 
 |Name|Description|
 |---|---|
-|[FEarthCenteredEarthFixedFloat](#fearthcenteredearthfixedfloat-default)()|Default constructor|
-|[FEarthCenteredEarthFixedFloat](#fearthcenteredearthfixedfloat)(const float X, const float Y, const float Z)|Constructor that takes in float-precision X, Y, Z ECEF values|
+|[FEarthCenteredEarthFixedFloat](#fearthcenteredearthfixedfloat)()|Default constructor|
+|[FEarthCenteredEarthFixedFloat](#fearthcenteredearthfixedfloat-1)(const float X, const float Y, const float Z)|Constructor that takes in float-precision X, Y, Z ECEF values|
 
 [Back to Top](#earth-centered-earth-fixed-float)
 
@@ -77,7 +77,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FEarthCenteredEarthFixedFloat (default)
+### FEarthCenteredEarthFixedFloat
 
 ```cpp
 FEarthCenteredEarthFixedDouble()

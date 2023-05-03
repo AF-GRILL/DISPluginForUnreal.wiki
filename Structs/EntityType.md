@@ -30,9 +30,9 @@ struct FEntityType
 
 |Name|Description|
 |---|---|
-|[FEntityType](#fentitytype-default)()|Default constructor|
-|[FEntityType](#fentitytype-dis)([DIS::EntityType](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityType.html) EntityType)|Constructor that takes in the OpenDIS EntityType struct.|
-|[FEntityType](#fentitytype-double)(double EntityType)|Constructor that converts a given double into an FEntityType.|
+|[FEntityType](#fentitytype)()|Default constructor|
+|[FEntityType](#fentitytype-1)([DIS::EntityType](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityType.html) EntityType)|Constructor that takes in the OpenDIS EntityType struct.|
+|[FEntityType](#fentitytype-2)(double EntityType)|Constructor that converts a given double into an FEntityType.|
 
 ## Functions
 
@@ -50,12 +50,12 @@ struct FEntityType
 
 |Return|Name|Description|
 |---:|---|---|
-|bool|[operator==](#operator)(const [FEntityType](#entity-id) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
-|bool|[operator!=](#operator-1)(const [FEntityType](#entity-id) Other)|Overloads the != operator. Compares two Entity Types to see if they are not equal.|
-|bool|[operator<](#operator-2)(const [FEntityType](#entity-id) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
-|bool|[operator>](#operator-3)(const [FEntityType](#entity-id) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
-|bool|[operator<=](#operator-4)(const [FEntityType](#entity-id) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
-|bool|[operator>=](#operator-5)(const [FEntityType](#entity-id) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
+|bool|[operator==](#operator)(const [FEntityType](#entity-type) Other)|Overloads the == operator. Compares two Entity Types to see if they are equal.|
+|bool|[operator!=](#operator-1)(const [FEntityType](#entity-type) Other)|Overloads the != operator. Compares two Entity Types to see if they are not equal.|
+|bool|[operator<](#operator-2)(const [FEntityType](#entity-type) Other)|Overloads the < operator. Compares two Entity Types to see if this Entity Type is less than the passed Entity Type.|
+|bool|[operator>](#operator-3)(const [FEntityType](#entity-type) Other)|Overloads the > operator. Compares two Entity Types to see if this Entity Type is greater than the passed Entity Type.|
+|bool|[operator<=](#operator-4)(const [FEntityType](#entity-type) Other)|Overloads the <= operator. Compares two Entity Types to see if this Entity Type is less than or equal to the passed Entity Type.|
+|bool|[operator>=](#operator-5)(const [FEntityType](#entity-type) Other)|Overloads the >= operator. Compares two Entity Types to see if this Entity Type is greater than or equal to the passed Entity Type.|
 
 [Back to Top](#entity-type)
 
@@ -157,7 +157,6 @@ Range: [0, 255]
 
 [Back to Top](#entity-type)
 
-
 ---
 
 ### Subcategory
@@ -173,9 +172,10 @@ Category: `GRILL DIS|Structs`
 Range: [0, 255]
 
 [Back to Top](#entity-type)
+
 ---
 
-### FEntityType (default)
+### FEntityType
 
 ```cpp
 FEntityType()
@@ -187,7 +187,7 @@ Default constructor
 
 ---
 
-### FEntityType (DIS)
+### FEntityType
 
 ```cpp
 FEntityType
@@ -206,7 +206,7 @@ Constructor that takes in the OpenDIS EntityType struct.
 
 ---
 
-### FEntityType (double)
+### FEntityType
 
 ```cpp
 FEntityType

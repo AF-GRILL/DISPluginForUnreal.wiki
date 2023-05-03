@@ -26,7 +26,7 @@ struct FEntityStateUpdatePDU
 |int32|[EntityAppearance](#entityappearance)|A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.|
 |[FEntityID](./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearVelocity](#entitylinearvelocity)|The entity's linear velocity in meters per second.|
-|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLocation](#location)|The location of the entity in ECEF - floating point (32-bit) precision.|
+|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLocation](#entitylocation)|The location of the entity in ECEF - floating point (32-bit) precision.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[EntityLocationDouble](#entitylocationdouble)|The location of the entity in ECEF - double (64-bit) precision.|
 |[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityOrientation](#entityorientation)|The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.|
 |int32|[Padding1](#padding1)|An 8 bit field of unused padding|
@@ -42,9 +42,10 @@ struct FEntityStateUpdatePDU
 |[FEntityStateUpdatePDU](#fentitystateupdatepdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FEntityStateUpdatePDU](#~fentitystateupdatepdu)()|Default destructor|
+|[~FEntityStateUpdatePDU](#fentitystateupdatepdu-1)()|Default destructor|
 
 ## Functions
 

@@ -26,9 +26,9 @@ struct FPsiThetaPhi
 
 |Name|Description|
 |---|---|
-|[FPsiThetaPhi](#fpsithetaphi-default)()|Default constructor|
-|[FPsiThetaPhi](#fpsithetaphi-float)(const float Psi, const float Theta, const float Phi)|Constructor that takes in float-precision psi, theta, phi values.|
-|[FPsiThetaPhi](#fpsithetaphi-unreal)|Constructor that takes in an [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/) value.|
+|[FPsiThetaPhi](#fpsithetaphi)()|Default constructor|
+|[FPsiThetaPhi](#fpsithetaphi-1)(const float Psi, const float Theta, const float Phi)|Constructor that takes in float-precision psi, theta, phi values.|
+|[FPsiThetaPhi](#fpsithetaphi-2)([FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/) UnrealRotation)|Constructor that takes in an [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/) value.|
 
 [Back to Top](#psi-theta-phi)
 
@@ -78,7 +78,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FPsiThetaPhi (default)
+### FPsiThetaPhi
 
 ```cpp
 FPsiThetaPhi()
@@ -90,7 +90,7 @@ Default constructor
 
 ---
 
-### FPsiThetaPhi (float)
+### FPsiThetaPhi
 
 ```cpp
 FPsiThetaPhi
@@ -113,7 +113,7 @@ Constructor that takes in float-precision psi, theta, phi values
 
 ---
 
-### FPsiThetaPhi (unreal)
+### FPsiThetaPhi
 
 ```cpp
 FPsiThetaPhi(FRotator UnrealRotation)
@@ -124,6 +124,7 @@ Constructor that takes in an FRotator value.
 |Parameter|Description|
 |---|---|
 |UnrealRotation|The Unreal Engine rotation to form an [FPsiThetaPhi](#psi-theta-phi) from.|
+
 [Back to Top](#psi-theta-phi)
 
 ---

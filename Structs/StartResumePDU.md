@@ -37,9 +37,10 @@ struct FStartResumePDU
 |[FStartResumePDU](#fstartresumepdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FStartResumePDU](#~fstartresumepdu)()|Default destructor|
+|[~FStartResumePDU](#fstartresumepdu-1)()|Default destructor|
 
 ## Functions
 

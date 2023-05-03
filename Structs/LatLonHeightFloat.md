@@ -26,8 +26,8 @@ struct FLatLonHeightFloat
 
 |Name|Description|
 |---|---|
-|[FLatLonHeightFloat](#flatlonheightfloat-default)()|Default constructor|
-|[FLatLonHeightFloat](#flatlonheightfloat)(const float Latitude, const float Longitude, const float Height)|Constructor that takes in float-precision lat, long, and height values|
+|[FLatLonHeightFloat](#flatlonheightfloat)()|Default constructor|
+|[FLatLonHeightFloat](#flatlonheightfloat-1)(const float Latitude, const float Longitude, const float Height)|Constructor that takes in float-precision lat, long, and height values|
 
 [Back to Top](#lat-lon-height-float)
 
@@ -77,7 +77,7 @@ Category: `GRILL DIS|Structs`
 
 ---
 
-### FLatLonHeightFloat (default)
+### FLatLonHeightFloat
 
 ```cpp
 FLatLonHeightFloat()

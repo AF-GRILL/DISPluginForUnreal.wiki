@@ -35,9 +35,10 @@ struct FRemoveEntityPDU
 |[FRemoveEntityPDU](#fremoveentitypdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FRemoveEntityPDU](#~fremoveentitypdu)()|Default destructor|
+|[~FRemoveEntityPDU](#fremoveentitypdu-1)()|Default destructor|
 
 ## Functions
 

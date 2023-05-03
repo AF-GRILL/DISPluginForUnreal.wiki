@@ -26,8 +26,8 @@ struct FEarthCenteredEarthFixedDouble
 
 |Name|Description|
 |---|---|
-|[FEarthCenteredEarthFixedDouble](#fearthcenteredearthfixeddouble-default)()|Default constructor|
-|[FEarthCenteredEarthFixedDouble](#fearthcenteredearthfixeddouble)(const double X, const double Y, const double Z)|Constructor that takes in double-precision X, Y, Z ECEF values|
+|[FEarthCenteredEarthFixedDouble](#fearthcenteredearthfixeddouble)()|Default constructor|
+|[FEarthCenteredEarthFixedDouble](#fearthcenteredearthfixeddouble-1)(const double X, const double Y, const double Z)|Constructor that takes in double-precision X, Y, Z ECEF values|
 
 [Back to Top](#earth-centered-earth-fixed-double)
 
@@ -71,7 +71,7 @@ The ECEF Z value in double precision.
 
 ---
 
-### FEarthCenteredEarthFixedDouble (default)
+### FEarthCenteredEarthFixedDouble
 
 ```cpp
 FEarthCenteredEarthFixedDouble()

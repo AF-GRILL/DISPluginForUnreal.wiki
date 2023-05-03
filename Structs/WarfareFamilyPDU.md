@@ -36,9 +36,10 @@ struct FWarfareFamilyPDU
 |[FWarfareFamilyPDU](#fwarfarefamilypdu)()|Default constructor|
 
 ## Destructors
+
 |Name|Description|
 |---|---|
-|[~FWarfareFamilyPDU](#~fwarfarefamilypdu)()|Default destructor|
+|[~FWarfareFamilyPDU](#fwarfarefamilypdu-1)()|Default destructor|
 
 ## Functions
 
