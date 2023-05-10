@@ -46,12 +46,17 @@ class ADISGameManager
 
 ---
 
+## Constructors
+
+|Name|Description|
+|---|---|
+|[ADISGameManager](#adisgamemanager)|Default constructor|
+
 ## Functions
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|
 |Public||bool|[AddDISEntityToMap](#adddisentitytomap)([FEntityID](EntityID) EntityIDToAdd, [AActor](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/GameFramework/AActor/) EntityToAdd)|Adds a new entry to the DIS Entity map|
-|Public||[ADISGameManager](DISGameManager)|[ADISGameManager](#adisgamemanager)|Default constructor|
 |Protected|Virtual|void|[BeginPlay](#beginplay)()|Overridable native event for when play begins for this actor|
 |Private||[UDISReceiveComponent](DISReceiveComponent)*|[GetAssociatedDISComponent](#getassociateddiscomponent)([FEntityID](EntityID) EntityIDIn)|Retrieves the DISReceiveComponent attached to the actor of the given ID|
 |Public|Static|[ADISGameManager](DISGameManager)|[GetDISGameManager](#getdisgamemanager)([UObject](https://docs.unrealengine.com/4.27/en-US/API/Runtime/CoreUObject/UObject/UObject/)* WorldContextObject)|Gets a reference to the DIS Game Manager actor in the current open level|
@@ -275,6 +280,18 @@ Category: `GRILL DIS|Game Manager`
 
 ---
 
+### ADISGameManager
+
+```cpp
+public ADISGameManager()
+```
+
+Default constructor.
+
+[Back to Top](#dis-game-manager)
+
+---
+
 ### AddDISEntityToMap
 
 ```cpp
@@ -297,18 +314,6 @@ Category: `GRILL DIS|Game Manager`
 |Returns|
 |---|
 |True if the addition to the map was successful|
-
-[Back to Top](#dis-game-manager)
-
----
-
-### ADISGameManager
-
-```cpp
-public ADISGameManager()
-```
-
-Default constructor.
 
 [Back to Top](#dis-game-manager)
 

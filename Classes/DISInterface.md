@@ -29,8 +29,8 @@ None
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|
-|Public||[UDISReceiveComponent](DISReceiveComponent)*|GetActorDISReceiveComponent()|Gets this actor's DIS Receive Component if one exists|
-|Public||[UDISSendComponent](DISSendComponent)*
+|Public||[UDISReceiveComponent](DISReceiveComponent)*|[GetActorDISReceiveComponent](#getactordisreceivecomponent)()|Gets this actor's DIS Receive Component if one exists|
+|Public||[UDISSendComponent](DISSendComponent)*|[GetActorDISSendComponent](#getactordissendcomponent)|Gets this actor's DIS Send component if one exists|
 
 [Back to Top](#dis-interface)
 

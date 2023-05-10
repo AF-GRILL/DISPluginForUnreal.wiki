@@ -39,7 +39,7 @@ class UDISReceiveComponent
 |Public||[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[EntityMarking](#entity-marking)|A friendly name for the DIS entity|
 |Private||[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityRotationDifference](#entity-rotation-difference)|The difference between the entity's current and previous rotations|
 |Public||[FEntityType](EntityType)|[EntityType](#entity-type)|Specifies the kind of entity, the country of design, the domain, the specific identification of the entity, and any extra information necessary for describing the entity|
-|Private||[AGeoReferencingSystem](https://docs.unrealengine.com/4.27/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferenceingSystem](#geo-referencing-system)|A reference to the Unreal Engine georeferencing system|
+|Private||[AGeoReferencingSystem](https://docs.unrealengine.com/4.27/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferencingSystem](#geo-referencing-system)|A reference to the Unreal Engine georeferencing system|
 |Public||[TEnumAsByte](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TEnumAsByte/)\<[ETraceTypeQuery](https://docs.unrealengine.com/4.26/en-US/API/Runtime/Engine/Engine/ETraceTypeQuery/)\>|[GroundClampingCollisionChannel](#ground-clamping-collision-channel)|The collision channel to use for ground clamping|
 |Public||[FDateTime](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Misc/FDateTime/)|[LatestEntityStatePDUTimestamp](#latest-entity-state-pdu-timestamp)|The timestamp that the most recent Entity State PDU was received at by the DISComponent|
 |Public||[FEntityStatePDU](EntityStatePDU)|[MostRecentDeadReckonedEntityStatePDU](#most-recent-dead-reckoned-entity-state-pdu)|The most recent Dead Reckoned Entity State PDU that has been calculated|
@@ -72,7 +72,7 @@ class UDISReceiveComponent
 
 |Access|Name|Description|
 |---|---|---|
-|Public|[UDISReceiveComponent](#udisreceivecompontent-default-constructor)()|Default constructor|
+|Public|[UDISReceiveComponent](#udisreceivecomponent)()|Default constructor|
 
 ## Functions
 
@@ -527,7 +527,7 @@ Category: `GRILL DIS|DIS Receive Component|Event`
 
 ---
 
-### UDISReceiveCompontent Default Constructor
+### UDISReceiveComponent
 
 ```cpp
 public UDISReceiveComponent()
@@ -801,6 +801,10 @@ private void UpdateCommonEntityStateInfo
 ```
 
 Updates information from an entity state PDU to this actor.
+
+|Parameter|Description|
+|---|---|
+|NewEntityStatePDU|The entity state PDU being handled|
 
 [Back to Top](#dis-receive-component)
 

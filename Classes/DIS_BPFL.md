@@ -35,8 +35,8 @@ None
 |Public|Static|void|[ApplyHeadingPitchRollToNorthEastDownVector](#applyheadingpitchrolltonortheastdownvector)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Applies the given heading, pitch, and roll in degrees to the local East North Down vectors|
 |Private|Static|void|[ApplyHeadingPitchToNorthEastDownVector](#applyheadingpitchtonortheastdownvector)(const float HeadingDegrees, const float PitchDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
 |Private|Static|void|[ApplyRollToNorthEastDownVector](#applyrolltonortheastdownvector)(const float RollDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
-|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight-double)(const [FLatLonHeightDouble](LatLonHeightDouble) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble)& OutEcef)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision|
-|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight-float)(const [FLatLonHeightFloat](LatLonHeightFloat) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& OutECEF)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in floating point (32-bit) precision|
+|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight)(const [FLatLonHeightDouble](LatLonHeightDouble) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble)& OutEcef)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision|
+|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight-1)(const [FLatLonHeightFloat](LatLonHeightFloat) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& OutECEF)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in floating point (32-bit) precision|
 |Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
 |Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiRadiansAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiRadians, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in radians at the given Latitude and Longitude|
 |Public|Static|void|[CalculateHeadingPitchRollRadiansFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrollradiansfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollRadians)|Calculates the Heading, Pitch, and Roll in radians from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
@@ -172,7 +172,7 @@ Rotates the given East, North, and Up vectors by the given Heading and Pitch.
 
 ---
 
-### CalculateEcefXYZFromLatLonHeight (double)
+### CalculateEcefXYZFromLatLonHeight
 
 ```cpp
 public static void CalculateEcefXYZFromLatLonHeight
@@ -193,7 +193,7 @@ Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF)
 
 ---
 
-### CalculateEcefXYZFromLatLonHeight (float)
+### CalculateEcefXYZFromLatLonHeight
 
 ```cpp
 public static void CalculateEcefXYZFromLatLonHeight
@@ -349,7 +349,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### CalculateLatLonHeightFromEcefXYZ (double)
+### CalculateLatLonHeightFromEcefXYZ
 
 ```cpp
 public static void CalculateLatLonHeightFromEcefXYZ
@@ -370,7 +370,7 @@ Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Height (LLH)
 
 ---
 
-### CalculateLatLonHeightFromEcefXYZ (float)
+### CalculateLatLonHeightFromEcefXYZ
 
 ```cpp
 public static void CalculateLatLonHeightFromEcefXYZ
@@ -526,7 +526,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### ConvertNedAndEnu (FMatrix)
+### ConvertNedAndEnu
 
 ```cpp
 public static FMatrix ConvertNedAndEnu
@@ -549,7 +549,7 @@ Convert between North, East, Down and East, North, Up orientation representation
 
 ---
 
-### ConvertNedAndEnu (glm::dmat3)
+### ConvertNedAndEnu
 
 ```cpp
 public static glm::dmat3 ConvertNedAndEnu
@@ -572,7 +572,7 @@ Convert between North, East, Down and East, North, Up orientation representation
 
 ---
 
-### CreateNCrossXMatrix (FVector)
+### CreateNCrossXMatrix
 
 ```cpp
 public static FMatrix CreatNCrossXMatrix
@@ -595,7 +595,7 @@ Creates a 4x4 n^x matrix used for creating a rotation matrix.
 
 ---
 
-### CreateNCrossXMatrix (glm::dmat3)
+### CreateNCrossXMatrix
 
 ```cpp
 public static glm::dmat3 CreateNCrossXMatrix
@@ -618,7 +618,7 @@ Creates a 3x3 n^x matrix used for creating a rotation matrix
 
 ---
 
-### CreateRotationMatrix (FMatrix)
+### CreateRotationMatrix
 
 ```cpp
 private static void CreateRotationMatrix
@@ -641,7 +641,7 @@ Creates a 4x4 rotation matrix around the given axis of rotation rotating by Thet
 
 ---
 
-### CreateRotationMatrix (glm::dmat3)
+### CreateRotationMatrix
 
 ```cpp
 private static void CreateRotationMatrix
@@ -973,7 +973,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### GetUnrealLocationFromEcefXYZ (double)
+### GetUnrealLocationFromEcefXYZ
 
 ```cpp
 public static void GetUnrealLocationFromEcefXYZ
@@ -996,7 +996,7 @@ Get the Unreal location from the given ECEF XYZ location.
 
 ---
 
-### GetUnrealLocationFromEcefXYZ (float)
+### GetUnrealLocationFromEcefXYZ
 
 ```cpp
 public static void GetUnrealLocationFromEcefXYZ
@@ -1212,7 +1212,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### RotateVectorAroundAxisByDegrees (FVector)
+### RotateVectorAroundAxisByDegrees
 
 ```cpp
 public static void RotateVectorAroundAxisByDegrees
@@ -1239,7 +1239,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### RotateVectorAroundAxisByDegrees (glm::dvec3)
+### RotateVectorAroundAxisByDegrees
 
 ```cpp
 public static void RotateVectorAroundAxisByDegrees
@@ -1264,7 +1264,7 @@ Rotates the vector VectorToRotate around given axis AxisVector by Theta degrees
 
 ---
 
-### RotateVectorAroundAxisByRadians (FVector)
+### RotateVectorAroundAxisByRadians
 
 ```cpp
 public static void RotateVectorAroundAxisByRadians
@@ -1291,7 +1291,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### RotateVectorAroundAxisByRadians (glm::dvec3)
+### RotateVectorAroundAxisByRadians
 
 ```cpp
 public static void RotateVectorAroundAxisByRadians

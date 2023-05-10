@@ -216,8 +216,8 @@ Calculates and returns the dead reckoning quaternion used for calculating entity
 
 |Parameter|Description|
 |---|---|
-|AngularVelocityVector The angular velocity vector in body coordinates|
-|DeltaTime The time increment for dead reckoning calculations|
+|AngularVelocityVector|The angular velocity vector in body coordinates|
+|DeltaTime|The time increment for dead reckoning calculations|
 
 |Returns|
 |---|
