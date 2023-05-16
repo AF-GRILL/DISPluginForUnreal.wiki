@@ -31,6 +31,7 @@ struct FReceiveSocketMapValue
 ## Functions
 
 |Return|Name|Description|
+|---:|---|---|
 |bool|[CloseReceiveSocket](#closereceivesocket)()|Function that closes the receive socket specified by this struct|
 
 [Back to Top](#receive-socket-map-value)
