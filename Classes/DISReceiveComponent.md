@@ -80,8 +80,8 @@ class UDISReceiveComponent
 |---|---|---:|---|---|
 |Protected|virtual|void|[BeginPlay](#begin-play)()|Called when the game starts|
 |Public||void|[DoDeadReckoning](#do-dead-reckoning)(float DeltaTime)|Calculates the dead reckoned PDU with given time DeltaTime|
-|Public||void|[GroundClamping](#ground-clamping)()|Clamps an entity to the ground|
-|Private|virtual|void|[GroundClamping_Implementation](#ground-clamping_implementation)()|Clamps an entity to the ground|
+|Public||bool|[GroundClamping](#ground-clamping)()|Clamps an entity to the ground|
+|Private|virtual|bool|[GroundClamping_Implementation](#ground-clamping_implementation)()|Clamps an entity to the ground|
 |Public||void|[HandleDetonationPDU](#handle-detonation-pdu)([FDetonationPDU](DetonationPDU) DetonationPDUIn)|Handles receipt of a new detonation PDU|
 |Public||void|[HandleEntityStatePDU](#handle-entity-state-pdu)([FEntityStatePDU](EntityStatePDU) NewEntityStatePDU)|Handles receipt of a new entity state PDU|
 |Public||void|[HandleEntityStateUpdatePDU](#handle-entity-state-update-pdu)([FEntityStatePDU](EntityStatePDU) NewEntityStateUpdatePDU)|Handles receipt of a new entity state update PDU|
@@ -573,12 +573,16 @@ Calculates the dead reckoned PDU with given time DeltaTime.
 ### Ground Clamping
 
 ```cpp
-public void GroundClamping()
+public bool GroundClamping()
 ```
 
 Clamps an entity to the ground. Should call OnGroundClampingUpdate event when finished.
 
 Category: `GRILL DIS|DIS Receive Component`
+
+|Returns|
+|---|
+|True if ground clamping was attempted, false otherwise.|
 
 [Back to Top](#dis-receive-component)
 
@@ -587,11 +591,15 @@ Category: `GRILL DIS|DIS Receive Component`
 ### Ground Clamping_Implementation
 
 ```cpp
-private virtual void GroundClamping_Implementation()
+private virtual bool GroundClamping_Implementation()
 ```
 
 Clamps an entity to the ground. Verifies that the entity is of ground domain, is not a munition, and is owned by a different sim prior to clamping.  
 Calls OnGroundClampingUpdate event when finished.
+
+|Returns|
+|---|
+|True if ground clamping was attempted, false otherwise.|
 
 [Back to Top](#dis-receive-component)
 
