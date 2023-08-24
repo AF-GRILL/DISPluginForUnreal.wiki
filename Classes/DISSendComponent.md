@@ -503,8 +503,11 @@ Called  when the game starts.
 public FVector CalculateAngularVelocity()
 ```
 
-Calculates the Angular Velocity of the entity that this component is attached to.  
-Returns an FVector containing the angular velocity in radians per second.
+Calculates the Angular Velocity of the entity that this component is attached to.
+
+|Returns|
+|---|
+|An FVector containing the angular velocity in radians per second.|
 
 Category: `GRILL DIS|DIS Send Component`
 
