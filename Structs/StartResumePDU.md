@@ -46,7 +46,7 @@ struct FStartResumePDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::StartResumePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StartResumePdu.html)* StartResumePDUIn)|Converts an OpenDIS StartResumePdu struct to an [FStartResumePDU](#start-resume-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::StartResumePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StartResumePdu.html)& StartResumePDUIn)|Converts an OpenDIS StartResumePdu struct to an [FStartResumePDU](#start-resume-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FStartResumePDU](#start-resume-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::StartResumePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StartResumePdu.html)& StartResumePDUOut)|Conversion to OpenDIS StartResumePdu struct|
 
@@ -79,6 +79,8 @@ int64 RequestID
 The specific and unique start/resume request being made by the simulation.
 
 Category: `GRILL DIS|Structs|PDUs|StartResume`
+
+Range: [0, 4294967295]
 
 [Back to Top](#start-resume-pdu)
 
@@ -127,7 +129,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::StartResumePdu* StartResumePDUIn
+	const DIS::StartResumePdu& StartResumePDUIn
 )
 ```
 
@@ -144,6 +146,22 @@ Converts an OpenDIS StartResumePdu struct to an [FStartResumePDU](#start-resume-
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS StartResumePdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FStartResumePDU](#start-resume-pdu).|
+
+[Back to Top](#start-resume-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::StartResumePdu& StartResumePDUOut
@@ -155,22 +173,6 @@ Conversion to an array of bytes. Allows for an [FStartResumePDU](#start-resume-p
 |Parameter|Description|
 |---|---|
 |StartResumePDUOut|The OpenDIS StartResumePdu struct representation of this [FStartResumePDU](#start-resume-pdu).|
-
-[Back to Top](#start-resume-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS StartResumePdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FStartResumePDU](#start-resume-pdu).|
 
 [Back to Top](#start-resume-pdu)
 

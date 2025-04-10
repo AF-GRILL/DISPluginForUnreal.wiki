@@ -34,7 +34,7 @@ struct FEntityInformationFamilyPDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::EntityInformationFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityInformationFamilyPdu.html)* EntityInfoFamilyPDUIn)|Converts an OpenDIS EntityInformationFamilyPdu struct to an [FEntityInformationFamilyPDU](#entity-information-family-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::EntityInformationFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityInformationFamilyPdu.html)& EntityInfoFamilyPDUIn)|Converts an OpenDIS EntityInformationFamilyPdu struct to an [FEntityInformationFamilyPDU](#entity-information-family-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FEntityInformationFamilyPDU](#entity-information-family-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::EntityInformationFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityInformationFamilyPdu.html)& EntityInfoFamilyPDUOut)|Conversion to OpenDIS EntityInformationFamilyPdu struct|
 
@@ -73,7 +73,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::EntityInformationFamilyPdu* EntityInfoFamilyPDUIn
+	const DIS::EntityInformationFamilyPdu& EntityInfoFamilyPDUIn
 )
 ```
 
@@ -90,6 +90,22 @@ Converts an OpenDIS EntityInformationFamilyPdu struct to an [FEntityInformationF
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS EntityInformationFamilyPdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FEntityInformationFamilyPDU](#entity-information-family-pdu).|
+
+[Back to Top](#entity-information-family-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::EntityInformationFamilyPdu& EntityInfoFamilyPDUOut
@@ -101,22 +117,6 @@ Conversion to an array of bytes. Allows for an [FEntityInformationFamilyPDU](#en
 |Parameter|Description|
 |---|---|
 |EntityInfoFamilyPDUOut|The OpenDIS EntityInformationFamilyPdu struct representation of this [FEntityInformationFamilyPDU](#entity-information-family-pdu).|
-
-[Back to Top](#entity-information-family-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS EntityInformationFamilyPdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FEntityInformationFamilyPDU](#entity-information-family-pdu).|
 
 [Back to Top](#entity-information-family-pdu)
 

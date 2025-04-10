@@ -24,9 +24,8 @@ struct FFirePDU
 |---:|---|---|
 |[FBurstDescriptor](./BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
 |[FEventID](./EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
-|int32|[FireMissionIndex](#firemissionindex)|The index number of the fire mission.|
-|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Location](#location)|The location from which the munition was launched in world coordinates in float-precision.|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[LocationDouble](#locationdouble)|The location from which the munition was launched in world coordinates in double-precision.|
+|int64|[FireMissionIndex](#firemissionindex)|The index number of the fire mission.|
+|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EcefLocation](#eceflocation)|The location from which the munition was launched in world coordinates.|
 |[FEntityID](./EntityID)|[MunitionEntityID](#munitionentityid)|The ID of the munition or expendable entity.|
 |float|[Range](#range)|The range that an entity's fire control system has assumed in computing the fire control solution in meters. For systems where the range is unknown, range shall be 0|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Velocity](#velocity)|The velocity of the fired munition at the point when the issuing simulation application intends the externally visable effects of the launch to first become apparent represented in world coordinates in meters per second.|
@@ -51,7 +50,7 @@ struct FFirePDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::FirePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1FirePdu.html)* FirePDUIn)|Converts an OpenDIS FirePdu struct to an [FFirePDU](#fire-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::FirePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1FirePdu.html)& FirePDUIn)|Converts an OpenDIS FirePdu struct to an [FFirePDU](#fire-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FFirePDU](#fire-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::FirePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1FirePdu.html)& FirePDUOut)|Conversion to OpenDIS FirePdu struct|
 
@@ -92,38 +91,28 @@ Category: `GRILL DIS|Structs|PDUs|Fire`
 ### FireMissionIndex
 
 ```cpp
-int32 FireMissionIndex
+int64 FireMissionIndex
 ```
 
 The index number of the fire mission
 
 Category: `GRILL DIS|Structs|PDUs|Fire`
 
+Range: [0, 4294967295]
+
 [Back to Top](#fire-pdu)
 
 ---
 
-### Location
+### EcefLocation
 
 ```cpp
-FVector Location
+FVector EcefLocation
 ```
 
-The location of the detonation in world coordinates in float-precision.
+The location from which the munition was launched in world coordinates
 
 Category: `GRILL DIS|Structs|PDUs|Fire`
-
-[Back to Top](#fire-pdu)
-
----
-
-### LocationDouble
-
-```cpp
-TArray<double> LocationDouble
-```
-
-The location of the detonation in world coordinates in double-precision.
 
 [Back to Top](#fire-pdu)
 
@@ -200,7 +189,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::FirePdu* FirePDUIn
+	const DIS::FirePdu& FirePDUIn
 )
 ```
 
@@ -217,6 +206,22 @@ Converts an OpenDIS FirePdu struct to an [FFirePDU](#fire-pdu) struct.
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS FirePdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FFirePDU](#fire-pdu).|
+
+[Back to Top](#fire-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::FirePdu& FirePDUOut
@@ -228,22 +233,6 @@ Conversion to an array of bytes. Allows for an [FFirePDU](#fire-pdu) struct to b
 |Parameter|Description|
 |---|---|
 |FirePDUOut|The OpenDIS FirePdu struct representation of this [FFirePDU](#fire-pdu).|
-
-[Back to Top](#fire-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS FirePdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FFirePDU](#fire-pdu).|
 
 [Back to Top](#fire-pdu)
 

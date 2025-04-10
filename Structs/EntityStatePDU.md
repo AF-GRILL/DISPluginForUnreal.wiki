@@ -24,16 +24,15 @@ struct FEntityStatePDU
 |---:|---|---|
 |[FEntityType](./EntityType)|[AlternativeEntityType](#alternativeentitytype)|The type of the entity as it should appear to entities of other forces.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
-|int32|[Capabilities](#capabilities)|A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.|
+|[EEntityCapabilities](../Enums/EntityCapabilities)|[Capabilities](#capabilities)|A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.|
 |[FDeadReckoningParameters](./DeadReckoningParameters)|[DeadReckoningParameters](#deadreckoningparameters)|The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.|
 |int32|[EntityAppearance](#entityappearance)|A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.|
 |[FEntityID](./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearVelocity](#entitylinearvelocity)|The entity's linear velocity in meters per second.|
-|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLocation](#entitylocation)|The location of the entity in ECEF - floating point (32-bit) precision.|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<double\>|[EntityLocationDouble](#entitylocationdouble)|The location of the entity in ECEF - double (64-bit) precision.|
+|[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EcefLocation](#eceflocation)|The location of the entity in ECEF - double (64-bit) precision.|
 |[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityOrientation](#entityorientation)|The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.|
 |[FEntityType](./EntityType)|[EntityType](#entitytype)|The type of the entity|
-|[EForceID](ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
+|[EForceID](../Enums/ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
 |[FString](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/StringHandling/FString/)|[Marking](#marking)|String representing the name of the entity (Maximum 11 characters).|
 
 [Back to Top](#entity-state-pdu)
@@ -56,7 +55,7 @@ struct FEntityStatePDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::EntityStatePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)* EntityStatePDUIn)|Converts an OpenDIS EntityStatePdu struct to an [FEntityStatePDU](#entity-state-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::EntityStatePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)& EntityStatePDUIn)|Converts an OpenDIS EntityStatePdu struct to an [FEntityStatePDU](#entity-state-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FEntityStatePDU](#entity-state-pdu) struct to be sent out with a UDP send socket.|
 |[FEntityStateUpdatePDU](./EntityStateUpdatePDU)|[ToEntityStateUpdatePDU](#toentitystateupdatepdu)()|Converts this [FEntityStatePDU](#entity-state-pdu) struct to an [FEntityStateUpdatePDU](./EntityStateUpdatePDU) struct.|
 ||[ToOpenDIS](#toopendis)([DIS::EntityStatePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)& EntityStatePDUOut)|Conversion to OpenDIS EntityStatePdu struct|
@@ -104,7 +103,7 @@ Category: `GRILL DIS|Structs|PDUs|EntityState`
 ### Capabilities
 
 ```cpp
-int32 Capabilities
+EEntityCapabilities Capabilities
 ```
 
 A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.
@@ -171,27 +170,15 @@ Category: `GRILL DIS|Structs|PDUs|EntityState`
 
 ---
 
-### EntityLocation
+### EcefLocation
 
 ```cpp
-FVector EntityLocation
+FVector EcefLocation
 ```
 
-The location of the entity in ECEF - floating point (32-bit) precision.
+The location of the entity in ECEF - double (64-bit) precision
 
 Category: `GRILL DIS|Structs|PDUs|EntityState`
-
-[Back to Top](#entity-state-pdu)
-
----
-
-### EntityLocationDouble
-
-```cpp
-TArray<double> EntityLocationDouble
-```
-
-The location of the entity in ECEF - double (64-bit) precision.
 
 [Back to Top](#entity-state-pdu)
 
@@ -280,7 +267,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::EntityStatePdu* EntityStatePDUIn
+	const DIS::EntityStatePdu& EntityStatePDUIn
 )
 ```
 
@@ -297,17 +284,14 @@ Converts an OpenDIS EntityStatePdu struct to an [FEntityStatePDU](#entity-state-
 ### ToBytes
 
 ```cpp
-void ToOpenDIS
-(
-	DIS::EntityStatePdu& EntityStatePDUOut
-)
+virtual TArray<uint8> ToBytes() override
 ```
 
-Conversion to an array of bytes. Allows for an [FEntityStatePDU](#entity-state-pdu) struct to be sent out with a UDP send socket.
+Conversion to OpenDIS EntityStatePdu struct
 
-|Parameter|Description|
-|---|---|
-|EntityStatePDUOut|The OpenDIS EntityStatePdu struct representation of this [FEntityStatePDU](#entity-state-pdu).|
+|Returns|
+|---|
+|An array of bytes containing the information from this [FEntityStatePDU](#entity-state-pdu).|
 
 [Back to Top](#entity-state-pdu)
 
@@ -332,14 +316,17 @@ Conversion to OpenDIS EntityStatePdu struct
 ### ToOpenDIS
 
 ```cpp
-virtual TArray<uint8> ToBytes() override
+void ToOpenDIS
+(
+	DIS::EntityStatePdu& EntityStatePDUOut
+)
 ```
 
-Conversion to OpenDIS EntityStatePdu struct
+Conversion to an array of bytes. Allows for an [FEntityStatePDU](#entity-state-pdu) struct to be sent out with a UDP send socket.
 
-|Returns|
-|---|
-|An array of bytes containing the information from this [FEntityStatePDU](#entity-state-pdu).|
+|Parameter|Description|
+|---|---|
+|EntityStatePDUOut|The OpenDIS EntityStatePdu struct representation of this [FEntityStatePDU](#entity-state-pdu).|
 
 [Back to Top](#entity-state-pdu)
 

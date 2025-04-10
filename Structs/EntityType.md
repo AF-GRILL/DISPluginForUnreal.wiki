@@ -14,13 +14,20 @@ struct FEntityType
 
 |Type|Name|Description|
 |---:|---|---|
-|int32|[Category](#category)|This field shall specify the main category that describes the entity. The enumerations of category depend upon both the Kind and Domain.|
+|uint8|[Category](#category)|This field shall specify the main category that describes the entity. The enumerations of category depend upon both the Kind and Domain.|
 |int32|[Country](#country)|This field shall specify the country to which the design of the entity is attributed. This field shall be represented by a 16-bit enumeration.|
-|int32|[Domain](#domain)|This field shall specify the domain in which the equipment operates except for munition entities. For Munition entities this field shall specify the domain of the target.|
-|int32|[EntityKind](#entity-kind)|This field shall identify the Kind of Entity.|
-|int32|[Extra](#extra)|This field shall specify extra information required to describe a particular entity. The contents of this field shall depend on the type of entity represented.|
-|int32|[Specific](#specific)|This field shall specify specific information about an entity based upon the subcategory field to which it belongs.|
-|int32|[Subcategory](#subcategory)|This field shall specify a particular subcategory to which the entity belongs based on the category and the country.|
+|uint8|[Domain](#domain)|This field shall specify the domain in which the equipment operates except for munition entities. For Munition entities this field shall specify the domain of the target.|
+|uint8 |[EntityKind](#entity-kind)|This field shall identify the Kind of Entity.|
+|uint8|[Extra](#extra)|This field shall specify extra information required to describe a particular entity. The contents of this field shall depend on the type of entity represented.|
+|uint8|[Specific](#specific)|This field shall specify specific information about an entity based upon the subcategory field to which it belongs.|
+|uint8|[Subcategory](#subcategory)|This field shall specify a particular subcategory to which the entity belongs based on the category and the country.|
+|bool|[UseSpecific_Category](#usespecific_category)|If the category should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_Country](#usespecific_country)|If the country should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_Domain](#usespecific_domain)|If the domain should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_EntityKind](#usespecific_entitykind)|If the entity kind should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_Extra](#usespecific_extra)|If the extra should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_Specific](#usespecific_specific)|If the specific should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
+|bool|[UseSpecific_Subcategory](#usespecific_subcategory)|If the subcategory should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.|
 
 [Back to Top](#entity-type)
 
@@ -38,8 +45,12 @@ struct FEntityType
 
 |Return|Name|Description|
 |---:|---|---|
+|bool|[EntityTypeFieldEqualTo](#entitytypefieldequalto)(int32 lhs, int32 rhs, bool lhsUseSpecific, bool rhsUseSpecific)|Utilized for determining if an entity type field is equivalent to another. Takes wildcards into account.|
+|bool|[EntityTypeFieldGreaterThan](#entitytypefieldgreaterthan)(int32 lhs, int32 rhs, bool lhsUseSpecific, bool rhsUseSpecific)|Utilized for determining if an entity type field is greater than another. Takes wildcards into account.|
+|bool|[EntityTypeFieldLessThan](#entitytypefieldlessthan)(int32 lhs, int32 rhs, bool lhsUseSpecific, bool rhsUseSpecific)|Utilized for determining if an entity type field is less than another. Takes wildcards into account.|
 |[FEntityType](#entity-type)|[FillWildcards](#fillwildcards)(const [FEntityType](#entity-type) Other)|Utilized for wildcard Entity Types. Replaces wildcard placeholders with actual values.|
 |uint64|[GetTypeHash](#gettypehash)(const [FEntityType](#entity-type)& other)|Converts an Entity Type to be usable as a hash.|
+|bool|[HasWildcards](#haswildcards)()|Utilized for determining if an entity type has any wildcard values in it.|
 |[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[ToBitString](#tobitstring)()|Conversion of an Entity Type to a bit string|
 |double|[ToDouble](#todouble)()|Conversion of an Entity Type to a double.|
 |[DIS::EntityType](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityType.html)|[ToOpenDIS](#toopendis)()|Conversion to OpenDIS EntityType struct|
@@ -66,14 +77,12 @@ struct FEntityType
 ### Category
 
 ```cpp
-int32 Category
+uint8 Category
 ```
 
 This field shall specify the main category that describes the entity. The enumerations of category depend upon both the Kind and Domain.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#entity-type)
 
@@ -98,14 +107,12 @@ Range: [0, 65535]
 ### Domain
 
 ```cpp
-int32 Domain
+uint8 Domain
 ```
 
 This field shall specify the domain in which the equipment operates except for munition entities. For Munition entities this field shall specify the domain of the target.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#entity-type)
 
@@ -114,14 +121,12 @@ Range: [0, 255]
 ### Entity Kind
 
 ```cpp
-int32 EntityKind
+uint8 EntityKind
 ```
 
 This field shall identify the Kind of Entity.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#entity-type)
 
@@ -130,14 +135,12 @@ Range: [0, 255]
 ### Extra
 
 ```cpp
-int32 Extra
+uint8 Extra
 ```
 
 This field shall specify extra information required to describe a particular entity. The contents of this field shall depend on the type of entity represented.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#entity-type)
 
@@ -146,14 +149,12 @@ Range: [0, 255]
 ### Specific
 
 ```cpp
-int32 Specific
+uint8 Specific
 ```
 
 This field shall specify specific information about an entity based upon the subcategory field to which it belongs.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#entity-type)
 
@@ -162,14 +163,110 @@ Range: [0, 255]
 ### Subcategory
 
 ```cpp
-int32 Subcategory
+uint8 Subcategory
 ```
 
 This field shall specify a particular subcategory to which the entity belongs based on the category and the country.
 
 Category: `GRILL DIS|Structs`
 
-Range: [0, 255]
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Category
+
+```cpp
+bool UseSpecific_Category
+```
+
+If the category should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Country
+
+```cpp
+bool UseSpecific_Country
+```
+
+If the country should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Domain
+
+```cpp
+bool UseSpecific_Domain
+```
+
+If the domain should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_EntityKind
+
+```cpp
+bool UseSpecific_EntityKind
+```
+
+If the entity kind should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Extra
+
+```cpp
+bool UseSpecific_Extra
+```
+
+If the extra should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Specific
+
+```cpp
+bool UseSpecific_Specific
+```
+
+If the specific should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
+
+[Back to Top](#entity-type)
+
+---
+
+### UseSpecific_Subcategory
+
+```cpp
+bool UseSpecific_Subcategory
+```
+
+If the subcategory should be represented by a specific value or a wildcard. If field is true, a specific value is used. If field is false, a wildcard will be used.
+
+Category: `Wildcards`
 
 [Back to Top](#entity-type)
 
@@ -225,6 +322,93 @@ Constructor that converts a given double into an FEntityType.
 
 ---
 
+### EntityTypeFieldEqualTo
+
+```cpp
+bool EntityTypeFieldEqualTo
+(
+	int32 lhs,
+	int32 rhs,
+	bool lhsUseSpecific,
+	bool rhsUseSpecific
+) const
+```
+
+Utilized for determining if an entity type field is equivalent to another. Takes wildcards into account.
+
+|Parameter|Description|
+|---|---|
+|lhs|The entity type field to act as the left hand side in the comparison.|
+|rhs|The entity type field to act as the right hand side in the comparison.|
+|lhsUseSpecific|Whether the left hand side field is acting as a specific value or a wildcard.|
+|rhsUseSpecific|Whether the right hand side field is acting as a specific value or a wildcard.|
+
+|Returns|
+|---|
+|A boolean specifying whether or not the lhs is equal to the rhs.|
+
+[Back to Top](#entity-type)
+
+---
+
+### EntityTypeFieldGreaterThan
+
+```cpp
+bool EntityTypeFieldGreaterThan
+(
+	int32 lhs,
+	int32 rhs,
+	bool lhsUseSpecific,
+	bool rhsUseSpecific
+) const
+```
+
+Utilized for determining if an entity type field is greater than another. Takes wildcards into account.
+
+|Parameter|Description|
+|---|---|
+|lhs|The entity type field to act as the left hand side in the comparison.|
+|rhs|The entity type field to act as the right hand side in the comparison.|
+|lhsUseSpecific|Whether the left hand side field is acting as a specific value or a wildcard.|
+|rhsUseSpecific|Whether the right hand side field is acting as a specific value or a wildcard.|
+
+|Returns|
+|---|
+|A boolean specifying whether or not the lhs is greater than the rhs.|
+
+[Back to Top](#entity-type)
+
+---
+
+### EntityTypeFieldLessThan
+
+```cpp
+bool EntityTypeFieldLessThan
+(
+	int32 lhs,
+	int32 rhs,
+	bool lhsUseSpecific,
+	bool rhsUseSpecific
+) const
+```
+
+Utilized for determining if an entity type field is less than another. Takes wildcards into account.
+
+|Parameter|Description|
+|---|---|
+|lhs|The entity type field to act as the left hand side in the comparison.|
+|rhs|The entity type field to act as the right hand side in the comparison.|
+|lhsUseSpecific|Whether the left hand side field is acting as a specific value or a wildcard.|
+|rhsUseSpecific|Whether the right hand side field is acting as a specific value or a wildcard.|
+
+|Returns|
+|---|
+|A boolean specifying whether or not the lhs is less than the rhs.|
+
+[Back to Top](#entity-type)
+
+---
+
 ### FillWildcards
 
 ```cpp
@@ -266,6 +450,22 @@ Converts an Entity Type to be usable as a hash
 |Returns|
 |---|
 |The uint32 hash of the given [FEntityType](#entity-type).|
+
+[Back to Top](#entity-type)
+
+---
+
+### HasWildcards
+
+```cpp
+bool HasWildcards() const
+```
+
+Utilized for determining if an entity type has any wildcard values in it.
+
+|Returns|
+|---|
+|A boolean specifying whether or not the entity type has any wildcards values in it.|
 
 [Back to Top](#entity-type)
 

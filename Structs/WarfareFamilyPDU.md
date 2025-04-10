@@ -45,7 +45,7 @@ struct FWarfareFamilyPDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::WarfareFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1WarfareFamilyPdu.html)* WarfareFamilyPDUIn)|Converts an OpenDIS WarfareFamilyPdu struct to an [FWarfareFamilyPDU](warfare-family-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::WarfareFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1WarfareFamilyPdu.html)& WarfareFamilyPDUIn)|Converts an OpenDIS WarfareFamilyPdu struct to an [FWarfareFamilyPDU](warfare-family-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FWarfareFamilyPDU](warfare-family-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::WarfareFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1WarfareFamilyPdu.html)& WarfareFamilyPDUIn)|Conversion to OpenDIS WarfareFamilyPdu struct|
 
@@ -112,7 +112,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::WarfareFamilyPdu* WarfareFamilyPDUIn
+	const DIS::WarfareFamilyPdu& WarfareFamilyPDUIn
 )
 ```
 
@@ -129,6 +129,22 @@ Converts an OpenDIS WarfareFamilyPdu struct to an [FWarfareFamilyPDU](warfare-fa
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS WarfareFamilyPdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FWarfareFamilyPDU](warfare-family-pdu).|
+
+[Back to Top](warfare-family-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::WarfareFamilyPdu& WarfareFamilyPDUOut
@@ -140,22 +156,6 @@ Conversion to an array of bytes. Allows for an [FWarfareFamilyPDU](warfare-famil
 |Parameter|Description|
 |---|---|
 |WarfareFamilyPDUOut|The OpenDIS WarfareFamilyPdu struct representation of this [FWarfareFamilyPDU](warfare-family-pdu).|
-
-[Back to Top](warfare-family-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS WarfareFamilyPdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FWarfareFamilyPDU](warfare-family-pdu).|
 
 [Back to Top](warfare-family-pdu)
 

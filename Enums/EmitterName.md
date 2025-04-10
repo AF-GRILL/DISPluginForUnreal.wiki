@@ -1,0 +1,3516 @@
+# Emitter Name
+
+ This field shall specify the emitter name for a particular emitter. This field shall be represented by a 16-bit enumeration
+
+```cpp
+enum class EEmitterName : uint16
+{
+  Other = 0U,
+  OneL250 = 5U,
+  OneRL138 = 10U,
+  DECCAMIL1226 = 45U,
+  NineB1348 = 46U,
+  ThreeKM6 = 47U,
+  NineKR400 = 48U,
+  NineGR400 = 80U,
+  NineGR600 = 90U,
+  NineLV200TA = 135U,
+  NineLV200TV = 180U,
+  NineLV200TT = 181U,
+  A310Z = 225U,
+  A325A = 270U,
+  A346Z = 315U,
+  A353B = 360U,
+  A372A = 405U,
+  A372B = 450U,
+  A372C = 495U,
+  A377A = 540U,
+  A377B = 585U,
+  A380Z = 630U,
+  A381Z = 675U,
+  A398Z = 720U,
+  A403Z = 765U,
+  A409A = 810U,
+  A418A = 855U,
+  A419Z = 900U,
+  A429Z = 945U,
+  A432Z = 990U,
+  A434Z = 1035U,
+  A401A = 1080U,
+  AA12Seeker = 1095U,
+  AD4A = 1096U,
+  ADES = 1097U,
+  ADS4LRSR = 1098U,
+  Agave = 1100U,
+  AGRION15 = 1125U,
+  AIMK23 = 1170U,
+  AIDAII = 1215U,
+  AIM120A = 1216U,
+  AlbatrosMK2 = 1260U,
+  WGU16_B = 1270U,
+  OneL13355G6_BoxSpring = 1280U,
+  OneL13355G6_BoxSpringB = 1282U,
+  AMDR3D = 1288U,
+  ANASPS502 = 1305U,
+  Anemone = 1306U,
+  ANRITSUElectricAR30A = 1350U,
+  AntilopeV = 1395U,
+  AN_ADM160 = 1398U,
+  AN_ALE50 = 1400U,
+  AN_ALQ76 = 1410U,
+  AN_ALQ99 = 1440U,
+  AN_ALQ100 = 1485U,
+  AN_ALQ101 = 1530U,
+  AN_ALQ119 = 1575U,
+  AN_ALQ122 = 1585U,
+  AN_ALQ126A = 1620U,
+  AN_ALQ128 = 1621U,
+  AN_ALQ126B = 1622U,
+  AN_ALQ131 = 1626U,
+  AN_ALQ135C_D = 1628U,
+  AN_ALQ144AV3 = 1630U,
+  AN_ALQ153 = 1632U,
+  AN_ALQ155 = 1634U,
+  AN_ALQ161_A = 1636U,
+  AN_ALQ162 = 1638U,
+  AN_ALQ164 = 1639U,
+  AN_ALQ165 = 1640U,
+  AN_ALQ167 = 1642U,
+  AN_ALQ172V1 = 1643U,
+  AN_ALQ172V2 = 1644U,
+  AN_ALQ172V3 = 1645U,
+  AN_ALQ176 = 1646U,
+  AN_ALQ178 = 1647U,
+  AN_ALQ184 = 1648U,
+  AN_ALQ184V9 = 1649U,
+  AN_ALQ188 = 1650U,
+  AN_ALQ214 = 1651U,
+  AN_ALR56 = 1652U,
+  AN_ALQ221 = 1653U,
+  AN_ALR69 = 1654U,
+  AN_ALQ211V_SIRFC = 1655U,
+  AN_ALT16A = 1656U,
+  AN_ALT28 = 1658U,
+  AN_ALT32A = 1660U,
+  AN_APD10 = 1665U,
+  AN_APG50 = 1700U,
+  AN_APG53 = 1710U,
+  AN_APG59 = 1755U,
+  AN_APG63 = 1800U,
+  AN_APG63V1 = 1805U,
+  AN_APG63V2 = 1807U,
+  AN_APG63V3 = 1809U,
+  AN_APG65 = 1845U,
+  AN_APG66 = 1870U,
+  AN_APG67 = 1880U,
+  AN_APG68 = 1890U,
+  AN_APG70 = 1935U,
+  AN_APG73 = 1945U,
+  AN_APG77 = 1960U,
+  AN_APG78 = 1970U,
+  AN_APG79 = 1971U,
+  AN_APG80 = 1972U,
+  AN_APG81 = 1974U,
+  AN_APG82V1 = 1975U,
+  AN_APG502 = 1980U,
+  AN_APN1 = 2025U,
+  AN_APN22 = 2070U,
+  AN_APN59 = 2115U,
+  AN_APN69 = 2160U,
+  AN_APN81 = 2205U,
+  AN_APN117 = 2250U,
+  AN_APN118 = 2295U,
+  AN_APN122 = 2320U,
+  AN_APN130 = 2340U,
+  AN_APN131 = 2385U,
+  AN_APN133 = 2430U,
+  AN_APN134 = 2475U,
+  AN_APN141V = 2476U,
+  AN_APN147 = 2520U,
+  AN_APN150 = 2565U,
+  AN_APN153 = 2610U,
+  AN_APN154 = 2655U,
+  AN_APN155 = 2700U,
+  AN_APN159 = 2745U,
+  AN_APN177 = 2746U,
+  AN_APN182 = 2790U,
+  AN_APN187 = 2835U,
+  AN_APN190 = 2880U,
+  AN_APN194 = 2925U,
+  AN_APN195 = 2970U,
+  AN_APN198 = 3015U,
+  AN_APN200 = 3060U,
+  AN_APN202 = 3105U,
+  AN_APN215 = 3106U,
+  AN_APN209 = 3120U,
+  AN_APN209D = 3121U,
+  AN_APN215_New = 3148U,
+  AN_APN217 = 3150U,
+  AN_APN218 = 3152U,
+  AN_APN224 = 3153U,
+  AN_APN227 = 3154U,
+  AN_APN230 = 3155U,
+  AN_APN232 = 3156U,
+  AN_APN237A = 3157U,
+  AN_APN234 = 3158U,
+  AN_APN235 = 3159U,
+  AN_APN238 = 3160U,
+  AN_APN222 = 3161U,
+  AN_APN239 = 3162U,
+  AN_APN241 = 3164U,
+  AN_APN242 = 3166U,
+  AN_APN243 = 3170U,
+  AN_APN506 = 3195U,
+  AN_APQ72 = 3240U,
+  AN_APQ99 = 3285U,
+  AN_APQ100 = 3330U,
+  AN_APQ102 = 3375U,
+  AN_APQ107 = 3376U,
+  AN_APQ109 = 3420U,
+  AN_APQ113 = 3465U,
+  AN_APQ120 = 3510U,
+  AN_APQ122 = 3512U,
+  AN_APQ126 = 3555U,
+  AN_APQ128 = 3600U,
+  AN_APQ129 = 3645U,
+  AN_APQ148 = 3690U,
+  AN_APQ150A = 3700U,
+  AN_APQ153 = 3735U,
+  AN_APQ155 = 3770U,
+  AN_APQ159 = 3780U,
+  AN_APQ164 = 3785U,
+  AN_APQ166 = 3788U,
+  AN_APQ174 = 3791U,
+  AN_APQ180 = 3794U,
+  AN_APQ181 = 3795U,
+  AN_APS31 = 3820U,
+  AN_APS42 = 3825U,
+  AN_APS80 = 3870U,
+  AN_APS88 = 3915U,
+  AN_APS88A = 3916U,
+  AN_APS115 = 3960U,
+  AN_APS116 = 4005U,
+  AN_APS120 = 4050U,
+  AN_APS121 = 4095U,
+  AN_APS124 = 4140U,
+  AN_APS125 = 4185U,
+  AN_APS128 = 4230U,
+  AN_APS130 = 4275U,
+  AN_APS133 = 4320U,
+  AN_APS134 = 4365U,
+  AN_APS137 = 4410U,
+  AN_APS137B = 4415U,
+  AN_APS138 = 4455U,
+  AN_APS143V1 = 4465U,
+  AN_APS143B = 4466U,
+  AN_APS143V3 = 4467U,
+  AN_APS143BV3 = 4468U,
+  AN_APS153 = 4475U,
+  AN_APS150 = 4480U,
+  AN_APS145 = 4482U,
+  AN_APS147 = 4485U,
+  AN_APS149 = 4486U,
+  AN_APS504 = 4490U,
+  AN_APS705 = 4491U,
+  AN_APW22 = 4500U,
+  AN_APW23 = 4545U,
+  AN_APX6 = 4590U,
+  AN_APX7 = 4635U,
+  AN_APX39 = 4680U,
+  AN_APX64V = 4681U,
+  AN_APX72 = 4725U,
+  AN_APX76 = 4770U,
+  AN_APX78 = 4815U,
+  AN_APX100 = 4816U,
+  AN_APX101 = 4860U,
+  AN_APX113AIFF = 4870U,
+  AN_APY1 = 4900U,
+  AN_APY2 = 4905U,
+  AN_APY3 = 4950U,
+  AN_APY7 = 4952U,
+  AN_APY8_LYNXtm = 4953U,
+  AN_APY9 = 4954U,
+  AN_APY10 = 4955U,
+  AN_ARN21 = 4995U,
+  AN_ARN52 = 5040U,
+  AN_ARN84 = 5085U,
+  AN_ARN118 = 5130U,
+  AN_ARN153V = 5131U,
+  AN_ARN153 = 5165U,
+  AN_ARW73 = 5175U,
+  AN_ASB1 = 5220U,
+  AN_ASG21 = 5265U,
+  AN_ASN137 = 5266U,
+  AN_ASN128 = 5270U,
+  AN_ASQ108 = 5280U,
+  AN_AWG9 = 5310U,
+  AN_BPS5 = 5325U,
+  AN_BPS9 = 5355U,
+  AN_BPS15 = 5400U,
+  AN_BPS15H = 5401U,
+  AN_BPS16 = 5405U,
+  AN_CRM30 = 5420U,
+  AN_DPW23 = 5430U,
+  AN_DSQ26PhoenixMH = 5445U,
+  AN_DSQ28HarpoonMH = 5490U,
+  AN_FPN40 = 5495U,
+  AN_FPN62 = 5500U,
+  AN_FPS16 = 5505U,
+  AN_FPS18 = 5507U,
+  AN_FPS89 = 5508U,
+  AN_FPS117 = 5510U,
+  AN_FPS20R = 5515U,
+  AN_FPS77 = 5520U,
+  AN_FPS100A = 5522U,
+  AN_FPS103 = 5525U,
+  AN_FPS108 = 5526U,
+  AN_GPN12 = 5527U,
+  AN_GPX6 = 5530U,
+  AN_GPX8 = 5535U,
+  AN_GRN12 = 5537U,
+  AN_MPN14 = 5539U,
+  AN_MPQ10 = 5540U,
+  AN_MPQ33_39_46_57_61HPIRILL = 5545U,
+  AN_MPQ34_48_55_62CWARTA = 5550U,
+  AN_MPQ49 = 5551U,
+  AN_MPQ35_50PARTA = 5555U,
+  AN_MPQ50C = 5556U,
+  AN_MPQ37_51RORTT = 5560U,
+  AN_MPQ53 = 5570U,
+  AN_MPQ63 = 5571U,
+  AN_MPQ64 = 5575U,
+  AN_SLQ32 = 5576U,
+  AN_MPQ65 = 5577U,
+  AN_SLQ32V4 = 5578U,
+  AN_SLQ32A = 5579U,
+  AN_SPG34 = 5580U,
+  AN_SPG48_MK25MOD3 = 5620U,
+  AN_SPG50 = 5625U,
+  AN_SPG51 = 5670U,
+  AN_PPS15 = 5700U,
+  AN_PPS5 = 5705U,
+  AN_SPG51CWITI = 5715U,
+  AN_SPG51FC = 5760U,
+  AN_SPG51C_D = 5761U,
+  AN_SPG52 = 5805U,
+  AN_SPG53 = 5850U,
+  AN_SPG55B = 5895U,
+  AN_SPG60 = 5940U,
+  AN_SPG62 = 5985U,
+  AN_SPN11 = 6025U,
+  AN_SPN35 = 6030U,
+  AN_SPN41 = 6050U,
+  AN_SPN43 = 6075U,
+  AN_SPN43A = 6076U,
+  AN_SPN46 = 6085U,
+  AN_SPQ2 = 6120U,
+  AN_SPQ9A = 6165U,
+  AN_SPQ9B = 6166U,
+  AN_SPQ34 = 6190U,
+  AN_SPS4 = 6210U,
+  AN_SPS5 = 6255U,
+  AN_SPS5C = 6300U,
+  AN_SPS6 = 6345U,
+  AN_SPS10 = 6390U,
+  AN_SPS21 = 6435U,
+  AN_SPS28 = 6480U,
+  AN_SPS37 = 6525U,
+  AN_SPS39A = 6570U,
+  AN_SPS40 = 6615U,
+  AN_SPS41 = 6660U,
+  AN_SPS48 = 6705U,
+  AN_SPS48C = 6750U,
+  AN_SPS48E = 6752U,
+  AN_SPS49 = 6795U,
+  AN_SPS49V1 = 6796U,
+  AN_SPS49V2 = 6797U,
+  AN_SPS49V3 = 6798U,
+  AN_SPS49V4 = 6799U,
+  AN_SPS49V5 = 6800U,
+  AN_SPS49V6 = 6801U,
+  AN_SPS49V7 = 6802U,
+  AN_SPS49V8 = 6803U,
+  AN_SPS49AV1 = 6804U,
+  AN_SPS52 = 6840U,
+  AN_SPS53 = 6885U,
+  AN_SPS55 = 6930U,
+  AN_SPS52C = 6945U,
+  AN_SPS55CS = 6970U,
+  AN_SPS55SS = 6975U,
+  AN_SPS58 = 7020U,
+  AN_SPS58C = 7025U,
+  AN_SPS59 = 7065U,
+  AN_SPS64 = 7110U,
+  AN_SPS65 = 7155U,
+  AN_SPS66 = 7175U,
+  AN_SPS67 = 7200U,
+  AN_SPS73I = 7201U,
+  AN_SPS69 = 7210U,
+  AN_SPS73 = 7215U,
+  AN_SPS74 = 7216U,
+  AN_SPS88 = 7225U,
+  AN_SPY1 = 7245U,
+  AN_SPY1A = 7250U,
+  AN_SPY1B = 7252U,
+  AN_SPY1BV = 7253U,
+  AN_SPY1D = 7260U,
+  AN_SPY1DV = 7261U,
+  AN_SPY1F = 7265U,
+  AN_TPN12 = 7267U,
+  AN_TLQ32ARMDecoy = 7269U,
+  AN_TPN17 = 7270U,
+  AN_TPN24 = 7275U,
+  AN_TPQ18 = 7280U,
+  AN_TPQ36 = 7295U,
+  AN_TPQ37 = 7300U,
+  AN_TPQ38V8 = 7301U,
+  AN_TPQ47 = 7303U,
+  AN_TPS43 = 7305U,
+  AN_TPS43E = 7310U,
+  AN_TPQ48 = 7311U,
+  AN_TPQ49 = 7312U,
+  AN_TPS59 = 7315U,
+  AN_TPS63 = 7320U,
+  AN_TPS65 = 7321U,
+  AN_TPS70V1 = 7322U,
+  AN_TPS73 = 7324U,
+  AN_TPS75 = 7325U,
+  AN_TPX46V7 = 7330U,
+  AN_TPY2 = 7333U,
+  AN_ULQ6A = 7335U,
+  AN_UPN25 = 7380U,
+  AN_UPS1 = 7425U,
+  AN_UPS2 = 7426U,
+  AN_UPX1 = 7470U,
+  AN_UPX5 = 7515U,
+  AN_UPX11 = 7560U,
+  AN_UPX12 = 7605U,
+  AN_UPX17 = 7650U,
+  AN_UPX23 = 7695U,
+  AN_VPS2 = 7740U,
+  AN_PLM3 = 7750U,
+  AN_PLM3A = 7751U,
+  AN_PLM4 = 7752U,
+  APAR = 7765U,
+  Aparna = 7770U,
+  ApelcoAD77 = 7785U,
+  APG71 = 7830U,
+  APN148 = 7875U,
+  APN227 = 7920U,
+  APQ113_Deprecated = 7965U,
+  APQ120_Deprecated = 8010U,
+  APQ148_Deprecated = 8055U,
+  APS504V3 = 8100U,
+  AR3D = 8105U,
+  PlesseyAR5 = 8112U,
+  AR15 = 8113U,
+  AR320 = 8115U,
+  AR327 = 8120U,
+  ARGS14E = 8134U,
+  ARGS31 = 8135U,
+  ARM31 = 8145U,
+  ARED = 8160U,
+  ARI5954 = 8190U,
+  ARI5955 = 8235U,
+  ARI5979 = 8280U,
+  ARGSN31 = 8281U,
+  ARINC564BNDX_KINGRDR1E = 8325U,
+  ARINC700BNDX_KINGRDR1E = 8370U,
+  ARK1 = 8375U,
+  ARSR3 = 8380U,
+  ARSR18 = 8390U,
+  ARTHUR = 8395U,
+  AS2Kipper = 8415U,
+  AS2KipperMH = 8460U,
+  AS3YJ83KmmWMH = 8470U,
+  AS4Kitchen = 8505U,
+  AS4KitchenMH = 8550U,
+  AS5KeltMH = 8595U,
+  AS6KingfishMH = 8640U,
+  AS7Kerry = 8685U,
+  AS7KerryMG = 8730U,
+  AS15KENTaltimeter = 8735U,
+  AS901 = 8750U,
+  ASARS2 = 8755U,
+  AspideAAM_SAMILL = 8760U,
+  ASR4 = 8772U,
+  ASR4D = 8773U,
+  ASRO = 8775U,
+  ASR5 = 8780U,
+  ASR7 = 8782U,
+  ASR8 = 8785U,
+  ASR9 = 8790U,
+  ASR11_DASR = 8793U,
+  ASR12 = 8795U,
+  RaytheonASR10SS = 8812U,
+  ASR23SS = 8816U,
+  Arabel = 8818U,
+  ASTRE = 8819U,
+  AT2SwatterMG = 8820U,
+  ATCR33 = 8840U,
+  ATCR33K_M = 8845U,
+  Argos73 = 8850U,
+  AtlasElektronkTRSN = 8865U,
+  ATLAS8600X = 8866U,
+  Atlas9600M = 8867U,
+  ATLAS9600X = 8868U,
+  ATLAS9600S = 8869U,
+  ATLAS9740VTS = 8870U,
+  AVG65 = 8910U,
+  AVH7 = 8955U,
+  Aviaconversia = 8990U,
+  AviaconversiaIII = 8995U,
+  AVQ20 = 9000U,
+  AVQ21 = 9005U,
+  AVQ30X = 9045U,
+  AVQ50RCA = 9075U,
+  AVQ70 = 9090U,
+  AWS5 = 9135U,
+  AWS6 = 9180U,
+  AWS6B_300 = 9185U,
+  B597Z = 9200U,
+  B636Z = 9205U,
+  BackBoard = 9215U,
+  BackNetAB = 9225U,
+  BackTrap = 9270U,
+  BAESystemsRT1805_APN = 9280U,
+  BalanceBeam = 9285U,
+  BALTYK = 9310U,
+  BallEnd = 9315U,
+  BallGun = 9360U,
+  BandStand = 9405U,
+  P35_37A_P50B_BarLock = 9450U,
+  BASIR110D = 9485U,
+  BassTilt = 9495U,
+  Badger = 9505U,
+  Beacon = 9540U,
+  BeanSticks = 9585U,
+  BeeHind = 9630U,
+  BellCrownA = 9640U,
+  BellCrownB = 9642U,
+  BellSquat = 9643U,
+  BIGBACK = 9645U,
+  BigBirdA_B_C = 9659U,
+  BigBirdD = 9660U,
+  BigBirdDMod = 9661U,
+  BigBulge = 9675U,
+  BigBulgeA = 9720U,
+  BigBulgeB = 9765U,
+  BIGEYE = 9775U,
+  SNAR10_BigFred = 9780U,
+  BIGHEADB = 9781U,
+  BigMesh = 9810U,
+  BigNet = 9855U,
+  NineS15MT_BillBoard = 9885U,
+  BillFold = 9900U,
+  BlowpipeMG = 9905U,
+  BlueFox_SeaHarrierFRSMk1_5 = 9930U,
+  BlueKestrel = 9933U,
+  BlueVixen_SeaHarrierF_AMk2 = 9935U,
+  BlueSilk = 9945U,
+  BlueParrot = 9990U,
+  BlueOrchid = 10035U,
+  BM_DJG8715 = 10057U,
+  BoatSail = 10080U,
+  BoforsElectronic9LV331 = 10125U,
+  BoforsEricssonSeaGiraffe50HC = 10170U,
+  BowlMesh = 10215U,
+  BoxBrick = 10260U,
+  BoxTail = 10305U,
+  BM_KG8601_8605_8606 = 10315U,
+  BPS11A = 10350U,
+  BPS14 = 10395U,
+  BPS15A = 10440U,
+  BR15TokyoKEIKI = 10485U,
+  BRIDGEMASTE = 10510U,
+  BrimstonemmWMH = 10520U,
+  BreadBin = 10530U,
+  BT271 = 10575U,
+  BU304 = 10595U,
+  BX732 = 10620U,
+  BuranD = 10642U,
+  BuzzStand = 10665U,
+  C5AMultiModeRadar = 10710U,
+  CAESAR = 10740U,
+  Caiman = 10755U,
+  CakeStand = 10800U,
+  CalypsoC61 = 10845U,
+  CalypsoIi = 10890U,
+  CardionCoastal = 10895U,
+  CastorIi = 10935U,
+  Castor2JTTCrotaleNG = 10940U,
+  CatHouse = 10980U,
+  CDR431 = 10985U,
+  CEROS200 = 10990U,
+  CH_SSN6 = 10995U,
+  ChairBackTT = 11000U,
+  ChairBackILL = 11010U,
+  LEMZ96L6_CheeseBoard = 11020U,
+  CheeseBrick = 11025U,
+  ClamPipe = 11070U,
+  Clamshell = 11115U,
+  CoastalGiraffe = 11125U,
+  Colibri = 11137U,
+  CollinsWXR300 = 11155U,
+  CollinsWXR700X = 11160U,
+  CollinsDN101 = 11205U,
+  COMET1 = 11230U,
+  ContravesSeaHunterMK4 = 11250U,
+  CornCan = 11260U,
+  CR105RMCA = 11270U,
+  CrossBird = 11295U,
+  CrossDome = 11340U,
+  CrossLegs = 11385U,
+  CrossOut = 11430U,
+  CrossSlot = 11475U,
+  CrossSword = 11520U,
+  CrossUp = 11565U,
+  CrossSwordFC = 11610U,
+  CrotaleAcquisitionTA_THD5000 = 11655U,
+  CrotaleNGTA_Griffon = 11660U,
+  CrotaleTT = 11665U,
+  CrotaleMGMissileSystem = 11700U,
+  CS10TA = 11715U,
+  CSFVaran = 11725U,
+  CSSN4MH = 11735U,
+  CSSC3CCAS1M1M2MH = 11745U,
+  CSSC2BHY1AMH = 11790U,
+  CSSN4Sardine = 11800U,
+  CSSN8Saccade = 11810U,
+  CWS2 = 11835U,
+  CylinderHead = 11880U,
+  Cymbeline = 11902U,
+  CyranoII = 11925U,
+  CyranoIV = 11970U,
+  CyranoIVM = 11975U,
+  DA01_00 = 12010U,
+  DA0500 = 12015U,
+  Dawn = 12060U,
+  DeadDuck = 12105U,
+  DECCA20V90_9 = 12110U,
+  DECCA20V90S = 12111U,
+  DECCA45 = 12150U,
+  DECCA50 = 12195U,
+  DECCA71 = 12196U,
+  DECCA110 = 12240U,
+  DECCA170 = 12285U,
+  DECCAHF2 = 12292U,
+  DECCA202 = 12330U,
+  DECCAD202 = 12375U,
+  DECCA303 = 12420U,
+  DECCA535 = 12430U,
+  DECCA626 = 12465U,
+  DECCA629 = 12510U,
+  DECCA914 = 12555U,
+  DECCA916 = 12600U,
+  DECCA926 = 12610U,
+  DECCA1070A = 12615U,
+  Decca1008 = 12616U,
+  DECCA1226Commercial = 12645U,
+  DECCA1290 = 12655U,
+  DECCA1626 = 12690U,
+  DECCA2070 = 12691U,
+  Decca1630 = 12694U,
+  DECCA2459 = 12735U,
+  DECCAAWS1 = 12780U,
+  DECCAAWS2 = 12782U,
+  DECCAAWS4 = 12785U,
+  DECCAAWS42 = 12787U,
+  DECCAMAR = 12800U,
+  DECCARM326 = 12805U,
+  DECCARM416 = 12825U,
+  DECCARM914 = 12870U,
+  DECCARM1690 = 12915U,
+  DECCASuper101MK3 = 12960U,
+  DISS1 = 13005U,
+  DISS7 = 13006U,
+  DISS013 = 13007U,
+  RapierTTDN181_DN181 = 13050U,
+  Rapier2000TT_BLINDFIREFSCTT = 13055U,
+  DogEar = 13095U,
+  DogHouse = 13140U,
+  DM3 = 13141U,
+  DM3B = 13142U,
+  DM5 = 13143U,
+  Don2 = 13185U,
+  DonA_B_2_Kay = 13230U,
+  Donets = 13275U,
+  DownBeat = 13320U,
+  DRAA2A = 13365U,
+  DRAA2B = 13410U,
+  DRAC39 = 13455U,
+  DragonEye = 13477U,
+  DRBC30B = 13500U,
+  DRBC31A = 13545U,
+  DRBC32 = 13585U,
+  DRBC32A = 13590U,
+  DRBC32D = 13635U,
+  DRBC33A = 13680U,
+  DRBI10 = 13725U,
+  DRBI23 = 13770U,
+  DRBJ11B = 13815U,
+  DRBN30 = 13860U,
+  DRBN32 = 13905U,
+  DRBR51 = 13950U,
+  DRBV20B = 13995U,
+  DRBV22 = 14040U,
+  DRBV26C = 14085U,
+  DRBV26D = 14086U,
+  DRBV30 = 14130U,
+  DRBV50 = 14175U,
+  DRBV51 = 14220U,
+  DRBV51A = 14265U,
+  DRBV51B = 14310U,
+  DRBV51C = 14355U,
+  DropKick = 14400U,
+  DRUA31 = 14445U,
+  DrumTilt = 14490U,
+  DrumTiltA = 14535U,
+  DrumTiltB = 14545U,
+  Dumbo = 14580U,
+  EKCOE390 = 14590U,
+  ECR90_CAPTOR = 14600U,
+  EggCupA_B = 14625U,
+  EKCOE120 = 14660U,
+  EKCO190 = 14670U,
+  EL_L8222 = 14710U,
+  ELM2001B = 14715U,
+  EL_M2022 = 14725U,
+  EL_M2032 = 14726U,
+  EL_M2060 = 14730U,
+  EL_M2075 = 14735U,
+  EL_M2200 = 14750U,
+  ELM2207 = 14760U,
+  EL_M2216V = 14770U,
+  EL_M2218S = 14775U,
+  ELT361 = 14776U,
+  ELT572 = 14785U,
+  ELTAEL_M2221GMSTGR = 14805U,
+  EL_M2228S_3D = 14806U,
+  EL_M2705 = 14807U,
+  EL_M2228X = 14809U,
+  ELTASIS = 14810U,
+  EL_M2238 = 14811U,
+  EMD2900 = 14850U,
+  EndTray = 14895U,
+  EricssonSLAR = 14897U,
+  Erieye = 14898U,
+  ESR1 = 14900U,
+  ET316 = 14905U,
+  ExocetType = 14935U,
+  Exocet1 = 14940U,
+  Exocet1MH = 14985U,
+  Exocet2 = 15030U,
+  EyeBowl = 15075U,
+  EyeShield = 15120U,
+  F332Z = 15140U,
+  FalconClawTI = 15155U,
+  FalconClawTT = 15156U,
+  FALCON = 15160U,
+  FALCONG = 15161U,
+  FalconEye = 15163U,
+  FanSongA = 15165U,
+  FanSongB_FTA = 15200U,
+  FanSongB_FTT = 15210U,
+  FanSongC_ETA = 15220U,
+  FanSongC_ETT = 15230U,
+  FanSongC_EMG = 15240U,
+  FanSongB_FFMG = 15255U,
+  FanTail = 15300U,
+  FB7Radar = 15305U,
+  FCR1401 = 15310U,
+  FCS3 = 15320U,
+  FinCurve = 15345U,
+  FireCan = 15390U,
+  FireDish = 15435U,
+  FireDomeTA = 15470U,
+  FireDomeTT = 15475U,
+  FireDomeTI = 15480U,
+  FireIron = 15525U,
+  FireWheel = 15570U,
+  FishBowl = 15615U,
+  FlapLid = 15660U,
+  FlapTruck = 15705U,
+  FlapWheel = 15750U,
+  FlashDance = 15795U,
+  FlashDanceM = 15800U,
+  P15_FlatFaceABCD = 15840U,
+  FlatFaceE = 15842U,
+  FlatScreen = 15885U,
+  FlatSpin = 15930U,
+  FlatTwin = 15975U,
+  FL400 = 15980U,
+  Fledermaus = 16020U,
+  FLYCATCHER = 16030U,
+  FlyScreen = 16065U,
+  FlyScreenA_B = 16110U,
+  FlyTrapB = 16155U,
+  FogLampMG = 16200U,
+  FogLampTT = 16245U,
+  FoilTwo = 16290U,
+  FootBall = 16300U,
+  FoxHunter = 16335U,
+  FoxFireAL = 16380U,
+  FoxFireILL = 16390U,
+  FR151A = 16400U,
+  FR1505DA = 16410U,
+  FR2000 = 16420U,
+  Furuno2855W = 16421U,
+  FrontDome = 16425U,
+  FrontDoor = 16470U,
+  FrontPiece = 16515U,
+  FurbymmWMH = 16520U,
+  Furke = 16550U,
+  Furuno = 16560U,
+  Furuno1721 = 16561U,
+  Furuno1730 = 16580U,
+  Furuno1932 = 16590U,
+  Furuno701 = 16605U,
+  Furuno1940 = 16606U,
+  Furuno7112 = 16650U,
+  Furuno2125 = 16670U,
+  Furuno240 = 16690U,
+  Furuno2400 = 16695U,
+  Furuno8051 = 16730U,
+  G030AAPD31 = 16735U,
+  GA0100 = 16740U,
+  Gage = 16785U,
+  Gardenia = 16800U,
+  Garpin = 16830U,
+  GateGuard = 16833U,
+  GarpunBalE = 16835U,
+  GBS1 = 16840U,
+  GEMBX132 = 16875U,
+  MPDR12_GepardTA = 16880U,
+  GepardTT = 16884U,
+  GERANF = 16888U,
+  GIRAFFE = 16900U,
+  Giraffe40 = 16905U,
+  Giraffe50AT = 16908U,
+  Giraffe75 = 16912U,
+  GinSlingTA = 16915U,
+  GinSling_GinSlingTT = 16920U,
+  GinSlingMG = 16925U,
+  GoalKeeper = 16930U,
+  GoldenBar = 16931U,
+  GoldenBat = 16932U,
+  GoldenDome = 16935U,
+  GoldenHeart = 16940U,
+  GPN22 = 16945U,
+  GRN9 = 16950U,
+  GraveStone = 16960U,
+  GreenStain = 16965U,
+  GridBow = 17010U,
+  GrifoF = 17016U,
+  NineS32_GrillPanTT = 17025U,
+  GT4 = 17031U,
+  Guardsman = 17055U,
+  RPK2_GunDishZSU23_4 = 17070U,
+  HADR = 17080U,
+  HairNet = 17100U,
+  HalfPlateA = 17145U,
+  HalfPlateB = 17190U,
+  HARD = 17220U,
+  Harpoon = 17225U,
+  HatBox = 17230U,
+  HawkScreech = 17235U,
+  HayPole = 17250U,
+  HayRick = 17255U,
+  HeadLightA = 17280U,
+  HeadLights = 17325U,
+  HeadLightsC = 17370U,
+  HeadLightsMGA = 17415U,
+  HeadLightsMGB = 17460U,
+  HeadLightsTT = 17505U,
+  HeadNet = 17550U,
+  HeartAcheB = 17572U,
+  HellfiremmWMH = 17590U,
+  HenEgg = 17595U,
+  HenHouse = 17640U,
+  HenNest = 17685U,
+  HenRoost = 17730U,
+  HF2MG = 17735U,
+  HGR105 = 17745U,
+  HighBrick = 17775U,
+  HighFix = 17820U,
+  HighGuard = 17842U,
+  HighLarkTI = 17865U,
+  HighLark1 = 17910U,
+  HighLark2 = 17955U,
+  HighLark4 = 18000U,
+  HighLune = 18045U,
+  HighPoleA_B = 18090U,
+  HighScoop = 18135U,
+  NineS19MT_HighScreen = 18150U,
+  HighSieve = 18180U,
+  HillBlock = 18185U,
+  HG9550 = 18190U,
+  HLJQ520 = 18195U,
+  HN503 = 18200U,
+  HNC03M = 18201U,
+  HomeTalk = 18225U,
+  HornSpoon = 18270U,
+  HotBrick = 18280U,
+  HotFlash = 18315U,
+  IHS6 = 18318U,
+  IRL144M_HotShotTA = 18320U,
+  IRL144M_HotShotTT = 18325U,
+  IRL144M_HotShotMG = 18330U,
+  HSR1128 = 18340U,
+  HQ61 = 18350U,
+  HRJS = 18351U,
+  IFFMKXIIAIMSUPX29 = 18360U,
+  IFFMKXV = 18405U,
+  IFFINT = 18406U,
+  JackKnife = 18407U,
+  IFFTRSP = 18408U,
+  JavelinMG = 18410U,
+  JayBird = 18450U,
+  JH10MixBowl = 18452U,
+  JL7 = 18454U,
+  JL10B = 18455U,
+  JLP40 = 18458U,
+  JRCNMD401 = 18460U,
+  Jupiter = 18495U,
+  JupiterII = 18540U,
+  JY8 = 18550U,
+  JY8A = 18551U,
+  JY9 = 18555U,
+  JY9Modified = 18556U,
+  JY11EW = 18557U,
+  JY14 = 18560U,
+  JY14A = 18561U,
+  JY24 = 18570U,
+  J_APG1 = 18571U,
+  J_APG2 = 18572U,
+  JY29 = 18575U,
+  K376Z = 18585U,
+  Kaige = 18600U,
+  KelvinHughes2A = 18630U,
+  KelvinHughes14_9 = 18675U,
+  KelvinHughestype1006 = 18720U,
+  KelvinHughestype1007 = 18765U,
+  KHFamily = 18780U,
+  KelvinHughes6000A = 18781U,
+  KG8605A = 18784U,
+  KH902M = 18785U,
+  KHOROMK = 18786U,
+  KG300E = 18789U,
+  KH1700 = 18795U,
+  KingPin = 18797U,
+  KG300 = 18805U,
+  KiteScreech = 18810U,
+  KiteScreechA = 18855U,
+  KiteScreechB = 18900U,
+  Kivach = 18945U,
+  KLC1 = 18947U,
+  KLJ1 = 18948U,
+  KLJ3Type1473 = 18950U,
+  KLJ4 = 18951U,
+  KLJ7 = 18960U,
+  KnifeRest = 18990U,
+  P10_KnifeRestB = 19035U,
+  KNIFERESTC = 19037U,
+  KodenMD3730 = 19039U,
+  KJ2000 = 19040U,
+  KOPYOI = 19045U,
+  KR75 = 19050U,
+  KSASRN = 19080U,
+  KSATSR = 19125U,
+  KZ100 = 19131U,
+  KZ900 = 19132U,
+  LandFall = 19170U,
+  LandRollMG = 19215U,
+  LandRollTA = 19260U,
+  LandRollTT = 19305U,
+  LAZUR = 19306U,
+  Model791A_LastStraw = 19307U,
+  LC150 = 19310U,
+  LegDrive = 19330U,
+  Leningraf = 19350U,
+  LightBulb = 19395U,
+  LIROD8 = 19397U,
+  LMTNRAI6A = 19400U,
+  LN55 = 19440U,
+  Ln66 = 19485U,
+  LongBow = 19530U,
+  LongBrick = 19575U,
+  LongBull = 19620U,
+  LongEye = 19665U,
+  LongHead = 19710U,
+  LongTalk = 19755U,
+  LongTrack = 19800U,
+  LongTrough = 19845U,
+  LookTwo = 19890U,
+  LORAN = 19935U,
+  LowBlowTA = 19950U,
+  LowBlowTT = 19955U,
+  LowBlowMG = 19960U,
+  LowSieve = 19980U,
+  LowTrough = 20025U,
+  TRS2050_LP23 = 20040U,
+  LW08 = 20070U,
+  M1983FCR = 20090U,
+  M2240 = 20115U,
+  M44 = 20160U,
+  M401Z = 20205U,
+  M585Z = 20250U,
+  M588Z = 20295U,
+  MA1IFFPortion = 20340U,
+  MARELD = 20360U,
+  MAType909 = 20385U,
+  MARCS152 = 20420U,
+  Marconi1810 = 20430U,
+  MarconiCanadaHC75 = 20475U,
+  MarconiS713 = 20495U,
+  MarconiS1802 = 20520U,
+  MarconiS247 = 20530U,
+  MarconiS810 = 20565U,
+  MarconiSA10 = 20585U,
+  Marconitype967 = 20610U,
+  Marconitype968 = 20655U,
+  Marconitype992 = 20700U,
+  Marconi_signaaltype1022 = 20745U,
+  Marconi_signaaltype910 = 20790U,
+  Marconi_signaaltype911 = 20835U,
+  Marconi_signaaltype992R = 20880U,
+  MELCO3 = 20915U,
+  NorthropGrummanMESA = 20920U,
+  MeshBrick = 20925U,
+  MFR = 20935U,
+  MirageILL = 20950U,
+  MK15PhalanxBLK0 = 20969U,
+  MK15CIWS = 20970U,
+  MK23 = 21015U,
+  MK23TAS = 21060U,
+  MK25 = 21105U,
+  Mk25Mod3 = 21110U,
+  MK35M2 = 21150U,
+  MK92 = 21195U,
+  MK92CAS = 21240U,
+  MK92STIR = 21285U,
+  MK95 = 21330U,
+  MKS818 = 21332U,
+  MLA1 = 21340U,
+  MMAPS705 = 21375U,
+  MMSPG74 = 21420U,
+  MMSPG75 = 21465U,
+  MMSPN703 = 21490U,
+  MMSPS702 = 21510U,
+  MMSPS768 = 21555U,
+  MMSPS774 = 21600U,
+  MM_SPS798RAN40L = 21620U,
+  Model17C = 21625U,
+  Moon4 = 21645U,
+  MoonPie = 21646U,
+  MoonRack = 21648U,
+  MMRS = 21650U,
+  Model360 = 21655U,
+  Model378 = 21660U,
+  Model970 = 21661U,
+  Model974 = 21665U,
+  Monument = 21675U,
+  MPDR18X = 21690U,
+  MPR = 21695U,
+  MR231MOD = 21699U,
+  MR1600 = 21700U,
+  MRR = 21701U,
+  MT305X = 21710U,
+  MuffCob = 21735U,
+  Mushroom = 21780U,
+  Mushroom1 = 21825U,
+  Mushroom2 = 21870U,
+  Mushroom3 = 21871U,
+  N011MBars = 21873U,
+  N920Z = 21880U,
+  NampoB = 21885U,
+  NanjingB = 21890U,
+  NanjingC = 21895U,
+  Nayada = 21915U,
+  NeboSVU = 21920U,
+  Neptun = 21960U,
+  NIKETT = 21980U,
+  NJ81E = 21983U,
+  NRJ6A = 21985U,
+  NutCan = 21992U,
+  NRBA50 = 22005U,
+  NRBA51 = 22050U,
+  NRBF20A = 22095U,
+  NRJ5 = 22110U,
+  NysaB = 22140U,
+  O524A = 22185U,
+  O580B = 22230U,
+  O625Z = 22275U,
+  O626Z = 22320U,
+  OceanMaster = 22335U,
+  OddGroup = 22345U,
+  OddLot = 22365U,
+  OddPair = 22410U,
+  OddRods = 22411U,
+  Oka = 22455U,
+  OKEAN = 22500U,
+  OKEANA = 22505U,
+  OKINXE12C = 22545U,
+  OKO = 22560U,
+  OMEGA = 22590U,
+  OmeraORB32 = 22635U,
+  OMUL = 22640U,
+  OneEye = 22680U,
+  OP28 = 22690U,
+  OPS9 = 22697U,
+  OPS11B_C = 22700U,
+  OPS14B = 22705U,
+  OPS14C = 22706U,
+  OPS16B = 22725U,
+  OPS18 = 22730U,
+  OPS20 = 22735U,
+  OPS24 = 22737U,
+  OPS28 = 22740U,
+  OPS39 = 22750U,
+  OR2 = 22770U,
+  ORB31S = 22810U,
+  ORB32 = 22815U,
+  ORB42 = 22830U,
+  OrionRtn10X = 22860U,
+  SurfaceWaveOverTheHorizon = 22890U,
+  OtomatMK1 = 22900U,
+  OtomatMKIITeseo = 22905U,
+  OwlScreech = 22950U,
+  P360Z = 22955U,
+  PA1660 = 22960U,
+  PaintBox = 22977U,
+  PalmFrond = 22995U,
+  ModifiedPaintBox = 22998U,
+  PalmFrondAB = 23040U,
+  PatHandTT = 23085U,
+  PatHandMG = 23095U,
+  PattyCake = 23130U,
+  PawnCake = 23175U,
+  PBR4Rubin = 23220U,
+  PeaSticks = 23265U,
+  PeelCone = 23310U,
+  PeelGroup = 23355U,
+  PeelGroupA = 23400U,
+  PeelGroupB = 23445U,
+  PeelGroupMG = 23450U,
+  PeelPair = 23490U,
+  Phalanx = 23525U,
+  Philips9LV200 = 23535U,
+  Philips9LV331 = 23580U,
+  PhilipsLV223 = 23625U,
+  PhilipsSeaGiraffe50HC = 23670U,
+  PinJib = 23690U,
+  PinTip = 23695U,
+  PL11 = 23700U,
+  PL12 = 23701U,
+  PlankShad = 23710U,
+  PlankShave = 23715U,
+  PlankShaveA = 23760U,
+  PlankShaveB = 23805U,
+  PlateSteer = 23850U,
+  PlesseyAWS1 = 23895U,
+  PlesseyAWS2 = 23925U,
+  PlesseyAWS4 = 23940U,
+  PlesseyAWS6 = 23985U,
+  PlesseyRJ = 23990U,
+  PlesseyType904 = 24020U,
+  Plesseytype996 = 24030U,
+  PlinthNet = 24075U,
+  Pluto = 24095U,
+  POHJANPALO = 24100U,
+  POLLUX = 24120U,
+  PopGroup = 24165U,
+  PopGroupMG = 24210U,
+  PopGroupTA = 24255U,
+  PopGroupTT = 24300U,
+  PorkTrough = 24345U,
+  PositiveME = 24385U,
+  PostBow = 24390U,
+  PostLamp = 24435U,
+  PotDrum = 24480U,
+  PotHead = 24525U,
+  PotShot = 24535U,
+  PraetorianCountermeasuresSuite = 24540U,
+  PRIMUS40WXD = 24570U,
+  Primus400 = 24614U,
+  PRIMUS300SL = 24615U,
+  Primus500 = 24616U,
+  Primus650 = 24617U,
+  Primus700 = 24618U,
+  Primus3000 = 24620U,
+  PRORA = 24630U,
+  PRS2 = 24631U,
+  PRORAPA1660 = 24635U,
+  PS05A = 24650U,
+  PS46A = 24660U,
+  PS70R = 24705U,
+  PS860 = 24707U,
+  PS870 = 24709U,
+  PS890 = 24710U,
+  PuffBall = 24750U,
+  QuadradarVI = 24755U,
+  PVS200 = 24760U,
+  R76 = 24770U,
+  RA723 = 24774U,
+  R41XXX = 24775U,
+  RAC30 = 24780U,
+  Racal1229 = 24795U,
+  RacalAC2690BT = 24840U,
+  RacalDecca1216 = 24885U,
+  RacalDECCA20V90_9 = 24890U,
+  RacalDecca360 = 24930U,
+  RacalDeccaAC1290 = 24975U,
+  RacalDeccaTM1229 = 25020U,
+  RacalDeccaTM1626 = 25065U,
+  RacalDRBN34A = 25110U,
+  Radar24 = 25155U,
+  RAN7S = 25200U,
+  RAN10S = 25205U,
+  RAN11LX = 25245U,
+  Rani = 25250U,
+  RapierTA = 25260U,
+  Rapier2000TA_Dagger = 25265U,
+  RapierMG = 25270U,
+  RASCAR3400C = 25273U,
+  Rashmi = 25275U,
+  Rasit = 25276U,
+  Rasit3190B = 25277U,
+  RAT31DL_M = 25278U,
+  RAT31S = 25280U,
+  RATACLCT = 25285U,
+  RAWL = 25286U,
+  Rattler = 25287U,
+  RAWS = 25288U,
+  RAWL02 = 25289U,
+  Raytheon1220 = 25290U,
+  RAWS03 = 25291U,
+  Raytheon1302 = 25300U,
+  Raytheon1500 = 25335U,
+  Raytheon1645 = 25380U,
+  Raytheon1650 = 25425U,
+  Raytheon1900 = 25470U,
+  Raytheon2502 = 25515U,
+  RaytheonR41 = 25540U,
+  RaytheonSL72 = 25550U,
+  RaytheonTM1650_6X = 25560U,
+  RaytheonTM1660_12S = 25605U,
+  RAY1220XR = 25630U,
+  RAY1401 = 25635U,
+  Ray2900 = 25650U,
+  Raypath = 25695U,
+  RBE2 = 25735U,
+  RCT180 = 25739U,
+  RDM = 25740U,
+  RDY = 25760U,
+  RDN72 = 25785U,
+  RDR1A = 25830U,
+  RDR1E = 25835U,
+  RDR4A = 25840U,
+  RDR160XD = 25850U,
+  RDR1100 = 25855U,
+  RDR1200 = 25875U,
+  RDR1400 = 25885U,
+  RDR1400C = 25890U,
+  RDR1500 = 25895U,
+  RiceCake = 25896U,
+  Remora = 25900U,
+  RiceField = 25901U,
+  RiceCupC = 25907U,
+  REL6E = 25908U,
+  RiceBowl = 25910U,
+  ImprovedReporter = 25911U,
+  RiceBug = 25912U,
+  RiceCup = 25915U,
+  RiceLamp = 25920U,
+  RicePad = 25965U,
+  RKL526 = 25966U,
+  RKZ764 = 25967U,
+  RKZ766 = 25968U,
+  RiceScoop_REL86TM = 26008U,
+  RiceScreen = 26010U,
+  DECCARM1070A = 26011U,
+  RM370BT = 26015U,
+  RockwellCollinsFMR200X = 26020U,
+  RM2312 = 26040U,
+  RM2313 = 26041U,
+  ROLANDBN = 26055U,
+  ROLANDMG = 26100U,
+  ROLANDTA = 26145U,
+  ROLANDTT = 26190U,
+  RoundBall = 26235U,
+  RP379DTiradaD = 26236U,
+  RoundHouse = 26280U,
+  RoundHouseB = 26325U,
+  RPR117 = 26326U,
+  RS02_50 = 26327U,
+  RT02_50 = 26330U,
+  RTN1A = 26350U,
+  RubyRake = 26355U,
+  RumSling = 26360U,
+  RumSlingRO = 26361U,
+  RumSlingTT = 26362U,
+  RV2 = 26370U,
+  RV3 = 26415U,
+  RV5 = 26460U,
+  RV10 = 26505U,
+  RV15M = 26506U,
+  RV17 = 26550U,
+  RV18 = 26595U,
+  RV21 = 26596U,
+  RV377 = 26610U,
+  RVUM = 26640U,
+  RXN260 = 26660U,
+  RyeHouse = 26665U,
+  S1810CD = 26670U,
+  Salamandre = 26673U,
+  S1850M = 26675U,
+  SA2Guideline = 26685U,
+  SA3Goa = 26730U,
+  SA8GeckoDT = 26775U,
+  SA12TELARILL = 26795U,
+  Sampson = 26810U,
+  SAN7GadflyTI = 26820U,
+  SAN11Cads1UN = 26865U,
+  SaccadeMH = 26900U,
+  SaltPotA_B = 26910U,
+  SAP14 = 26920U,
+  SAP518 = 26925U,
+  SAP518M = 26926U,
+  SandBar = 26930U,
+  SAPechora2MTT = 26935U,
+  SARonUAVs = 26945U,
+  SATURNEII = 26955U,
+  ScanCan = 27000U,
+  ScanFix = 27045U,
+  ScanOdd = 27090U,
+  ScanThree = 27135U,
+  ScanterSMR = 27139U,
+  SCANTERCSR = 27140U,
+  SCORADS = 27141U,
+  STAR2000 = 27143U,
+  SCOREBOARD = 27150U,
+  ScoupPlate = 27180U,
+  SCR584 = 27190U,
+  SeaArcher2 = 27225U,
+  SeaBasedXBand = 27230U,
+  SeaEagleType381 = 27239U,
+  SeaEagleS_CType382 = 27240U,
+  Seaguard = 27251U,
+  SeaHunter4MG = 27270U,
+  SeaHunter4TA = 27315U,
+  SeaHunter4TT = 27360U,
+  SeaGull = 27405U,
+  SeaNet = 27450U,
+  SeaSparrow_Deprecated = 27451U,
+  SeaSpray = 27495U,
+  SeaTiger = 27540U,
+  SeaTigerM = 27550U,
+  Searchwater = 27570U,
+  Searchwater2000 = 27575U,
+  SeleniaOrion7 = 27585U,
+  Seleniatype912 = 27630U,
+  SelenniaRAN12L_X = 27675U,
+  SeleniaRAN20S = 27680U,
+  SelenniaRTN10X = 27720U,
+  SeliniaARP1645 = 27765U,
+  SG = 27800U,
+  SGJ02 = 27802U,
+  SGJ03 = 27803U,
+  SGR10200 = 27810U,
+  SGR103_02 = 27855U,
+  SGR104 = 27870U,
+  SheetBend = 27900U,
+  SheetCurve = 27945U,
+  ShipGlobe = 27990U,
+  ShipWheel = 28035U,
+  SGR114 = 28080U,
+  ShoreWalkA = 28125U,
+  ShortHorn = 28170U,
+  ShotDome = 28215U,
+  SideGlobeJN = 28260U,
+  PRV11_SideNet = 28280U,
+  SideWalkA = 28305U,
+  SignaalDA02 = 28350U,
+  SignaalDA05 = 28395U,
+  SignaalDA08 = 28440U,
+  SignaalDA08_2LS = 28445U,
+  SignaalLW04 = 28480U,
+  SignaalLW08 = 28485U,
+  SignaalLWOR = 28530U,
+  SignaalM45 = 28575U,
+  SignaalMW08 = 28620U,
+  SignaalSMART = 28665U,
+  SignaalSTING = 28710U,
+  SignaalSTIR = 28755U,
+  SignaalSTIR1_8M = 28760U,
+  SignaalSTIR24M = 28770U,
+  SignaalWM20_2 = 28800U,
+  SignaalWM25 = 28845U,
+  SignaalWM27 = 28890U,
+  SignaalWM28 = 28935U,
+  SignaalZW01 = 28980U,
+  SignaalZW06 = 29025U,
+  SignaalZW07 = 29030U,
+  SignaalZW0800 = 29035U,
+  SkiPole = 29070U,
+  SkinHead = 29115U,
+  SkipSpin = 29160U,
+  SkyWaveOverTheHorizon = 29175U,
+  SkyguardB = 29180U,
+  SKYGUARD_TAUAR1021 = 29185U,
+  SKYGUARD_TTUAR1021 = 29190U,
+  SkyguardLR = 29191U,
+  Skymaster = 29200U,
+  SkyWatch = 29205U,
+  SkyRanger = 29210U,
+  SKYSHADOW = 29215U,
+  SKYSHIELDTA = 29220U,
+  SL = 29250U,
+  SL_ALQ234 = 29270U,
+  SlapShot = 29295U,
+  SlapShotG = 29297U,
+  SlimNet = 29340U,
+  SlotBackA = 29385U,
+  SlotBackILL = 29400U,
+  SlotBackB = 29430U,
+  SlotBackIV = 29431U,
+  SlotBackBTopaz = 29432U,
+  SlotBackVI = 29435U,
+  SlotRest = 29440U,
+  SM674A_UPM = 29450U,
+  SMA3RM = 29475U,
+  SMA3RM20 = 29520U,
+  SMA3RM20A_SMG = 29565U,
+  SMABPS704 = 29610U,
+  SMASPIN749V2 = 29655U,
+  SMASPN703 = 29700U,
+  SMASPN751 = 29745U,
+  SMASPOS748 = 29790U,
+  SMASPQ2 = 29835U,
+  SMASPQ2D = 29880U,
+  SMASPQ701 = 29925U,
+  SMASPS702UPX = 29970U,
+  SMAST2OTOMATIIMH = 30015U,
+  SR47A = 30016U,
+  SMA718Beacon = 30060U,
+  SmallFred = 30065U,
+  SMARTL = 30070U,
+  SM932 = 30072U,
+  SmogLamp = 30075U,
+  SnapShot = 30080U,
+  SnoopDrift = 30105U,
+  SnoopHalf = 30140U,
+  SnoopHead = 30150U,
+  SnoopPair = 30195U,
+  SnoopPing_New = 30200U,
+  SnoopPlate = 30240U,
+  SnoopPing = 30255U,
+  SnoopSlab = 30285U,
+  SnoopTray = 30330U,
+  SnoopTray1 = 30375U,
+  SnoopTray2 = 30420U,
+  SnoopWatch = 30465U,
+  NineS18M1_SnowDrift = 30470U,
+  SPB7 = 30475U,
+  SnowDrop = 30480U,
+  SO1 = 30510U,
+  SO12 = 30520U,
+  SOACommunist = 30555U,
+  SO69 = 30580U,
+  SockEye = 30600U,
+  SOM64 = 30645U,
+  Sorbsiya = 30660U,
+  SPADATT = 30670U,
+  SparrowAIM_RIM7ILL = 30690U,
+  SPERRYRASCAR = 30691U,
+  SperryM3 = 30700U,
+  SPG53F = 30735U,
+  SPG70RTN10X = 30780U,
+  SPG74RTN20X = 30825U,
+  SPG75RTN30X = 30870U,
+  SPG76RTN30X = 30915U,
+  SpinScanA = 30960U,
+  SpinScanB = 31005U,
+  SpinTrough = 31050U,
+  SplashDrop = 31095U,
+  SPN2 = 31096U,
+  SPN4 = 31097U,
+  SPN30 = 31100U,
+  SPN35A = 31140U,
+  SPN41 = 31185U,
+  SPN42 = 31230U,
+  SPN43A = 31275U,
+  SPN43B = 31320U,
+  SPN44 = 31365U,
+  SPN46 = 31410U,
+  SPN703 = 31455U,
+  SPN728V1 = 31500U,
+  SPN748 = 31545U,
+  SPN750 = 31590U,
+  SPO8 = 31592U,
+  SPN753G = 31593U,
+  SpongeCake = 31635U,
+  P12_SpoonRest = 31680U,
+  P18_SpoonRestA = 31681U,
+  P18_SpoonRestB = 31682U,
+  P18_SpoonRestD = 31684U,
+  SporkRest = 31700U,
+  SPQ712RAN12L_X = 31725U,
+  SPS6C = 31770U,
+  SPS10F = 31815U,
+  SPS12 = 31860U,
+  SPS58_Deprecated = 31905U,
+  SPS64_Deprecated = 31950U,
+  SPS141 = 31951U,
+  SPS142 = 31952U,
+  SPS143 = 31953U,
+  SPS161 = 31960U,
+  SPS768RANEL = 31995U,
+  SPS774RAN10S = 32040U,
+  SPY790 = 32085U,
+  SquareHead = 32130U,
+  SquarePair = 32175U,
+  SquareSlot = 32220U,
+  SquareTie = 32265U,
+  Shmel_SquashDome = 32310U,
+  P15M_SquatEye = 32330U,
+  SquintEye = 32355U,
+  SR47BG = 32375U,
+  SRN6 = 32400U,
+  SRN15 = 32445U,
+  SRN206 = 32455U,
+  SRN745 = 32490U,
+  SRO1 = 32535U,
+  SRO2 = 32580U,
+  SSC2BSamletMG = 32625U,
+  SSN2ABCSSC = 32670U,
+  SSN2ABCSSC2A3A2MH = 32715U,
+  SSN2CSeeker = 32760U,
+  SSN2CDStyx = 32805U,
+  SSN2CDStyxCDMH = 32850U,
+  SSN3SSCSSC18BN = 32895U,
+  SSN3BSepalAL = 32940U,
+  SSN3BSepalMH = 32985U,
+  SSN7Starbright = 33025U,
+  SSN9Siren = 33030U,
+  SSN9SirenAL = 33075U,
+  SSN9SirenMH = 33120U,
+  SSN10AFL10mmWMH = 33125U,
+  SSN11Nasr1mmWMH = 33140U,
+  SSN12SandboxAL = 33165U,
+  SSN12YJ83JmmWMH = 33166U,
+  SSN12SandboxMH = 33210U,
+  SSNX13Shredder = 33230U,
+  SSN19Shipwreck = 33255U,
+  SSN19ShipwreckAL = 33300U,
+  SSN19ShipwreckMH = 33345U,
+  SSN21AL = 33390U,
+  SSN22Sunburn = 33435U,
+  SSN22SunburnMH = 33480U,
+  SSN25SwitchbladeMH = 33483U,
+  SSN27SizzlerMH = 33485U,
+  StoneCake = 33525U,
+  STR41 = 33570U,
+  StraightFlushTA = 33590U,
+  StraightFlushTT = 33595U,
+  StraightFlushILL = 33600U,
+  StrikeOut = 33615U,
+  StrutCurve = 33660U,
+  StrutPair = 33705U,
+  StrutPair1 = 33750U,
+  StrutPair2 = 33795U,
+  SunVisor = 33840U,
+  Superfledermaus = 33860U,
+  Supersearcher = 33870U,
+  SwiftRod1 = 33885U,
+  SwiftRod2 = 33930U,
+  T1166 = 33975U,
+  T1171 = 34020U,
+  T1202 = 34040U,
+  T6004 = 34065U,
+  T6031 = 34110U,
+  T8067 = 34155U,
+  T8068 = 34200U,
+  T8124 = 34245U,
+  T8408 = 34290U,
+  T8911 = 34335U,
+  T8937 = 34380U,
+  T8944 = 34425U,
+  T8987 = 34470U,
+  JY11B_TallBoard = 34500U,
+  TACAN_SURF = 34505U,
+  P14_TallKing = 34515U,
+  TallMike = 34560U,
+  TallPath = 34605U,
+  TeamPlay = 34620U,
+  TeamWork = 34625U,
+  T1135 = 34626U,
+  TANCAN_SURF = 34627U,
+  TESAR = 34630U,
+  THAADGBR = 34640U,
+  ThalesNederlandSignaalAPAR = 34645U,
+  ThalesVariant = 34647U,
+  THD225 = 34650U,
+  THD1940_Picador = 34670U,
+  THD1955Palmier = 34680U,
+  THD5500 = 34695U,
+  ThinPath = 34740U,
+  PRV9_ThinSkin = 34785U,
+  ThompsonCSFTA10 = 34795U,
+  ThompsonCSFTHD1040Neptune = 34830U,
+  ThompsonCSFCalypso = 34875U,
+  ThompsonCSFCASTOR = 34920U,
+  ThompsonCSFCastorII = 34965U,
+  ThompsonCSFDRBC32A = 35010U,
+  ThompsonCSFDRBJ11D_E = 35055U,
+  ThompsonCSFDRBV15A = 35100U,
+  ThompsonCSFDRBV15C = 35145U,
+  ThompsonCSFDRBV22D = 35190U,
+  ThompsonCSFDRBV23B = 35235U,
+  ThompsonCSFDRUA33 = 35280U,
+  ThompsonCSFMarsDRBV21A = 35325U,
+  ThompsonCSFSeaTiger = 35370U,
+  ThompsonCSFTriton = 35415U,
+  ThompsonCSFVegawithDRBC32E = 35460U,
+  ThomsonENREuropeanNavyRadar = 35470U,
+  ThomsonRDI = 35475U,
+  TierIIPlus = 35477U,
+  TRS2105_TIGERG = 35480U,
+  HT223_TigerPaw = 35485U,
+  TRS2100_TIGERS = 35490U,
+  TieRods = 35505U,
+  Three6D6_TinShield = 35550U,
+  TinTrap = 35570U,
+  TIRSPONDER = 35580U,
+  TMKMk2 = 35585U,
+  TMXMk2 = 35586U,
+  ToadStool1 = 35595U,
+  ToadStool2 = 35640U,
+  ToadStool3 = 35685U,
+  ToadStool4 = 35730U,
+  ToadStool5 = 35775U,
+  TokenB = 35785U,
+  TombStone = 35800U,
+  Tonson = 35810U,
+  TopBow = 35820U,
+  TopDome = 35865U,
+  TopKnot = 35910U,
+  TopMesh = 35955U,
+  TopPair = 36000U,
+  TopPlate = 36045U,
+  TopPlateB = 36046U,
+  TopSail = 36090U,
+  TYPE208 = 36120U,
+  TopSteer = 36135U,
+  TopTrough = 36180U,
+  ScrumHalfTA = 36220U,
+  ScrumHalfTT = 36225U,
+  ScrumHalfMG = 36230U,
+  TrackDish = 36270U,
+  TORSOM = 36315U,
+  TQN2 = 36320U,
+  TrapDoor = 36360U,
+  TRISPONDE = 36380U,
+  TRS3010 = 36386U,
+  TritonG = 36390U,
+  TRS3030 = 36400U,
+  TRS3033 = 36405U,
+  TRS3203 = 36417U,
+  TRS3405 = 36420U,
+  TRS3410 = 36425U,
+  TRS3415 = 36430U,
+  TRS3D = 36440U,
+  TRSN = 36450U,
+  TS4478A = 36460U,
+  TSE5000 = 36495U,
+  TSR333 = 36540U,
+  TSR793 = 36550U,
+  TubBrick = 36563U,
+  TubeArm = 36585U,
+  TwinEyes = 36630U,
+  TwinPill = 36675U,
+  TwinScan = 36720U,
+  TwinScanRo = 36765U,
+  TwoSpot = 36810U,
+  Type212J_A = 36827U,
+  Type221J_A = 36830U,
+  Type223 = 36835U,
+  Type80_ASM1 = 36836U,
+  Type208 = 36840U,
+  Type222 = 36843U,
+  Type226 = 36846U,
+  Type232H = 36850U,
+  TYPE262 = 36855U,
+  TYPE275 = 36900U,
+  TYPE293 = 36945U,
+  Type341 = 36946U,
+  TYPE343SUNVISORB = 36990U,
+  TYPE347B = 37035U,
+  Type347G = 37038U,
+  Type359 = 37039U,
+  Type352 = 37040U,
+  Type360 = 37041U,
+  Type362ESR1SR47B = 37043U,
+  Type354 = 37045U,
+  Type363 = 37048U,
+  Type404ACH = 37050U,
+  Type405 = 37052U,
+  Type408D_MoonStoolB = 37058U,
+  Type518HaiYingGodEyeREL2 = 37060U,
+  Type589 = 37070U,
+  Type753 = 37075U,
+  Type702 = 37077U,
+  Type704 = 37078U,
+  Type753_New = 37079U,
+  Type756 = 37080U,
+  Type815 = 37090U,
+  Type793 = 37095U,
+  Type902B = 37124U,
+  TYPE903 = 37125U,
+  TYPE909TI = 37170U,
+  TYPE909TT = 37215U,
+  TYPE910 = 37260U,
+  TYPE931CH = 37265U,
+  TYPE965 = 37305U,
+  TYPE967 = 37350U,
+  TYPE968 = 37395U,
+  TYPE974 = 37440U,
+  TYPE975 = 37485U,
+  TYPE978 = 37530U,
+  Type981 = 37534U,
+  TYPE992 = 37575U,
+  TYPE993 = 37620U,
+  TYPE994 = 37665U,
+  TYPE10061 = 37710U,
+  TYPE10062 = 37755U,
+  TYPE1022 = 37800U,
+  Type1047 = 37810U,
+  Type1048 = 37815U,
+  UKMK10 = 37845U,
+  UPS220C = 37850U,
+  UPX110 = 37890U,
+  UPX27 = 37935U,
+  URN20 = 37980U,
+  URN25 = 38025U,
+  VOLEXIII_IV = 38045U,
+  VSR = 38050U,
+  W1028 = 38060U,
+  W8818 = 38070U,
+  W8838 = 38115U,
+  W8852 = 38120U,
+  WALLBOARD = 38140U,
+  WallRust = 38150U,
+  WAS74S = 38160U,
+  WaspHead = 38205U,
+  WATCHDOG = 38210U,
+  WatchGuard = 38250U,
+  Watchman = 38260U,
+  WesternElectricMK10 = 38295U,
+  WestinghouseADR4LRSR = 38320U,
+  WestinghouseElectricSPG50 = 38340U,
+  WestinghouseElectricW120 = 38385U,
+  WestinghouseSPS29C = 38430U,
+  WestinghouseSPS37 = 38475U,
+  WetEye = 38520U,
+  WetEye2 = 38525U,
+  WetEyeMod = 38565U,
+  WGU41_B = 38570U,
+  WGU44_B = 38572U,
+  Whiff = 38610U,
+  WhiffBrick = 38655U,
+  WhiffFire = 38700U,
+  WHITEHOUSE = 38715U,
+  WideMat = 38730U,
+  WildCard = 38745U,
+  WitchEight = 38790U,
+  WitchFive = 38835U,
+  WM2XSeries = 38880U,
+  WM2XSeriesCAS = 38925U,
+  WSR74C = 38950U,
+  WSR74S = 38955U,
+  WXR700C = 38960U,
+  WoodGage = 38970U,
+  YardRake = 39015U,
+  YewLoop = 39060U,
+  YJ62MH = 39065U,
+  YLC2 = 39070U,
+  YLC4 = 39073U,
+  YLC6 = 39074U,
+  YLC6M = 39075U,
+  YLC8 = 39080U,
+  YLC18_TallPage = 39085U,
+  YoYo = 39105U,
+  ZooPark1 = 39125U,
+  ZPS6 = 39126U,
+  ZD12 = 39131U,
+  ZW06 = 39150U,
+  AN_ALQ136V1 = 39200U,
+  AN_ALQ136V2 = 39201U,
+  AN_ALQ136V3 = 39202U,
+  AN_ALQ136V4 = 39203U,
+  AN_ALQ136V5 = 39204U,
+  AN_ALQ162V2 = 39210U,
+  AN_ALQ162V3 = 39211U,
+  AN_ALQ162V4 = 39212U,
+  ZhukM = 45300U,
+  ZHUKMME = 45305U
+};
+```
+
+---
+
+## Values
+
+|Name|Description|
+|---:|---|
+|Other||
+|OneL250|1L250|
+|OneRL138|1RL138|
+|DECCAMIL1226|1226 DECCA MIL|
+|NineB1348|9B-1348|
+|ThreeKM6|3KM6|
+|NineKR400|9KR400|
+|NineGR400|9GR400|
+|NineGR600|9GR600|
+|NineLV200TA|9LV 200 TA|
+|NineLV200TV|9LV 200 TV|
+|NineLV200TT|9LV 200 TT|
+|A310Z|A310Z|
+|A325A|A325A|
+|A346Z|A346Z|
+|A353B|A353B|
+|A372A|A372A|
+|A372B|A372B|
+|A372C|A372C|
+|A377A|A377A|
+|A377B|A377B|
+|A380Z|A380Z|
+|A381Z|A381Z|
+|A398Z|A398Z|
+|A403Z|A403Z|
+|A409A|A409A|
+|A418A|A418A|
+|A419Z|A419Z|
+|A429Z|A429Z|
+|A432Z|A432Z|
+|A434Z|A434Z|
+|A401A|A401A|
+|AA12Seeker|AA-12 Seeker|
+|AD4A|AD4A|
+|ADES|ADES|
+|ADS4LRSR|ADS-4 LRSR|
+|Agave|Agave|
+|AGRION15|AGRION 15|
+|AIMK23|AI MK 23|
+|AIDAII|AIDA II|
+|AIM120A|AIM-120A|
+|AlbatrosMK2|Albatros MK2|
+|WGU16_B|WGU-16/B|
+|OneL13355G6_BoxSpring|1L13-3 (55G6) Box Spring|
+|OneL13355G6_BoxSpringB|1L13-3 (55G6) Box Spring B|
+|AMDR3D|AMDR 3D|
+|ANASPS502|ANA SPS 502|
+|Anemone|Anemone|
+|ANRITSUElectricAR30A|ANRITSU Electric AR-30A|
+|AntilopeV|Antilope V|
+|AN_ADM160|AN/ADM-160|
+|AN_ALE50|AN/ALE-50|
+|AN_ALQ76|AN/ALQ-76|
+|AN_ALQ99|AN/ALQ-99|
+|AN_ALQ100|AN/ALQ-100|
+|AN_ALQ101|AN/ALQ-101|
+|AN_ALQ119|AN/ALQ-119|
+|AN_ALQ122|AN/ALQ-122|
+|AN_ALQ126A|AN/ALQ-126A|
+|AN_ALQ128|AN/ALQ-128|
+|AN_ALQ126B|AN/ALQ-126B|
+|AN_ALQ131|AN/ALQ-131|
+|AN_ALQ135C_D|AN/ALQ-135C/D|
+|AN_ALQ144AV3|AN/ALQ-144A(V)3|
+|AN_ALQ153|AN/ALQ-153|
+|AN_ALQ155|AN/ALQ-155|
+|AN_ALQ161_A|AN/ALQ-161/A|
+|AN_ALQ162|AN/ALQ-162|
+|AN_ALQ164|AN/ALQ-164|
+|AN_ALQ165|AN/ALQ-165|
+|AN_ALQ167|AN/ALQ-167|
+|AN_ALQ172V1|AN/ALQ-172(V)1|
+|AN_ALQ172V2|AN/ALQ-172(V)2|
+|AN_ALQ172V3|AN/ALQ-172(V)3|
+|AN_ALQ176|AN/ALQ-176|
+|AN_ALQ178|AN/ALQ-178|
+|AN_ALQ184|AN/ALQ-184|
+|AN_ALQ184V9|AN/ALQ-184(V)9|
+|AN_ALQ188|AN/ALQ-188|
+|AN_ALQ214|AN/ALQ-214|
+|AN_ALR56|AN/ALR-56|
+|AN_ALQ221|AN/ALQ-221|
+|AN_ALR69|AN/ALR-69|
+|AN_ALQ211V_SIRFC|AN/ALQ-211(V) SIRFC|
+|AN_ALT16A|AN/ALT-16A|
+|AN_ALT28|AN/ALT-28|
+|AN_ALT32A|AN/ALT-32A|
+|AN_APD10|AN/APD 10|
+|AN_APG50|AN/APG-50|
+|AN_APG53|AN/APG-53|
+|AN_APG59|AN/APG-59|
+|AN_APG63|AN/APG-63|
+|AN_APG63V1|AN/APG-63(V)1|
+|AN_APG63V2|AN/APG-63(V)2|
+|AN_APG63V3|AN/APG-63(V)3|
+|AN_APG65|AN/APG-65|
+|AN_APG66|AN/APG-66|
+|AN_APG67|AN/APG-67|
+|AN_APG68|AN/APG-68|
+|AN_APG70|AN/APG-70|
+|AN_APG73|AN/APG-73|
+|AN_APG77|AN/APG-77|
+|AN_APG78|AN/APG-78|
+|AN_APG79|AN/APG-79|
+|AN_APG80|AN/APG-80|
+|AN_APG81|AN/APG-81|
+|AN_APG82V1|AN/APG-82(V)1|
+|AN_APG502|AN/APG-502|
+|AN_APN1|AN/APN-1|
+|AN_APN22|AN/APN-22|
+|AN_APN59|AN/APN-59|
+|AN_APN69|AN/APN-69|
+|AN_APN81|AN/APN-81|
+|AN_APN117|AN/APN-117|
+|AN_APN118|AN/APN-118|
+|AN_APN122|AN/APN-122|
+|AN_APN130|AN/APN-130|
+|AN_APN131|AN/APN-131|
+|AN_APN133|AN/APN-133|
+|AN_APN134|AN/APN-134|
+|AN_APN141V|AN/APN-141(V)|
+|AN_APN147|AN/APN-147|
+|AN_APN150|AN/APN-150|
+|AN_APN153|AN/APN-153|
+|AN_APN154|AN/APN-154|
+|AN_APN155|AN/APN-155|
+|AN_APN159|AN/APN-159|
+|AN_APN177|AN/APN-177|
+|AN_APN182|AN/APN-182|
+|AN_APN187|AN/APN-187|
+|AN_APN190|AN/APN-190|
+|AN_APN194|AN/APN-194|
+|AN_APN195|AN/APN-195|
+|AN_APN198|AN/APN-198|
+|AN_APN200|AN/APN-200|
+|AN_APN202|AN/APN-202|
+|AN_APN215|AN/APN-215|
+|AN_APN209|AN/APN-209|
+|AN_APN209D|AN/APN-209D|
+|AN_APN215_New|AN/APN-215 (New)|
+|AN_APN217|AN/APN-217|
+|AN_APN218|AN/APN-218|
+|AN_APN224|AN/APN-224|
+|AN_APN227|AN/APN-227|
+|AN_APN230|AN/APN-230|
+|AN_APN232|AN/APN-232|
+|AN_APN237A|AN/APN-237A|
+|AN_APN234|AN/APN-234|
+|AN_APN235|AN/APN-235|
+|AN_APN238|AN/APN-238|
+|AN_APN222|AN/APN-222|
+|AN_APN239|AN/APN-239|
+|AN_APN241|AN/APN-241|
+|AN_APN242|AN/APN-242|
+|AN_APN243|AN/APN-243|
+|AN_APN506|AN/APN-506|
+|AN_APQ72|AN/APQ-72|
+|AN_APQ99|AN/APQ-99|
+|AN_APQ100|AN/APQ-100|
+|AN_APQ102|AN/APQ-102|
+|AN_APQ107|AN/APQ-107|
+|AN_APQ109|AN/APQ-109|
+|AN_APQ113|AN/APQ-113|
+|AN_APQ120|AN/APQ-120|
+|AN_APQ122|AN/APQ-122|
+|AN_APQ126|AN/APQ-126|
+|AN_APQ128|AN/APQ-128|
+|AN_APQ129|AN/APQ-129|
+|AN_APQ148|AN/APQ-148|
+|AN_APQ150A|AN/APQ-150A|
+|AN_APQ153|AN/APQ-153|
+|AN_APQ155|AN/APQ-155|
+|AN_APQ159|AN/APQ-159|
+|AN_APQ164|AN/APQ-164|
+|AN_APQ166|AN/APQ-166|
+|AN_APQ174|AN/APQ-174|
+|AN_APQ180|AN/APQ-180|
+|AN_APQ181|AN/APQ-181|
+|AN_APS31|AN/APS-31|
+|AN_APS42|AN/APS-42|
+|AN_APS80|AN/APS-80|
+|AN_APS88|AN/APS-88|
+|AN_APS88A|AN/APS-88A|
+|AN_APS115|AN/APS-115|
+|AN_APS116|AN/APS-116|
+|AN_APS120|AN/APS-120|
+|AN_APS121|AN/APS-121|
+|AN_APS124|AN/APS-124|
+|AN_APS125|AN/APS-125|
+|AN_APS128|AN/APS-128|
+|AN_APS130|AN/APS-130|
+|AN_APS133|AN/APS-133|
+|AN_APS134|AN/APS-134|
+|AN_APS137|AN/APS-137|
+|AN_APS137B|AN/APS-137B|
+|AN_APS138|AN/APS-138|
+|AN_APS143V1|AN/APS-143 (V) 1|
+|AN_APS143B|AN/APS-143B|
+|AN_APS143V3|AN/APS-143(V)3|
+|AN_APS143BV3|AN/APS-143B(V)3|
+|AN_APS153|AN/APS-153|
+|AN_APS150|AN/APS-150|
+|AN_APS145|AN/APS-145|
+|AN_APS147|AN/APS-147|
+|AN_APS149|AN/APS-149|
+|AN_APS504|AN/APS-504|
+|AN_APS705|AN/APS-705|
+|AN_APW22|AN/APW-22|
+|AN_APW23|AN/APW-23|
+|AN_APX6|AN/APX-6|
+|AN_APX7|AN/APX-7|
+|AN_APX39|AN/APX-39|
+|AN_APX64V|AN/APX-64(V)|
+|AN_APX72|AN/APX-72|
+|AN_APX76|AN/APX-76|
+|AN_APX78|AN/APX-78|
+|AN_APX100|AN/APX-100|
+|AN_APX101|AN/APX-101|
+|AN_APX113AIFF|AN/APX-113 AIFF|
+|AN_APY1|AN/APY-1|
+|AN_APY2|AN/APY-2|
+|AN_APY3|AN/APY-3|
+|AN_APY7|AN/APY-7|
+|AN_APY8_LYNXtm|AN/APY-8 LYNX(tm)|
+|AN_APY9|AN/APY-9|
+|AN_APY10|AN/APY-10|
+|AN_ARN21|AN/ARN-21|
+|AN_ARN52|AN/ARN-52|
+|AN_ARN84|AN/ARN-84|
+|AN_ARN118|AN/ARN-118|
+|AN_ARN153V|AN/ARN-153(V)|
+|AN_ARN153|AN/ARN-153|
+|AN_ARW73|AN/ARW 73|
+|AN_ASB1|AN/ASB 1|
+|AN_ASG21|AN/ASG 21|
+|AN_ASN137|AN/ASN-137|
+|AN_ASN128|AN/ASN-128|
+|AN_ASQ108|AN/ASQ-108|
+|AN_AWG9|AN/AWG 9|
+|AN_BPS5|AN/BPS-5|
+|AN_BPS9|AN/BPS-9|
+|AN_BPS15|AN/BPS 15|
+|AN_BPS15H|AN/BPS-15 H|
+|AN_BPS16|AN/BPS-16|
+|AN_CRM30|AN/CRM-30|
+|AN_DPW23|AN/DPW-23|
+|AN_DSQ26PhoenixMH|AN/DSQ 26 Phoenix MH|
+|AN_DSQ28HarpoonMH|AN/DSQ 28 Harpoon MH|
+|AN_FPN40|AN/FPN-40|
+|AN_FPN62|AN/FPN-62|
+|AN_FPS16|AN/FPS-16|
+|AN_FPS18|AN/FPS-18|
+|AN_FPS89|AN/FPS-89|
+|AN_FPS117|AN/FPS-117|
+|AN_FPS20R|AN/FPS-20R|
+|AN_FPS77|AN/FPS-77|
+|AN_FPS100A|AN/FPS-100A|
+|AN_FPS103|AN/FPS-103|
+|AN_FPS108|AN/FPS-108|
+|AN_GPN12|AN/GPN-12|
+|AN_GPX6|AN/GPX-6|
+|AN_GPX8|AN/GPX 8|
+|AN_GRN12|AN/GRN-12|
+|AN_MPN14|AN/MPN-14|
+|AN_MPQ10|AN/MPQ-10|
+|AN_MPQ33_39_46_57_61HPIRILL|AN/MPQ-33/39/46/57/61 (HPIR) ILL|
+|AN_MPQ34_48_55_62CWARTA|AN/MPQ-34/48/55/62 (CWAR) TA|
+|AN_MPQ49|AN/MPQ-49|
+|AN_MPQ35_50PARTA|AN/MPQ-35/50 (PAR) TA|
+|AN_MPQ50C|AN/MPQ-50C|
+|AN_MPQ37_51RORTT|AN/MPQ-37/51 (ROR) TT|
+|AN_MPQ53|AN/MPQ-53|
+|AN_MPQ63|AN/MPQ-63|
+|AN_MPQ64|AN/MPQ-64|
+|AN_SLQ32|AN/SLQ-32|
+|AN_MPQ65|AN/MPQ-65|
+|AN_SLQ32V4|AN/SLQ-32(V)4|
+|AN_SLQ32A|AN/SLQ-32A|
+|AN_SPG34|AN/SPG-34|
+|AN_SPG48_MK25MOD3|AN/SPG-48/MK 25 MOD 3|
+|AN_SPG50|AN/SPG-50|
+|AN_SPG51|AN/SPG-51|
+|AN_PPS15|AN/PPS-15|
+|AN_PPS5|AN/PPS-5|
+|AN_SPG51CWITI|AN/SPG-51 CWI TI|
+|AN_SPG51FC|AN/SPG-51 FC|
+|AN_SPG51C_D|AN/SPG-51C/D|
+|AN_SPG52|AN/SPG-52|
+|AN_SPG53|AN/SPG-53|
+|AN_SPG55B|AN/SPG-55B|
+|AN_SPG60|AN/SPG-60|
+|AN_SPG62|AN/SPG-62|
+|AN_SPN11|AN/SPN-11|
+|AN_SPN35|AN/SPN-35|
+|AN_SPN41|AN/SPN-41|
+|AN_SPN43|AN/SPN-43|
+|AN_SPN43A|AN/SPN-43A|
+|AN_SPN46|AN/SPN-46|
+|AN_SPQ2|AN/SPQ-2|
+|AN_SPQ9A|AN/SPQ-9A|
+|AN_SPQ9B|AN/SPQ-9B|
+|AN_SPQ34|AN/SPQ-34|
+|AN_SPS4|AN/SPS-4|
+|AN_SPS5|AN/SPS-5|
+|AN_SPS5C|AN/SPS-5C|
+|AN_SPS6|AN/SPS-6|
+|AN_SPS10|AN/SPS-10|
+|AN_SPS21|AN/SPS-21|
+|AN_SPS28|AN/SPS-28|
+|AN_SPS37|AN/SPS-37|
+|AN_SPS39A|AN/SPS-39A|
+|AN_SPS40|AN/SPS-40|
+|AN_SPS41|AN/SPS-41|
+|AN_SPS48|AN/SPS-48|
+|AN_SPS48C|AN/SPS-48C|
+|AN_SPS48E|AN/SPS-48E|
+|AN_SPS49|AN/SPS-49|
+|AN_SPS49V1|AN/SPS-49(V)1|
+|AN_SPS49V2|AN/SPS-49(V)2|
+|AN_SPS49V3|AN/SPS-49(V)3|
+|AN_SPS49V4|AN/SPS-49(V)4|
+|AN_SPS49V5|AN/SPS-49(V)5|
+|AN_SPS49V6|AN/SPS-49(V)6|
+|AN_SPS49V7|AN/SPS-49(V)7|
+|AN_SPS49V8|AN/SPS-49(V)8|
+|AN_SPS49AV1|AN/SPS-49A(V)1|
+|AN_SPS52|AN/SPS-52|
+|AN_SPS53|AN/SPS-53|
+|AN_SPS55|AN/SPS-55|
+|AN_SPS52C|AN/SPS-52C|
+|AN_SPS55CS|AN/SPS-55 CS|
+|AN_SPS55SS|AN/SPS-55 SS|
+|AN_SPS58|AN/SPS-58|
+|AN_SPS58C|AN/SPS-58C|
+|AN_SPS59|AN/SPS-59|
+|AN_SPS64|AN/SPS-64|
+|AN_SPS65|AN/SPS-65|
+|AN_SPS66|AN/SPS-66|
+|AN_SPS67|AN/SPS-67|
+|AN_SPS73I|AN/SPS-73(I)|
+|AN_SPS69|AN/SPS-69|
+|AN_SPS73|AN/SPS-73|
+|AN_SPS74|AN/SPS-74|
+|AN_SPS88|AN/SPS-88|
+|AN_SPY1|AN/SPY-1|
+|AN_SPY1A|AN/SPY-1A|
+|AN_SPY1B|AN/SPY-1B|
+|AN_SPY1BV|AN/SPY-1B(V)|
+|AN_SPY1D|AN/SPY-1D|
+|AN_SPY1DV|AN/SPY-1D(V)|
+|AN_SPY1F|AN/SPY-1F|
+|AN_TPN12|AN/TPN-12|
+|AN_TLQ32ARMDecoy|AN/TLQ-32 ARM Decoy|
+|AN_TPN17|AN/TPN-17|
+|AN_TPN24|AN/TPN-24|
+|AN_TPQ18|AN/TPQ-18|
+|AN_TPQ36|AN/TPQ-36|
+|AN_TPQ37|AN/TPQ-37|
+|AN_TPQ38V8|AN/TPQ-38 (V8)|
+|AN_TPQ47|AN/TPQ-47|
+|AN_TPS43|AN/TPS-43|
+|AN_TPS43E|AN/TPS-43E|
+|AN_TPQ48|AN/TPQ-48|
+|AN_TPQ49|AN/TPQ-49|
+|AN_TPS59|AN/TPS-59|
+|AN_TPS63|AN/TPS-63|
+|AN_TPS65|AN/TPS-65|
+|AN_TPS70V1|AN/TPS-70 (V) 1|
+|AN_TPS73|AN/TPS-73|
+|AN_TPS75|AN/TPS-75|
+|AN_TPX46V7|AN/TPX-46(V)7|
+|AN_TPY2|AN/TPY-2|
+|AN_ULQ6A|AN/ULQ-6A|
+|AN_UPN25|AN/UPN 25|
+|AN_UPS1|AN/UPS 1|
+|AN_UPS2|AN/UPS-2|
+|AN_UPX1|AN/UPX 1|
+|AN_UPX5|AN/UPX 5|
+|AN_UPX11|AN/UPX 11|
+|AN_UPX12|AN/UPX 12|
+|AN_UPX17|AN/UPX 17|
+|AN_UPX23|AN/UPX 23|
+|AN_VPS2|AN/VPS 2|
+|AN_PLM3|AN/PLM-3|
+|AN_PLM3A|AN/PLM-3A|
+|AN_PLM4|AN/PLM-4|
+|APAR|APAR|
+|Aparna|Aparna|
+|ApelcoAD77|Apelco AD 7 7|
+|APG71|APG 71|
+|APN148|APN 148|
+|APN227|APN 227|
+|APQ113_Deprecated|APQ 113 (deprecated)|
+|APQ120_Deprecated|APQ 120 (deprecated)|
+|APQ148_Deprecated|APQ 148 (deprecated)|
+|APS504V3|APS 504 V3|
+|AR3D|AR 3D|
+|PlesseyAR5|Plessey AR-5|
+|AR15|AR-15|
+|AR320|AR 320|
+|AR327|AR 327|
+|ARGS14E|ARGS-14E|
+|ARGS31|ARGS 31|
+|ARM31|AR M31|
+|ARED|ARED|
+|ARI5954|ARI 5954|
+|ARI5955|ARI 5955|
+|ARI5979|ARI 5979|
+|ARGSN31|ARGSN-31|
+|ARINC564BNDX_KINGRDR1E|ARINC 564 BNDX/KING RDR 1E|
+|ARINC700BNDX_KINGRDR1E|ARINC 700 BNDX/KING RDR 1E|
+|ARK1|ARK-1|
+|ARSR3|ARSR-3|
+|ARSR18|ARSR-18|
+|ARTHUR|ARTHUR|
+|AS2Kipper|AS 2 Kipper|
+|AS2KipperMH|AS 2 Kipper MH|
+|AS3YJ83KmmWMH|AS 3 YJ-83K mmW MH|
+|AS4Kitchen|AS 4 Kitchen|
+|AS4KitchenMH|AS 4 Kitchen MH|
+|AS5KeltMH|AS 5 Kelt MH|
+|AS6KingfishMH|AS 6 Kingfish MH|
+|AS7Kerry|AS 7 Kerry|
+|AS7KerryMG|AS 7 Kerry MG|
+|AS15KENTaltimeter|AS 15 KENT altimeter|
+|AS901|AS901|
+|ASARS2|ASARS2|
+|AspideAAM_SAMILL|Aspide AAM/SAM ILL|
+|ASR4|ASR-4|
+|ASR4D|ASR-4D|
+|ASRO|ASR O|
+|ASR5|ASR-5|
+|ASR7|ASR-7|
+|ASR8|ASR-8|
+|ASR9|ASR-9|
+|ASR11_DASR|ASR-11/DASR|
+|ASR12|ASR-12|
+|RaytheonASR10SS|Raytheon ASR-10SS|
+|ASR23SS|ASR-23SS|
+|Arabel|Arabel|
+|ASTRE|ASTRE|
+|AT2SwatterMG|AT 2 Swatter MG|
+|ATCR33|ATCR-33|
+|ATCR33K_M|ATCR 33 K/M|
+|Argos73|Argos 73|
+|AtlasElektronkTRSN|Atlas Elektronk TRS N|
+|ATLAS8600X|ATLAS-8600X|
+|Atlas9600M|Atlas-9600M|
+|ATLAS9600X|ATLAS-9600X|
+|ATLAS9600S|ATLAS-9600S|
+|ATLAS9740VTS|ATLAS-9740 VTS|
+|AVG65|AVG 65|
+|AVH7|AVH 7|
+|Aviaconversia|Aviaconversia|
+|AviaconversiaIII|Aviaconversia III|
+|AVQ20|AVQ 20|
+|AVQ21|AVQ-21|
+|AVQ30X|AVQ30X|
+|AVQ50RCA|AVQ-50 (RCA)|
+|AVQ70|AVQ 70|
+|AWS5|AWS 5|
+|AWS6|AWS 6|
+|AWS6B_300|AWS-6B/300|
+|B597Z|B597Z|
+|B636Z|B636Z|
+|BackBoard|Back Board|
+|BackNetAB|Back Net A B|
+|BackTrap|Back Trap|
+|BAESystemsRT1805_APN|BAE Systems RT-1805/APN|
+|BalanceBeam|Balance Beam|
+|BALTYK|BALTYK|
+|BallEnd|Ball End|
+|BallGun|Ball Gun|
+|BandStand|Band Stand|
+|P35_37A_P50B_BarLock|P-35/37 (|
+|BASIR110D|BASIR-110D|
+|BassTilt|Bass Tilt|
+|Badger|Badger|
+|Beacon|Beacon|
+|BeanSticks|Bean Sticks|
+|BeeHind|Bee Hind|
+|BellCrownA|Bell Crown A|
+|BellCrownB|Bell Crown B|
+|BellSquat|Bell Squat|
+|BIGBACK|BIG BACK|
+|BigBirdA_B_C|Big Bird A/B/C|
+|BigBirdD|Big Bird D|
+|BigBirdDMod|Big Bird D Mod|
+|BigBulge|Big Bulge|
+|BigBulgeA|Big Bulge A|
+|BigBulgeB|Big Bulge B|
+|BIGEYE|BIG EYE|
+|SNAR10_BigFred|SNAR-10 Big Fred|
+|BIGHEADB|BIG HEAD B|
+|BigMesh|Big Mesh|
+|BigNet|Big Net|
+|NineS15MT_BillBoard|9S15MT Bill Board|
+|BillFold|Bill Fold|
+|BlowpipeMG|Blowpipe MG|
+|BlueFox_SeaHarrierFRSMk1_5|Blue Fox Sea Harrier FRS Mk 1/5|
+|BlueKestrel|Blue Kestrel|
+|BlueVixen_SeaHarrierF_AMk2|Blue Vixen Sea Harrier F/A Mk 2|
+|BlueSilk|Blue Silk|
+|BlueParrot|Blue Parrot|
+|BlueOrchid|Blue Orchid|
+|BM_DJG8715|BM/DJG-8715|
+|BoatSail|Boat Sail|
+|BoforsElectronic9LV331|Bofors Electronic 9LV 331|
+|BoforsEricssonSeaGiraffe50HC|Bofors Ericsson Sea Giraffe 50 HC|
+|BowlMesh|Bowl Mesh|
+|BoxBrick|Box Brick|
+|BoxTail|Box Tail|
+|BM_KG8601_8605_8606|BM/KG 8601/8605/8606|
+|BPS11A|BPS 11A|
+|BPS14|BPS 14|
+|BPS15A|BPS 15A|
+|BR15TokyoKEIKI|BR-15 Tokyo KEIKI|
+|BRIDGEMASTE|BRIDGEMASTE|
+|BrimstonemmWMH|Brimstone mmW MH|
+|BreadBin|Bread Bin|
+|BT271|BT 271|
+|BU304|BU-304|
+|BX732|BX 732|
+|BuranD|Buran-D|
+|BuzzStand|Buzz Stand|
+|C5AMultiModeRadar|C 5A Multi Mode Radar|
+|CAESAR|CAESAR|
+|Caiman|Caiman|
+|CakeStand|Cake Stand|
+|CalypsoC61|Calypso C61|
+|CalypsoIi|Calypso Ii|
+|CardionCoastal|Cardion Coastal|
+|CastorIi|Castor Ii|
+|Castor2JTTCrotaleNG|Castor 2J TT (Crotale NG)|
+|CatHouse|Cat House|
+|CDR431|CDR-431|
+|CEROS200|CEROS 200|
+|CH_SSN6|CH/SS-N-6|
+|ChairBackTT|Chair Back TT|
+|ChairBackILL|Chair Back ILL|
+|LEMZ96L6_CheeseBoard|LEMZ 96L6 Cheese Board|
+|CheeseBrick|Cheese Brick|
+|ClamPipe|Clam Pipe|
+|Clamshell|Clamshell|
+|CoastalGiraffe|Coastal Giraffe|
+|Colibri|Colibri|
+|CollinsWXR300|Collins WXR-300|
+|CollinsWXR700X|Collins WXR-700X|
+|CollinsDN101|Collins DN 101|
+|COMET1|COMET-1|
+|ContravesSeaHunterMK4|Contraves Sea Hunter MK 4|
+|CornCan|Corn Can|
+|CR105RMCA|CR-105 RMCA|
+|CrossBird|Cross Bird|
+|CrossDome|Cross Dome|
+|CrossLegs|Cross Legs|
+|CrossOut|Cross Out|
+|CrossSlot|Cross Slot|
+|CrossSword|Cross Sword|
+|CrossUp|Cross Up|
+|CrossSwordFC|Cross Sword FC|
+|CrotaleAcquisitionTA_THD5000|Crotale Acquisition TA THD-5000|
+|CrotaleNGTA_Griffon|Crotale NG TA Griffon|
+|CrotaleTT|Crotale TT|
+|CrotaleMGMissileSystem|Crotale MGMissile System|
+|CS10TA|CS-10-TA|
+|CSFVaran|CSF-Varan|
+|CSSN4MH|CSS-N-4 MH|
+|CSSC3CCAS1M1M2MH|CSS C 3C CAS 1M1 M2 MH|
+|CSSC2BHY1AMH|CSS C 2B HY 1A MH|
+|CSSN4Sardine|CSS-N-4 Sardine|
+|CSSN8Saccade|CSS-N-8 Saccade|
+|CWS2|CWS 2|
+|CylinderHead|Cylinder Head|
+|Cymbeline|Cymbeline|
+|CyranoII|Cyrano II|
+|CyranoIV|Cyrano IV|
+|CyranoIVM|Cyrano IV-M|
+|DA01_00|DA-01/00|
+|DA0500|DA 05 00|
+|Dawn|Dawn|
+|DeadDuck|Dead Duck|
+|DECCA20V90_9|DECCA-20 V90/9|
+|DECCA20V90S|DECCA-20 V90S|
+|DECCA45|DECCA 45|
+|DECCA50|DECCA 50|
+|DECCA71|DECCA 71|
+|DECCA110|DECCA 110|
+|DECCA170|DECCA 170|
+|DECCAHF2|DECCA HF 2|
+|DECCA202|DECCA 202|
+|DECCAD202|DECCA D202|
+|DECCA303|DECCA 303|
+|DECCA535|DECCA 535|
+|DECCA626|DECCA 626|
+|DECCA629|DECCA 629|
+|DECCA914|DECCA 914|
+|DECCA916|DECCA 916|
+|DECCA926|DECCA 926|
+|DECCA1070A|DECCA 1070A|
+|Decca1008|Decca 1008|
+|DECCA1226Commercial|DECCA 1226 Commercial|
+|DECCA1290|DECCA 1290|
+|DECCA1626|DECCA 1626|
+|DECCA2070|DECCA 2070|
+|Decca1630|Decca 1630|
+|DECCA2459|DECCA 2459|
+|DECCAAWS1|DECCA AWS 1|
+|DECCAAWS2|DECCA AWS 2|
+|DECCAAWS4|DECCA AWS 4|
+|DECCAAWS42|DECCA AWS-4 (2)|
+|DECCAMAR|DECCA MAR|
+|DECCARM326|DECCA RM 326|
+|DECCARM416|DECCA RM 416|
+|DECCARM914|DECCA RM 914|
+|DECCARM1690|DECCA RM 1690|
+|DECCASuper101MK3|DECCA Super 101 MK 3|
+|DISS1|DISS 1|
+|DISS7|DISS-7|
+|DISS013|DISS-013|
+|RapierTTDN181_DN181|Rapier TTDN 181 DN 181|
+|Rapier2000TT_BLINDFIREFSCTT|Rapier 2000 TT BLINDFIRE FSC TT|
+|DogEar|Dog Ear|
+|DogHouse|Dog House|
+|DM3|DM3|
+|DM3B|DM-3B|
+|DM5|DM-5|
+|Don2|Don 2|
+|DonA_B_2_Kay|Don A/B/2/Kay|
+|Donets|Donets|
+|DownBeat|Down Beat|
+|DRAA2A|DRAA 2A|
+|DRAA2B|DRAA 2B|
+|DRAC39|DRAC 39|
+|DragonEye|Dragon Eye|
+|DRBC30B|DRBC 30B|
+|DRBC31A|DRBC 31A|
+|DRBC32|DRBC-32|
+|DRBC32A|DRBC 32A|
+|DRBC32D|DRBC 32D|
+|DRBC33A|DRBC 33A|
+|DRBI10|DRBI 10|
+|DRBI23|DRBI 23|
+|DRBJ11B|DRBJ 11B|
+|DRBN30|DRBN 30|
+|DRBN32|DRBN 32|
+|DRBR51|DRBR 51|
+|DRBV20B|DRBV 20B|
+|DRBV22|DRBV 22|
+|DRBV26C|DRBV 26C|
+|DRBV26D|DRBV 26D|
+|DRBV30|DRBV 30|
+|DRBV50|DRBV 50|
+|DRBV51|DRBV 51|
+|DRBV51A|DRBV 51A|
+|DRBV51B|DRBV 51B|
+|DRBV51C|DRBV 51C|
+|DropKick|Drop Kick|
+|DRUA31|DRUA 31|
+|DrumTilt|Drum Tilt|
+|DrumTiltA|Drum Tilt A|
+|DrumTiltB|Drum Tilt B|
+|Dumbo|Dumbo|
+|EKCOE390|EKCO E390|
+|ECR90_CAPTOR|ECR-90 CAPTOR|
+|EggCupA_B|Egg Cup A/B|
+|EKCOE120|EKCO E120|
+|EKCO190|EKCO 190|
+|EL_L8222|EL/L-8222|
+|ELM2001B|EL M 2001B|
+|EL_M2022|EL/M-2022|
+|EL_M2032|EL/M-2032|
+|EL_M2060|EL/M-2060|
+|EL_M2075|EL/M-2075|
+|EL_M2200|EL/M-2200|
+|ELM2207|EL M 2207|
+|EL_M2216V|EL/M 2216(V)|
+|EL_M2218S|EL/M-2218S|
+|ELT361|ELT-361|
+|ELT572|ELT-572|
+|ELTAEL_M2221GMSTGR|ELTA EL/M 2221 GM STGR|
+|EL_M2228S_3D|EL/M-2228S/3D|
+|EL_M2705|EL/M-2705|
+|EL_M2228X|EL/M-2228X|
+|ELTASIS|ELTA SIS|
+|EL_M2238|EL/M-2238|
+|EMD2900|EMD 2900|
+|EndTray|End Tray|
+|EricssonSLAR|Ericsson SLAR|
+|Erieye|Erieye|
+|ESR1|ESR 1|
+|ET316|ET-316|
+|ExocetType|Exocet Type|
+|Exocet1|Exocet 1|
+|Exocet1MH|Exocet 1 MH|
+|Exocet2|Exocet 2|
+|EyeBowl|Eye Bowl|
+|EyeShield|Eye Shield|
+|F332Z|F332Z|
+|FalconClawTI|Falcon Claw TI|
+|FalconClawTT|Falcon Claw TT|
+|FALCON|FALCON|
+|FALCONG|FALCON-G|
+|FalconEye|Falcon Eye|
+|FanSongA|Fan Song A|
+|FanSongB_FTA|Fan Song B/F TA|
+|FanSongB_FTT|Fan Song B/F TT|
+|FanSongC_ETA|Fan Song C/E TA|
+|FanSongC_ETT|Fan Song C/E TT|
+|FanSongC_EMG|Fan Song C/E MG|
+|FanSongB_FFMG|Fan Song B/FF MG|
+|FanTail|Fan Tail|
+|FB7Radar|FB-7 Radar|
+|FCR1401|FCR-1401|
+|FCS3|FCS-3|
+|FinCurve|Fin Curve|
+|FireCan|Fire Can|
+|FireDish|Fire Dish|
+|FireDomeTA|Fire Dome TA|
+|FireDomeTT|Fire Dome TT|
+|FireDomeTI|Fire Dome TI|
+|FireIron|Fire Iron|
+|FireWheel|Fire Wheel|
+|FishBowl|Fish Bowl|
+|FlapLid|Flap Lid|
+|FlapTruck|Flap Truck|
+|FlapWheel|Flap Wheel|
+|FlashDance|Flash Dance|
+|FlashDanceM|Flash Dance M|
+|P15_FlatFaceABCD|P-15 Flat Face A B C D|
+|FlatFaceE|Flat Face E|
+|FlatScreen|Flat Screen|
+|FlatSpin|Flat Spin|
+|FlatTwin|Flat Twin|
+|FL400|FL-400|
+|Fledermaus|Fledermaus|
+|FLYCATCHER|FLYCATCHER|
+|FlyScreen|Fly Screen|
+|FlyScreenA_B|Fly Screen A&B|
+|FlyTrapB|Fly Trap B|
+|FogLampMG|Fog Lamp MG|
+|FogLampTT|Fog Lamp TT|
+|FoilTwo|Foil Two|
+|FootBall|FootBall|
+|FoxHunter|Fox Hunter|
+|FoxFireAL|Fox Fire AL|
+|FoxFireILL|Fox Fire ILL|
+|FR151A|FR-151A|
+|FR1505DA|FR-1505 DA|
+|FR2000|FR-2000|
+|Furuno2855W|Furuno-2855W|
+|FrontDome|Front Dome|
+|FrontDoor|Front Door|
+|FrontPiece|Front Piece|
+|FurbymmWMH|Furby mmW MH|
+|Furke|Furke|
+|Furuno|Furuno|
+|Furuno1721|Furuno 1721|
+|Furuno1730|Furuno 1730|
+|Furuno1932|Furuno 1932|
+|Furuno701|Furuno 701|
+|Furuno1940|Furuno 1940|
+|Furuno7112|Furuno 711 2|
+|Furuno2125|Furuno 2125|
+|Furuno240|Furuno 240|
+|Furuno2400|Furuno 2400|
+|Furuno8051|Furuno 8051|
+|G030AAPD31|G030A(APD-31)|
+|GA0100|GA 01 00|
+|Gage|Gage|
+|Gardenia|Gardenia|
+|Garpin|Garpin|
+|GateGuard|Gate Guard|
+|GarpunBalE|Garpun-Bal-E|
+|GBS1|GBS1|
+|GEMBX132|GEM BX 132|
+|MPDR12_GepardTA|MPDR-12 Gepard TA|
+|GepardTT|Gepard TT|
+|GERANF|GERAN-F|
+|GIRAFFE|GIRAFFE|
+|Giraffe40|Giraffe-40|
+|Giraffe50AT|Giraffe-50 AT|
+|Giraffe75|Giraffe 75|
+|GinSlingTA|Gin Sling TA|
+|GinSling_GinSlingTT|Gin Sling Gin Sling TT|
+|GinSlingMG|Gin Sling MG|
+|GoalKeeper|Goal Keeper|
+|GoldenBar|Golden Bar|
+|GoldenBat|Golden Bat|
+|GoldenDome|Golden Dome|
+|GoldenHeart|Golden Heart|
+|GPN22|GPN-22|
+|GRN9|GRN-9|
+|GraveStone|Grave Stone|
+|GreenStain|Green Stain|
+|GridBow|Grid Bow|
+|GrifoF|Grifo-F|
+|NineS32_GrillPanTT|9S32 Grill Pan TT|
+|GT4|GT-4|
+|Guardsman|Guardsman|
+|RPK2_GunDishZSU23_4|RPK-2 Gun Dish (ZSU-23/4)|
+|HADR|HADR|
+|HairNet|Hair Net|
+|HalfPlateA|Half Plate A|
+|HalfPlateB|Half Plate B|
+|HARD|HARD|
+|Harpoon|Harpoon|
+|HatBox|Hat Box|
+|HawkScreech|Hawk Screech|
+|HayPole|Hay Pole|
+|HayRick|Hay Rick|
+|HeadLightA|Head Light A|
+|HeadLights|Head Lights|
+|HeadLightsC|Head Lights C|
+|HeadLightsMGA|Head Lights MG A|
+|HeadLightsMGB|Head Lights MG B|
+|HeadLightsTT|Head Lights TT|
+|HeadNet|Head Net|
+|HeartAcheB|Heart Ache B|
+|HellfiremmWMH|Hellfire mmW MH|
+|HenEgg|Hen Egg|
+|HenHouse|Hen House|
+|HenNest|Hen Nest|
+|HenRoost|Hen Roost|
+|HF2MG|HF-2 MG|
+|HGR105|HGR-105|
+|HighBrick|High Brick|
+|HighFix|High Fix|
+|HighGuard|High Guard|
+|HighLarkTI|High Lark TI|
+|HighLark1|High Lark 1|
+|HighLark2|High Lark 2|
+|HighLark4|High Lark 4|
+|HighLune|High Lune|
+|HighPoleA_B|High Pole A&B|
+|HighScoop|High Scoop|
+|NineS19MT_HighScreen|9S19MT High Screen|
+|HighSieve|High Sieve|
+|HillBlock|Hill Block|
+|HG9550|HG-9550|
+|HLJQ520|HLJQ-520|
+|HN503|HN-503|
+|HNC03M|HN-C03-M|
+|HomeTalk|Home Talk|
+|HornSpoon|Horn Spoon|
+|HotBrick|Hot Brick|
+|HotFlash|Hot Flash|
+|IHS6|IHS-6|
+|IRL144M_HotShotTA|IRL144M Hot Shot TA|
+|IRL144M_HotShotTT|IRL144M Hot Shot TT|
+|IRL144M_HotShotMG|IRL144M Hot Shot MG|
+|HSR1128|HSR-1128|
+|HQ61|HQ-61|
+|HRJS|HRJS|
+|IFFMKXIIAIMSUPX29|IFF MK XII AIMS UPX 29|
+|IFFMKXV|IFF MK XV|
+|IFFINT|IFF INT|
+|JackKnife|Jack Knife|
+|IFFTRSP|IFF TRSP|
+|JavelinMG|Javelin MG|
+|JayBird|Jay Bird|
+|JH10MixBowl|JH-10 Mix Bowl|
+|JL7|JL-7|
+|JL10B|JL-10B|
+|JLP40|JLP-40|
+|JRCNMD401|JRC-NMD-401|
+|Jupiter|Jupiter|
+|JupiterII|Jupiter II|
+|JY8|JY-8|
+|JY8A|JY-8A|
+|JY9|JY-9|
+|JY9Modified|JY-9 Modified|
+|JY11EW|JY-11 EW|
+|JY14|JY-14|
+|JY14A|JY-14A|
+|JY24|JY-24|
+|J_APG1|J/APG-1|
+|J_APG2|J/APG-2|
+|JY29|JY-29|
+|K376Z|K376Z|
+|Kaige|Kaige|
+|KelvinHughes2A|Kelvin Hughes 2A|
+|KelvinHughes14_9|Kelvin Hughes 14/9|
+|KelvinHughestype1006|Kelvin Hughes type 1006|
+|KelvinHughestype1007|Kelvin Hughes type 1007|
+|KHFamily|KH Family|
+|KelvinHughes6000A|Kelvin Hughes 6000A|
+|KG8605A|KG8605A|
+|KH902M|KH-902M|
+|KHOROMK|KHOROM-K|
+|KG300E|KG300E|
+|KH1700|KH 1700|
+|KingPin|King Pin|
+|KG300|KG-300|
+|KiteScreech|Kite Screech|
+|KiteScreechA|Kite Screech A|
+|KiteScreechB|Kite Screech B|
+|Kivach|Kivach|
+|KLC1|KLC-1|
+|KLJ1|KLJ-1|
+|KLJ3Type1473|KLJ-3 (Type 1473)|
+|KLJ4|KLJ-4|
+|KLJ7|KLJ-7|
+|KnifeRest|Knife Rest|
+|P10_KnifeRestB|P-10 Knife Rest B|
+|KNIFERESTC|KNIFE REST C|
+|KodenMD3730|Koden MD 3730|
+|KJ2000|KJ-2000|
+|KOPYOI|KOPYO-I|
+|KR75|KR-75|
+|KSASRN|KSA SRN|
+|KSATSR|KSA TSR|
+|KZ100|KZ100|
+|KZ900|KZ900|
+|LandFall|Land Fall|
+|LandRollMG|Land Roll MG|
+|LandRollTA|Land Roll TA|
+|LandRollTT|Land Roll TT|
+|LAZUR|LAZUR|
+|Model791A_LastStraw|Model 791-A Last Straw|
+|LC150|LC-150|
+|LegDrive|Leg Drive|
+|Leningraf|Leningraf|
+|LightBulb|Light Bulb|
+|LIROD8|LIROD 8|
+|LMTNRAI6A|LMT NRAI-6A|
+|LN55|LN 55|
+|Ln66|Ln 66|
+|LongBow|Long Bow|
+|LongBrick|Long Brick|
+|LongBull|Long Bull|
+|LongEye|Long Eye|
+|LongHead|Long Head|
+|LongTalk|Long Talk|
+|LongTrack|Long Track|
+|LongTrough|Long Trough|
+|LookTwo|Look Two|
+|LORAN|LORAN|
+|LowBlowTA|Low Blow TA|
+|LowBlowTT|Low Blow TT|
+|LowBlowMG|Low Blow MG|
+|LowSieve|Low Sieve|
+|LowTrough|Low Trough|
+|TRS2050_LP23|TRS-2050 LP-23|
+|LW08|LW 08|
+|M1983FCR|M-1983 FCR|
+|M2240|M22-40|
+|M44|M44|
+|M401Z|M401Z|
+|M585Z|M585Z|
+|M588Z|M588Z|
+|MA1IFFPortion|MA 1 IFF Portion|
+|MARELD|MARELD|
+|MAType909|MA Type 909#|
+|MARCS152|MARC S-152|
+|Marconi1810|Marconi 1810|
+|MarconiCanadaHC75|Marconi Canada HC 75|
+|MarconiS713|Marconi S 713|
+|MarconiS1802|Marconi S 1802|
+|MarconiS247|Marconi S247|
+|MarconiS810|Marconi S 810|
+|MarconiSA10|Marconi SA 10|
+|Marconitype967|Marconi type 967|
+|Marconitype968|Marconi type 968|
+|Marconitype992|Marconi type 992|
+|Marconi_signaaltype1022|Marconi/signaal type 1022|
+|Marconi_signaaltype910|Marconi/signaal type 910|
+|Marconi_signaaltype911|Marconi/signaal type 911|
+|Marconi_signaaltype992R|Marconi/signaal type 992R|
+|MELCO3|MELCO-3|
+|NorthropGrummanMESA|Northrop Grumman MESA|
+|MeshBrick|Mesh Brick|
+|MFR|MFR|
+|MirageILL|Mirage ILL|
+|MK15PhalanxBLK0|MK 15 (Phalanx BLK 0)|
+|MK15CIWS|MK 15 CIWS|
+|MK23|MK-23|
+|MK23TAS|MK 23 TAS|
+|MK25|MK 25|
+|Mk25Mod3|Mk-25 Mod-3|
+|MK35M2|MK-35 M2|
+|MK92|MK 92|
+|MK92CAS|MK-92 CAS|
+|MK92STIR|MK-92 STIR|
+|MK95|MK 95|
+|MKS818|MKS-818|
+|MLA1|MLA-1|
+|MMAPS705|MM APS 705|
+|MMSPG74|MM SPG 74|
+|MMSPG75|MM SPG 75|
+|MMSPN703|MM SPN 703|
+|MMSPS702|MM SPS 702|
+|MMSPS768|MM SPS 768|
+|MMSPS774|MM SPS 774|
+|MM_SPS798RAN40L|MM/SPS-798 (RAN-40L)|
+|Model17C|Model-17C|
+|Moon4|Moon 4|
+|MoonPie|Moon Pie|
+|MoonRack|Moon Rack|
+|MMRS|MMRS|
+|Model360|Model 360|
+|Model378|Model 378|
+|Model970|Model-970|
+|Model974|Model 974|
+|Monument|Monument|
+|MPDR18X|MPDR 18 X|
+|MPR|MPR|
+|MR231MOD|MR-231 MOD|
+|MR1600|MR-1600|
+|MRR|MRR|
+|MT305X|MT-305X|
+|MuffCob|Muff Cob|
+|Mushroom|Mushroom|
+|Mushroom1|Mushroom 1|
+|Mushroom2|Mushroom 2|
+|Mushroom3|Mushroom 3|
+|N011MBars|N-011M Bars|
+|N920Z|N920Z|
+|NampoB|Nampo B|
+|NanjingB|Nanjing B|
+|NanjingC|Nanjing C|
+|Nayada|Nayada|
+|NeboSVU|Nebo-SVU|
+|Neptun|Neptun|
+|NIKETT|NIKE TT|
+|NJ81E|NJ-81E|
+|NRJ6A|NRJ-6A|
+|NutCan|Nut Can|
+|NRBA50|NRBA 50|
+|NRBA51|NRBA 51|
+|NRBF20A|NRBF 20A|
+|NRJ5|NRJ-5|
+|NysaB|Nysa B|
+|O524A|O524A|
+|O580B|O580B|
+|O625Z|O625Z|
+|O626Z|O626Z|
+|OceanMaster|Ocean Master|
+|OddGroup|Odd Group|
+|OddLot|Odd Lot|
+|OddPair|Odd Pair|
+|OddRods|Odd Rods|
+|Oka|Oka|
+|OKEAN|OKEAN|
+|OKEANA|OKEAN A|
+|OKINXE12C|OKINXE 12C|
+|OKO|OKO|
+|OMEGA|OMEGA|
+|OmeraORB32|Omera ORB32|
+|OMUL|OMUL|
+|OneEye|One Eye|
+|OP28|OP-28|
+|OPS9|OPS-9|
+|OPS11B_C|OPS-11 B/C|
+|OPS14B|OPS-14B|
+|OPS14C|OPS-14C|
+|OPS16B|OPS-16B|
+|OPS18|OPS-18|
+|OPS20|OPS-20|
+|OPS24|OPS-24|
+|OPS28|OPS-28|
+|OPS39|OPS-39|
+|OR2|OR-2|
+|ORB31S|ORB-31S|
+|ORB32|ORB 32|
+|ORB42|ORB-42|
+|OrionRtn10X|Orion Rtn 10X|
+|SurfaceWaveOverTheHorizon|Surface Wave (Over The Horizon)|
+|OtomatMK1|Otomat MK 1|
+|OtomatMKIITeseo|Otomat MK II Teseo|
+|OwlScreech|Owl Screech|
+|P360Z|P360Z|
+|PA1660|PA-1660|
+|PaintBox|Paint Box|
+|PalmFrond|Palm Frond|
+|ModifiedPaintBox|Modified Paint Box|
+|PalmFrondAB|Palm Frond AB|
+|PatHandTT|Pat Hand TT|
+|PatHandMG|Pat Hand MG|
+|PattyCake|Patty Cake|
+|PawnCake|Pawn Cake|
+|PBR4Rubin|PBR 4 Rubin|
+|PeaSticks|Pea Sticks|
+|PeelCone|Peel Cone|
+|PeelGroup|Peel Group|
+|PeelGroupA|Peel Group A|
+|PeelGroupB|Peel Group B|
+|PeelGroupMG|Peel Group MG|
+|PeelPair|Peel Pair|
+|Phalanx|Phalanx|
+|Philips9LV200|Philips 9LV 200|
+|Philips9LV331|Philips 9LV 331|
+|PhilipsLV223|Philips LV 223|
+|PhilipsSeaGiraffe50HC|Philips Sea Giraffe 50 HC|
+|PinJib|Pin Jib|
+|PinTip|Pin Tip|
+|PL11|PL-11|
+|PL12|PL-12|
+|PlankShad|Plank Shad|
+|PlankShave|Plank Shave|
+|PlankShaveA|Plank Shave A|
+|PlankShaveB|Plank Shave B|
+|PlateSteer|Plate Steer|
+|PlesseyAWS1|Plessey AWS 1|
+|PlesseyAWS2|Plessey AWS-2|
+|PlesseyAWS4|Plessey AWS 4|
+|PlesseyAWS6|Plessey AWS 6|
+|PlesseyRJ|Plessey RJ|
+|PlesseyType904|Plessey Type 904|
+|Plesseytype996|Plessey type 996|
+|PlinthNet|Plinth Net|
+|Pluto|Pluto|
+|POHJANPALO|POHJANPALO|
+|POLLUX|POLLUX|
+|PopGroup|Pop Group|
+|PopGroupMG|Pop Group MG|
+|PopGroupTA|Pop Group TA|
+|PopGroupTT|Pop Group TT|
+|PorkTrough|Pork Trough|
+|PositiveME|Positive ME|
+|PostBow|Post Bow|
+|PostLamp|Post Lamp|
+|PotDrum|Pot Drum|
+|PotHead|Pot Head|
+|PotShot|Pot Shot|
+|PraetorianCountermeasuresSuite|Praetorian Countermeasures Suite|
+|PRIMUS40WXD|PRIMUS 40 WXD|
+|Primus400|Primus 400|
+|PRIMUS300SL|PRIMUS 300SL|
+|Primus500|Primus 500|
+|Primus650|Primus 650|
+|Primus700|Primus 700|
+|Primus3000|Primus 3000|
+|PRORA|PRORA|
+|PRS2|PRS-2|
+|PRORAPA1660|PRORA PA-1660|
+|PS05A|PS-05A|
+|PS46A|PS 46 A|
+|PS70R|PS 70 R|
+|PS860|PS-860|
+|PS870|PS-870|
+|PS890|PS-890|
+|PuffBall|Puff Ball|
+|QuadradarVI|Quadradar VI|
+|PVS200|PVS-200|
+|R76|R-76|
+|RA723|RA723|
+|R41XXX|R41XXX|
+|RAC30|RAC-30|
+|Racal1229|Racal 1229|
+|RacalAC2690BT|Racal AC 2690 BT|
+|RacalDecca1216|Racal Decca 1216|
+|RacalDECCA20V90_9|Racal-DECCA 20V90/9|
+|RacalDecca360|Racal Decca 360|
+|RacalDeccaAC1290|Racal Decca AC 1290|
+|RacalDeccaTM1229|Racal Decca TM 1229|
+|RacalDeccaTM1626|Racal Decca TM 1626|
+|RacalDRBN34A|Racal DRBN 34A|
+|Radar24|Radar 24|
+|RAN7S|RAN 7S|
+|RAN10S|RAN 10S|
+|RAN11LX|RAN 11 LX|
+|Rani|Rani|
+|RapierTA|Rapier TA|
+|Rapier2000TA_Dagger|Rapier 2000 TA Dagger|
+|RapierMG|Rapier MG|
+|RASCAR3400C|RASCAR 3400C|
+|Rashmi|Rashmi|
+|Rasit|Rasit|
+|Rasit3190B|Rasit 3190B|
+|RAT31DL_M|RAT-31 DL/M|
+|RAT31S|RAT-31S|
+|RATACLCT|RATAC (LCT)|
+|RAWL|RAWL|
+|Rattler|Rattler|
+|RAWS|RAWS|
+|RAWL02|RAWL-02|
+|Raytheon1220|Raytheon 1220|
+|RAWS03|RAWS-03|
+|Raytheon1302|Raytheon 1302|
+|Raytheon1500|Raytheon 1500|
+|Raytheon1645|Raytheon 1645|
+|Raytheon1650|Raytheon 1650|
+|Raytheon1900|Raytheon 1900|
+|Raytheon2502|Raytheon 2502|
+|RaytheonR41|Raytheon R41|
+|RaytheonSL72|Raytheon SL 72|
+|RaytheonTM1650_6X|Raytheon TM 1650/6X|
+|RaytheonTM1660_12S|Raytheon TM 1660/12S|
+|RAY1220XR|RAY-1220XR|
+|RAY1401|RAY-1401|
+|Ray2900|Ray 2900|
+|Raypath|Raypath|
+|RBE2|RBE2|
+|RCT180|RCT-180|
+|RDM|RDM|
+|RDY|RDY|
+|RDN72|RDN 72|
+|RDR1A|RDR 1A|
+|RDR1E|RDR 1E|
+|RDR4A|RDR 4A|
+|RDR160XD|RDR-160XD|
+|RDR1100|RDR 1100|
+|RDR1200|RDR 1200|
+|RDR1400|RDR 1400|
+|RDR1400C|RDR 1400 C|
+|RDR1500|RDR 1500|
+|RiceCake|Rice Cake|
+|Remora|Remora|
+|RiceField|Rice Field|
+|RiceCupC|Rice Cup C|
+|REL6E|REL-6E|
+|RiceBowl|Rice Bowl|
+|ImprovedReporter|Improved Reporter|
+|RiceBug|Rice Bug|
+|RiceCup|Rice Cup|
+|RiceLamp|Rice Lamp|
+|RicePad|Rice Pad|
+|RKL526|RKL-526|
+|RKZ764|RKZ-764|
+|RKZ766|RKZ-766|
+|RiceScoop_REL86TM|Rice Scoop REL-86TM|
+|RiceScreen|Rice Screen|
+|DECCARM1070A|DECCA RM 1070A|
+|RM370BT|RM370BT|
+|RockwellCollinsFMR200X|Rockwell Collins FMR-200X|
+|RM2312|RM-231-2|
+|RM2313|RM-231-3|
+|ROLANDBN|ROLAND BN|
+|ROLANDMG|ROLAND MG|
+|ROLANDTA|ROLAND TA|
+|ROLANDTT|ROLAND TT|
+|RoundBall|Round Ball|
+|RP379DTiradaD|RP-379D Tirada D|
+|RoundHouse|Round House|
+|RoundHouseB|Round House B|
+|RPR117|RPR-117|
+|RS02_50|RS-02/50|
+|RT02_50|RT-02/50|
+|RTN1A|RTN-1A|
+|RubyRake|Ruby Rake|
+|RumSling|Rum Sling|
+|RumSlingRO|Rum Sling RO|
+|RumSlingTT|Rum Sling TT|
+|RV2|RV2|
+|RV3|RV3|
+|RV5|RV5|
+|RV10|RV10|
+|RV15M|RV-15M|
+|RV17|RV17|
+|RV18|RV18|
+|RV21|RV-21|
+|RV377|RV-377|
+|RVUM|RV UM|
+|RXN260|RXN 2-60|
+|RyeHouse|Rye House|
+|S1810CD|S-1810CD|
+|Salamandre|Salamandre|
+|S1850M|S1850M|
+|SA2Guideline|SA 2 Guideline|
+|SA3Goa|SA 3 Goa|
+|SA8GeckoDT|SA 8 Gecko DT|
+|SA12TELARILL|SA-12 TELAR ILL|
+|Sampson|Sampson|
+|SAN7GadflyTI|SA N 7 Gadfly TI|
+|SAN11Cads1UN|SA N 11 Cads 1 UN|
+|SaccadeMH|Saccade MH|
+|SaltPotA_B|Salt Pot A&B|
+|SAP14|SAP-14|
+|SAP518|SAP-518|
+|SAP518M|SAP-518M|
+|SandBar|Sand Bar|
+|SAPechora2MTT|SA Pechora 2M TT|
+|SARonUAVs|SAR (on UAVs)|
+|SATURNEII|SATURNE II|
+|ScanCan|Scan Can|
+|ScanFix|Scan Fix|
+|ScanOdd|Scan Odd|
+|ScanThree|Scan Three|
+|ScanterSMR|Scanter SMR|
+|SCANTERCSR|SCANTER (CSR)|
+|SCORADS|SCORADS|
+|STAR2000|STAR 2000|
+|SCOREBOARD|SCOREBOARD|
+|ScoupPlate|Scoup Plate|
+|SCR584|SCR-584|
+|SeaArcher2|Sea Archer 2|
+|SeaBasedXBand|Sea Based X-Band|
+|SeaEagleType381|Sea Eagle (Type 381)|
+|SeaEagleS_CType382|Sea Eagle S/C (Type 382)|
+|Seaguard|Seaguard|
+|SeaHunter4MG|Sea Hunter 4 MG|
+|SeaHunter4TA|Sea Hunter 4 TA|
+|SeaHunter4TT|Sea Hunter 4 TT|
+|SeaGull|Sea Gull|
+|SeaNet|Sea Net|
+|SeaSparrow_Deprecated|Sea Sparrow (deprecated)|
+|SeaSpray|Sea Spray|
+|SeaTiger|Sea Tiger|
+|SeaTigerM|Sea Tiger M|
+|Searchwater|Searchwater|
+|Searchwater2000|Searchwater 2000|
+|SeleniaOrion7|Selenia Orion 7|
+|Seleniatype912|Selenia type 912|
+|SelenniaRAN12L_X|Selennia RAN 12 L/X|
+|SeleniaRAN20S|Selenia RAN 20S|
+|SelenniaRTN10X|Selennia RTN 10X|
+|SeliniaARP1645|Selinia ARP 1645|
+|SG|SG|
+|SGJ02|SGJ-02|
+|SGJ03|SGJ-03|
+|SGR10200|SGR 102 00|
+|SGR103_02|SGR 103/02|
+|SGR104|SGR-104|
+|SheetBend|Sheet Bend|
+|SheetCurve|Sheet Curve|
+|ShipGlobe|Ship Globe|
+|ShipWheel|Ship Wheel|
+|SGR114|SGR 114|
+|ShoreWalkA|Shore Walk A|
+|ShortHorn|Short Horn|
+|ShotDome|Shot Dome|
+|SideGlobeJN|Side Globe JN|
+|PRV11_SideNet|PRV-11 Side Net|
+|SideWalkA|Side Walk A|
+|SignaalDA02|Signaal DA 02|
+|SignaalDA05|Signaal DA 05|
+|SignaalDA08|Signaal DA 08|
+|SignaalDA08_2LS|Signaal DA 08/2LS|
+|SignaalLW04|Signaal LW 04|
+|SignaalLW08|Signaal LW 08|
+|SignaalLWOR|Signaal LWOR|
+|SignaalM45|Signaal M45|
+|SignaalMW08|Signaal MW 08|
+|SignaalSMART|Signaal SMART|
+|SignaalSTING|Signaal STING|
+|SignaalSTIR|Signaal STIR|
+|SignaalSTIR1_8M|Signaal STIR 1.8M|
+|SignaalSTIR24M|Signaal STIR 24M|
+|SignaalWM20_2|Signaal WM 20/2|
+|SignaalWM25|Signaal WM 25|
+|SignaalWM27|Signaal WM 27|
+|SignaalWM28|Signaal WM 28|
+|SignaalZW01|Signaal ZW 01|
+|SignaalZW06|Signaal ZW 06|
+|SignaalZW07|Signaal ZW 07|
+|SignaalZW0800|Signaal ZW 0800|
+|SkiPole|Ski Pole|
+|SkinHead|Skin Head|
+|SkipSpin|Skip Spin|
+|SkyWaveOverTheHorizon|Sky Wave (Over The Horizon)|
+|SkyguardB|Skyguard B|
+|SKYGUARD_TAUAR1021|SKYGUARD TA UAR-1021|
+|SKYGUARD_TTUAR1021|SKYGUARD TT UAR-1021|
+|SkyguardLR|Skyguard LR|
+|Skymaster|Skymaster|
+|SkyWatch|Sky Watch|
+|SkyRanger|Sky Ranger|
+|SKYSHADOW|SKYSHADOW|
+|SKYSHIELDTA|SKYSHIELD TA|
+|SL|SL|
+|SL_ALQ234|SL/ALQ-234|
+|SlapShot|Slap Shot|
+|SlapShotG|Slap Shot G|
+|SlimNet|Slim Net|
+|SlotBackA|Slot Back A|
+|SlotBackILL|Slot Back ILL|
+|SlotBackB|Slot Back B|
+|SlotBackIV|Slot Back IV|
+|SlotBackBTopaz|Slot Back B Topaz|
+|SlotBackVI|Slot Back VI|
+|SlotRest|Slot Rest|
+|SM674A_UPM|SM-674A/UPM|
+|SMA3RM|SMA 3 RM|
+|SMA3RM20|SMA 3 RM 20|
+|SMA3RM20A_SMG|SMA 3RM 20A/SMG|
+|SMABPS704|SMA BPS 704|
+|SMASPIN749V2|SMA SPIN 749 (V) 2|
+|SMASPN703|SMA SPN 703|
+|SMASPN751|SMA SPN 751|
+|SMASPOS748|SMA SPOS 748|
+|SMASPQ2|SMA SPQ 2|
+|SMASPQ2D|SMA SPQ 2D|
+|SMASPQ701|SMA SPQ 701|
+|SMASPS702UPX|SMA SPS 702 UPX|
+|SMAST2OTOMATIIMH|SMA ST 2 OTOMAT II MH|
+|SR47A|SR-47A|
+|SMA718Beacon|SMA 718 Beacon|
+|SmallFred|Small Fred|
+|SMARTL|SMART-L|
+|SM932|SM-932|
+|SmogLamp|Smog Lamp|
+|SnapShot|Snap Shot|
+|SnoopDrift|Snoop Drift|
+|SnoopHalf|Snoop Half|
+|SnoopHead|Snoop Head|
+|SnoopPair|Snoop Pair|
+|SnoopPing_New|Snoop Ping (New)|
+|SnoopPlate|Snoop Plate|
+|SnoopPing|Snoop Ping|
+|SnoopSlab|Snoop Slab|
+|SnoopTray|Snoop Tray|
+|SnoopTray1|Snoop Tray 1|
+|SnoopTray2|Snoop Tray 2|
+|SnoopWatch|Snoop Watch|
+|NineS18M1_SnowDrift|9S18M1 Snow Drift|
+|SPB7|SPB-7|
+|SnowDrop|Snow Drop|
+|SO1|SO-1|
+|SO12|SO-12|
+|SOACommunist|SO A Communist|
+|SO69|SO-69|
+|SockEye|Sock Eye|
+|SOM64|SOM 64|
+|Sorbsiya|Sorbsiya|
+|SPADATT|SPADA TT|
+|SparrowAIM_RIM7ILL|Sparrow (AIM/RIM-7) ILL|
+|SPERRYRASCAR|SPERRY RASCAR|
+|SperryM3|Sperry M-3|
+|SPG53F|SPG 53F|
+|SPG70RTN10X|SPG 70 (RTN 10X)|
+|SPG74RTN20X|SPG 74 (RTN 20X)|
+|SPG75RTN30X|SPG 75 (RTN 30X)|
+|SPG76RTN30X|SPG 76 (RTN 30X)|
+|SpinScanA|Spin Scan A|
+|SpinScanB|Spin Scan B|
+|SpinTrough|Spin Trough|
+|SplashDrop|Splash Drop|
+|SPN2|SPN-2|
+|SPN4|SPN-4|
+|SPN30|SPN-30|
+|SPN35A|SPN 35A|
+|SPN41|SPN 41|
+|SPN42|SPN 42|
+|SPN43A|SPN 43A|
+|SPN43B|SPN 43B|
+|SPN44|SPN 44|
+|SPN46|SPN 46|
+|SPN703|SPN 703|
+|SPN728V1|SPN 728 (V) 1|
+|SPN748|SPN 748|
+|SPN750|SPN 750|
+|SPO8|SPO-8|
+|SPN753G|SPN 753G|
+|SpongeCake|Sponge Cake|
+|P12_SpoonRest|P-12 Spoon Rest|
+|P18_SpoonRestA|P-18 Spoon Rest A|
+|P18_SpoonRestB|P-18 Spoon Rest B|
+|P18_SpoonRestD|P-18 Spoon Rest D|
+|SporkRest|Spork Rest|
+|SPQ712RAN12L_X|SPQ 712 (RAN 12 L/X)|
+|SPS6C|SPS 6C|
+|SPS10F|SPS 10F|
+|SPS12|SPS 12|
+|SPS58_Deprecated|SPS 58 (deprecated)|
+|SPS64_Deprecated|SPS 64 (deprecated)|
+|SPS141|SPS-141|
+|SPS142|SPS-142|
+|SPS143|SPS-143|
+|SPS161|SPS-161|
+|SPS768RANEL|SPS 768 (RAN EL)|
+|SPS774RAN10S|SPS 774 (RAN 10S)|
+|SPY790|SPY 790|
+|SquareHead|Square Head|
+|SquarePair|Square Pair|
+|SquareSlot|Square Slot|
+|SquareTie|Square Tie|
+|Shmel_SquashDome|Shmel Squash Dome|
+|P15M_SquatEye|P-15M Squat Eye|
+|SquintEye|Squint Eye|
+|SR47BG|SR47B-G|
+|SRN6|SRN 6|
+|SRN15|SRN 15|
+|SRN206|SRN 206|
+|SRN745|SRN 745|
+|SRO1|SRO 1|
+|SRO2|SRO 2|
+|SSC2BSamletMG|SS C 2B Samlet MG|
+|SSN2ABCSSC|SS N 2A B CSSC|
+|SSN2ABCSSC2A3A2MH|SS N 2A B CSSC 2A 3A2 MH|
+|SSN2CSeeker|SS N 2C Seeker|
+|SSN2CDStyx|SS N 2C D Styx|
+|SSN2CDStyxCDMH|SS N 2C D Styx C D MH|
+|SSN3SSCSSC18BN|SS N 3 SSC SS C 18 BN|
+|SSN3BSepalAL|SS N 3B Sepal AL|
+|SSN3BSepalMH|SS N 3B Sepal MH|
+|SSN7Starbright|SS-N-7 Starbright|
+|SSN9Siren|SS N 9 Siren|
+|SSN9SirenAL|SS N 9 Siren AL|
+|SSN9SirenMH|SS N 9 Siren MH|
+|SSN10AFL10mmWMH|SS-N-10A FL-10 mmW MH|
+|SSN11Nasr1mmWMH|SS-N-11 Nasr-1 mmW MH|
+|SSN12SandboxAL|SS N 12 Sandbox AL|
+|SSN12YJ83JmmWMH|SS-N-12 YJ-83J mmW MH|
+|SSN12SandboxMH|SS N 12 Sandbox MH|
+|SSNX13Shredder|SS-NX-13 Shredder|
+|SSN19Shipwreck|SS N 19 Shipwreck|
+|SSN19ShipwreckAL|SS N 19 Shipwreck AL|
+|SSN19ShipwreckMH|SS N 19 Shipwreck MH|
+|SSN21AL|SS N 21 AL|
+|SSN22Sunburn|SS N 22 Sunburn|
+|SSN22SunburnMH|SS N 22 Sunburn MH|
+|SSN25SwitchbladeMH|SS-N-25 Switchblade MH|
+|SSN27SizzlerMH|SS-N-27 Sizzler MH|
+|StoneCake|Stone Cake|
+|STR41|STR 41|
+|StraightFlushTA|Straight Flush TA|
+|StraightFlushTT|Straight Flush TT|
+|StraightFlushILL|Straight Flush ILL|
+|StrikeOut|Strike Out|
+|StrutCurve|Strut Curve|
+|StrutPair|Strut Pair|
+|StrutPair1|Strut Pair 1|
+|StrutPair2|Strut Pair 2|
+|SunVisor|Sun Visor|
+|Superfledermaus|Superfledermaus|
+|Supersearcher|Supersearcher|
+|SwiftRod1|Swift Rod 1|
+|SwiftRod2|Swift Rod 2|
+|T1166|T1166|
+|T1171|T1171|
+|T1202|T1202|
+|T6004|T6004|
+|T6031|T6031|
+|T8067|T8067|
+|T8068|T8068|
+|T8124|T8124|
+|T8408|T8408|
+|T8911|T8911|
+|T8937|T8937|
+|T8944|T8944|
+|T8987|T8987|
+|JY11B_TallBoard|JY-11B Tall Board|
+|TACAN_SURF|TACAN/SURF|
+|P14_TallKing|P-14 Tall King|
+|TallMike|Tall Mike|
+|TallPath|Tall Path|
+|TeamPlay|Team Play|
+|TeamWork|Team Work|
+|T1135|T1135|
+|TANCAN_SURF|TANCAN/SURF|
+|TESAR|TESAR|
+|THAADGBR|THAAD GBR|
+|ThalesNederlandSignaalAPAR|Thales Nederland Signaal APAR|
+|ThalesVariant|Thales Variant|
+|THD225|THD 225|
+|THD1940_Picador|THD 1940 Picador|
+|THD1955Palmier|THD-1955 Palmier|
+|THD5500|THD 5500|
+|ThinPath|Thin Path|
+|PRV9_ThinSkin|PRV-9 Thin Skin|
+|ThompsonCSFTA10|Thompson CSF TA-10|
+|ThompsonCSFTHD1040Neptune|Thompson CSF TH D 1040 Neptune|
+|ThompsonCSFCalypso|Thompson CSF Calypso|
+|ThompsonCSFCASTOR|Thompson CSF CASTOR|
+|ThompsonCSFCastorII|Thompson CSF Castor II|
+|ThompsonCSFDRBC32A|Thompson CSF DRBC 32A|
+|ThompsonCSFDRBJ11D_E|Thompson CSF DRBJ 11 D/E|
+|ThompsonCSFDRBV15A|Thompson CSF DRBV 15A|
+|ThompsonCSFDRBV15C|Thompson CSF DRBV 15C|
+|ThompsonCSFDRBV22D|Thompson CSF DRBV 22D|
+|ThompsonCSFDRBV23B|Thompson CSF DRBV 23B|
+|ThompsonCSFDRUA33|Thompson CSF DRUA 33|
+|ThompsonCSFMarsDRBV21A|Thompson CSF Mars DRBV 21A|
+|ThompsonCSFSeaTiger|Thompson CSF Sea Tiger|
+|ThompsonCSFTriton|Thompson CSF Triton|
+|ThompsonCSFVegawithDRBC32E|Thompson CSF Vega with DRBC 32E|
+|ThomsonENREuropeanNavyRadar|Thomson ENR (European Navy Radar)|
+|ThomsonRDI|Thomson RDI|
+|TierIIPlus|Tier II Plus|
+|TRS2105_TIGERG|TRS-2105 TIGER-G|
+|HT223_TigerPaw|HT-223 Tiger Paw|
+|TRS2100_TIGERS|TRS-2100 TIGER-S|
+|TieRods|Tie Rods|
+|Three6D6_TinShield|36D6 Tin Shield|
+|TinTrap|Tin Trap|
+|TIRSPONDER|TIRSPONDER|
+|TMKMk2|TMK Mk2|
+|TMXMk2|TMX Mk2|
+|ToadStool1|Toad Stool 1|
+|ToadStool2|Toad Stool 2|
+|ToadStool3|Toad Stool 3|
+|ToadStool4|Toad Stool 4|
+|ToadStool5|Toad Stool 5|
+|TokenB|Token B|
+|TombStone|Tomb Stone|
+|Tonson|Tonson|
+|TopBow|Top Bow|
+|TopDome|Top Dome|
+|TopKnot|Top Knot|
+|TopMesh|Top Mesh|
+|TopPair|Top Pair|
+|TopPlate|Top Plate|
+|TopPlateB|Top Plate B|
+|TopSail|Top Sail|
+|TYPE208|TYPE-208|
+|TopSteer|Top Steer|
+|TopTrough|Top Trough|
+|ScrumHalfTA|Scrum Half TA|
+|ScrumHalfTT|Scrum Half TT|
+|ScrumHalfMG|Scrum Half MG|
+|TrackDish|Track Dish|
+|TORSOM|TORSO M|
+|TQN2|TQN-2|
+|TrapDoor|Trap Door|
+|TRISPONDE|TRISPONDE|
+|TRS3010|TRS 3010|
+|TritonG|Triton G|
+|TRS3030|TRS 3030|
+|TRS3033|TRS 3033|
+|TRS3203|TRS 3203|
+|TRS3405|TRS 3405|
+|TRS3410|TRS 3410|
+|TRS3415|TRS 3415|
+|TRS3D|TRS-3D|
+|TRSN|TRS-N|
+|TS4478A|TS-4478A|
+|TSE5000|TSE 5000|
+|TSR333|TSR 333|
+|TSR793|TSR 793|
+|TubBrick|Tub Brick|
+|TubeArm|Tube Arm|
+|TwinEyes|Twin Eyes|
+|TwinPill|Twin Pill|
+|TwinScan|Twin Scan|
+|TwinScanRo|Twin Scan Ro|
+|TwoSpot|Two Spot|
+|Type212J_A|Type 2-12 J/A|
+|Type221J_A|Type 2-21 J/A|
+|Type223|Type 2-23|
+|Type80_ASM1|Type 80/ASM-1|
+|Type208|Type 208|
+|Type222|Type 222|
+|Type226|Type 226|
+|Type232H|Type 232H|
+|TYPE262|TYPE 262|
+|TYPE275|TYPE 275|
+|TYPE293|TYPE 293|
+|Type341|Type 341|
+|TYPE343SUNVISORB|TYPE 343 SUN VISOR B|
+|TYPE347B|TYPE 347B|
+|Type347G|Type 347G|
+|Type359|Type 359|
+|Type352|Type 352|
+|Type360|Type 360|
+|Type362ESR1SR47B|Type 362 ESR-1 SR-47B|
+|Type354|Type 354|
+|Type363|Type 363|
+|Type404ACH|Type-404A(CH)|
+|Type405|Type 405|
+|Type408D_MoonStoolB|Type 408D Moon Stool B|
+|Type518HaiYingGodEyeREL2|Type 518 (Hai Ying, God Eye, REL-2)|
+|Type589|Type 589|
+|Type753|Type 753|
+|Type702|Type 702|
+|Type704|Type 704|
+|Type753_New|Type 753 (New)|
+|Type756|Type 756|
+|Type815|Type 815|
+|Type793|Type 793|
+|Type902B|Type 902B|
+|TYPE903|TYPE 903|
+|TYPE909TI|TYPE 909 TI|
+|TYPE909TT|TYPE 909 TT|
+|TYPE910|TYPE 910|
+|TYPE931CH|TYPE-931(CH)|
+|TYPE965|TYPE 965|
+|TYPE967|TYPE 967|
+|TYPE968|TYPE 968|
+|TYPE974|TYPE 974|
+|TYPE975|TYPE 975|
+|TYPE978|TYPE 978|
+|Type981|Type 981|
+|TYPE992|TYPE 992|
+|TYPE993|TYPE 993|
+|TYPE994|TYPE 994|
+|TYPE10061|TYPE 1006(1)|
+|TYPE10062|TYPE 1006(2)|
+|TYPE1022|TYPE 1022|
+|Type1047|Type 1047|
+|Type1048|Type 1048|
+|UKMK10|UK MK 10|
+|UPS220C|UPS-220C|
+|UPX110|UPX 1 10|
+|UPX27|UPX 27|
+|URN20|URN 20|
+|URN25|URN 25|
+|VOLEXIII_IV|VOLEX III/IV|
+|VSR|VSR|
+|W1028|W1028|
+|W8818|W8818|
+|W8838|W8838|
+|W8852|W8852|
+|WALLBOARD|WALL BOARD|
+|WallRust|Wall Rust|
+|WAS74S|WAS-74S|
+|WaspHead|Wasp Head|
+|WATCHDOG|WATCHDOG|
+|WatchGuard|Watch Guard|
+|Watchman|Watchman|
+|WesternElectricMK10|Western Electric MK 10|
+|WestinghouseADR4LRSR|Westinghouse ADR-4 LRSR|
+|WestinghouseElectricSPG50|Westinghouse Electric SPG 50|
+|WestinghouseElectricW120|Westinghouse Electric W 120|
+|WestinghouseSPS29C|Westinghouse SPS 29C|
+|WestinghouseSPS37|Westinghouse SPS 37|
+|WetEye|Wet Eye|
+|WetEye2|Wet Eye 2|
+|WetEyeMod|Wet Eye Mod|
+|WGU41_B|WGU-41/B|
+|WGU44_B|WGU-44/B|
+|Whiff|Whiff|
+|WhiffBrick|Whiff Brick|
+|WhiffFire|Whiff Fire|
+|WHITEHOUSE|WHITE HOUSE|
+|WideMat|Wide Mat|
+|WildCard|Wild Card|
+|WitchEight|Witch Eight|
+|WitchFive|Witch Five|
+|WM2XSeries|WM2X Series|
+|WM2XSeriesCAS|WM2X Series CAS|
+|WSR74C|WSR-74C|
+|WSR74S|WSR-74S|
+|WXR700C|WXR-700C|
+|WoodGage|Wood Gage|
+|YardRake|Yard Rake|
+|YewLoop|Yew Loop|
+|YJ62MH|YJ-62 MH|
+|YLC2|YLC-2|
+|YLC4|YLC-4|
+|YLC6|YLC-6|
+|YLC6M|YLC-6M|
+|YLC8|YLC-8|
+|YLC18_TallPage|YLC-18 Tall Page|
+|YoYo|Yo-Yo|
+|ZooPark1|Zoo Park 1|
+|ZPS6|ZPS-6|
+|ZD12|ZD-12|
+|ZW06|ZW-06|
+|AN_ALQ136V1|AN/ALQ-136(V)1|
+|AN_ALQ136V2|AN/ALQ-136(V)2|
+|AN_ALQ136V3|AN/ALQ-136(V)3|
+|AN_ALQ136V4|AN/ALQ-136(V)4|
+|AN_ALQ136V5|AN/ALQ-136(V)5|
+|AN_ALQ162V2|AN/ALQ-162(V)2|
+|AN_ALQ162V3|AN/ALQ-162(V)3|
+|AN_ALQ162V4|AN/ALQ-162(V)4|
+|ZhukM|Zhuk-M|
+|ZHUKMME|ZHUK-MME|
+
+---

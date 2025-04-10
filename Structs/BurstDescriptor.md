@@ -29,6 +29,7 @@ struct FBurstDescriptor
 |Name|Description|
 |---|---|
 |[FBurstDescriptor](#fburstdescriptor)()|Default constructor|
+|[FBurstDescriptor](#fburstdescriptor-1)()|Constructor that takes in an OpenDIS Burst Descriptor struct|
 
 ## Functions
 
@@ -119,6 +120,22 @@ FBurstDescriptor()
 ```
 
 Default constructor
+
+[Back to Top](#burst-descriptor)
+
+---
+
+### FBurstDescriptor
+
+```cpp
+FBurstDescriptor(DIS::BurstDescriptor BurstDescriptor)
+```
+
+Constructor that takes in the OpenDIS BurstDescriptor struct
+
+|Parameter|Description|
+|---|---|
+|BurstDescriptor|The OpenDIS BurstDescriptor struct to convert to an [FBurstDescriptor](#burst-descriptor) struct.|
 
 [Back to Top](#burst-descriptor)
 

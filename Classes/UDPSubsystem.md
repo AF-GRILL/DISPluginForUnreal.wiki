@@ -24,7 +24,7 @@ class UUDPSubsystem
 
 |Access||Type|Name|Description|
 |---|---|---:|---|---|
-|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<int32, [FReceiveSocketMapValue](ReceiveSocketMapValue)\>|[AllReceiveSockets](#all-receive-sockets)|Map containing all opened receive sockets.|
+|Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<int32, [FReceiveSocketMapValue](../Structs/ReceiveSocketMapValue)\>|[AllReceiveSockets](#all-receive-sockets)|Map containing all opened receive sockets.|
 |Protected||[TMap](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TMap/)\<int32, [FSocket*](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Sockets/FSocket/)\>|[AllSendSockets](#all-send-sockets)|Map containing all opened send sockets.|
 |Private||[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[LocalIPAddress](#local-ip-address)|The IP address of the local machine|
 |Protected||ISocketSubsystem*|[SocketSubsystem](#socket-subsystem)|The socket subsystem. Used to open new sockets and close existing sockets.|
@@ -61,8 +61,8 @@ class UUDPSubsystem
 |Public||[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<int32\>|[GetConnectedReceiveSocketIDs](#get-connected-receive-socket-ids)()|Gets the IDs of the connected receive sockets, if any.|
 |Public||[TArray](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/TArray/)\<int32\>|[GetConnectedSendSocketIDs](#get-connected-send-socket-ids)()|Gets the IDs of the connected send sockets, if any.|
 |Public|virtual|bool|[Initialize](#initialize)([FSubsystemCollectionBase](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Subsystems/FSubsystemCollectionBase/)& Collection)|Initialization of the subsystem.|
-|Public||bool|[OpenReceiveSocket](#open-receive-socket)([FReceiveSocketSettings](ReceiveSocketSettings) SocketSettings, int32& ReceiveSocketID, const [FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)& IpToListenOn, const int32 PortToListenOn)|Opens a new UDP receive socket at the given IP address and port.|
-|Public||bool|[OpenSendSocket](#open-send-socket)([FSendSocketSettings](SendSocketSettings) SocketSettings, int32& SendSocketID, const [FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)& IpToSendOn, const int32 PortToSendOn))|Opens a new UDP send socket at the given IP address and port.|
+|Public||bool|[OpenReceiveSocket](#open-receive-socket)([FReceiveSocketSettings](../Structs/ReceiveSocketSettings) SocketSettings, int32& ReceiveSocketID, const [FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)& IpToListenOn, const int32 PortToListenOn)|Opens a new UDP receive socket at the given IP address and port.|
+|Public||bool|[OpenSendSocket](#open-send-socket)([FSendSocketSettings](../Structs/SendSocketSettings) SocketSettings, int32& SendSocketID, const [FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)& IpToSendOn, const int32 PortToSendOn))|Opens a new UDP send socket at the given IP address and port.|
 
 [Back to Top](#udp-subsystem)
 
@@ -72,9 +72,9 @@ class UUDPSubsystem
 
 |Name|Description|
 |---|---|
-|[FReceiveSocketMapValue](ReceiveSocketMapValue)|Contains all needed information for UDP send sockets.|
-|[FReceiveSocketSettings](ReceiveSocketSettings)|Contains related settings needed for UDP receive sockets.|
-|[FSendSocketSettings](SendSocketSettings)|Contains related settings needed for UDP send sockets.|
+|[FReceiveSocketMapValue](../Structs/ReceiveSocketMapValue)|Contains all needed information for UDP send sockets.|
+|[FReceiveSocketSettings](../Structs/ReceiveSocketSettings)|Contains related settings needed for UDP receive sockets.|
+|[FSendSocketSettings](../Structs/SendSocketSettings)|Contains related settings needed for UDP send sockets.|
 
 [Back to Top](#udp-subsystem)
 

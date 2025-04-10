@@ -22,10 +22,10 @@ struct FStopFreezePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|int32|[FrozenBehavior](#frozenbehavior)|Specification of the internal behavior of the simulation and its appearance while frozen to other participants of the exercise|
+|[EFrozenBehavior](../Enums/FrozenBehavior)|[FrozenBehavior](#frozenbehavior)|Specification of the internal behavior of the simulation and its appearance while frozen to other participants of the exercise|
 |int32|[PaddingOne](#paddingone)|Unused padding|
 |[FClockTime](./ClockTime)|[RealWorldTime](#realworldtime)|The real-world time at which the entity/exercise is to stop/freeze in the exercise.|
-|[EReason](Reason)|[Reason](#reason)|The reason that an entity or exercise was stopped/frozen.|
+|[EReason](../Enums/Reason)|[Reason](#reason)|The reason that an entity or exercise was stopped/frozen.|
 |int64|[RequestID](#requestid)|The specific and unique stop/freeze request being made by the simulation.|
 
 [Back to Top](#stop-freeze-pdu)
@@ -48,7 +48,7 @@ struct FStopFreezePDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::StopFreezePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StopFreezePdu.html)* StopFreezePDUIn)|Converts an OpenDIS StopFreezePdu struct to an [FStopFreezePDU](#stop-freeze-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::StopFreezePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StopFreezePdu.html)& StopFreezePDUIn)|Converts an OpenDIS StopFreezePdu struct to an [FStopFreezePDU](#stop-freeze-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FStopFreezePDU](#stop-freeze-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::StopFreezePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1StopFreezePdu.html)& StopFreezePDUOut)|Conversion to OpenDIS StopFreezePdu struct|
 
@@ -61,7 +61,7 @@ struct FStopFreezePDU
 ### FrozenBehavior
 
 ```cpp
-int32 FrozenBehavior
+EFrozenBehavior FrozenBehavior
 ```
 
 Specification of the internal behavior of the simulation and its appearance while frozen to other participants of the exercise
@@ -122,6 +122,8 @@ The specific and unique start/resume request being made by the simulation.
 
 Category: `GRILL DIS|Structs|PDUs|StopFreeze`
 
+Range: [0, 4294967295]
+
 [Back to Top](#stop-freeze-pdu)
 
 ---
@@ -155,7 +157,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::StopFreezePdu* StopFreezePDUIn
+	const DIS::StopFreezePdu& StopFreezePDUIn
 )
 ```
 
@@ -172,6 +174,22 @@ Converts an OpenDIS StopFreezePdu struct to an [FStopFreezePDU](#stop-freeze-pdu
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS StopFreezePdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FStopFreezePDU](#stop-freeze-pdu).|
+
+[Back to Top](#stop-freeze-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::StopFreezePdu& StopFreezePDUOut
@@ -183,22 +201,6 @@ Conversion to an array of bytes. Allows for an [FStopFreezePDU](#stop-freeze-pdu
 |Parameter|Description|
 |---|---|
 |StopFreezePDUOut|The OpenDIS StopFreezePdu struct representation of this [FStopFreezePDU](#stop-freeze-pdu).|
-
-[Back to Top](#stop-freeze-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS StopFreezePdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FStopFreezePDU](#stop-freeze-pdu).|
 
 [Back to Top](#stop-freeze-pdu)
 

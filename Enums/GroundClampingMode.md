@@ -1,6 +1,6 @@
 # Ground Clamping Mode
 
-The different types of ground clamping usable by the [DIS Receive Component](DISReceiveComponent).
+The different types of ground clamping usable by the [DIS Receive Component](../Classes/DISReceiveComponent).
 
 ```cpp
 enum class EGroundClampingMode : uint8

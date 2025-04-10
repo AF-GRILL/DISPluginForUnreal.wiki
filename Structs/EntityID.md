@@ -28,6 +28,7 @@ struct FEntityID
 |---|---|
 |[FEntityID](#fentityid)()|Default constructor|
 |[FEntityID](#fentityid-1)([DIS::EntityID](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityID.html) EntityID)|Constructor that takes in the OpenDIS EntityID struct|
+|[FEntityID](#fentityid-2)(int32 SiteID, int32 ApplicationID, int32 EntityID)|Constructor that takes in site, application, and entity IDs|
 
 ## Functions
 
@@ -129,6 +130,29 @@ Constructor that takes in the OpenDIS EntityID struct
 |Parameter|Description|
 |---|---|
 |EntityID|The OpenDIS EntityID struct to convert to an [FEntityID](#entity-id) struct.|
+
+[Back to Top](#entity-id)
+
+---
+
+### FEntityID
+
+```cpp
+FEntityID
+(
+	int32 SiteID, 
+	int32 ApplicationID, 
+	int32 EntityID
+)
+```
+
+Constructor that takes in site, application, and entity IDs
+
+|Parameter|Description|
+|---|---|
+|SiteID|The Site ID.|
+|ApplicationID|The Application ID.|
+|EntityID|The Entity ID.|
 
 [Back to Top](#entity-id)
 

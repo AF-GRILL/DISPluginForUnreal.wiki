@@ -14,10 +14,10 @@ struct FArticulationParameters
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityType](EntityType)|[AttachedPartType](#attachedparttype)|The type of the entity. Will only be utilized if the Parameter Type Designator is an attached part (1)|
-|int32|[ChangeIndicator](#changeindicator)|Indicates the change of any paramater for any articulated part. Increments by 1 for each change|
+|[FEntityType](./EntityType)|[AttachedPartType](#attachedparttype)|The type of the entity. Will only be utilized if the Parameter Type Designator is an attached part (1)|
+|uint8|[ChangeIndicator](#changeindicator)|Indicates the change of any paramater for any articulated part. Increments by 1 for each change|
 |int32|[ParameterType](#parametertype)|The type class (multiples of 32 in the range 1,024 - 4,294,967,264) and type metric (0 - 31) of the articulated part|
-|int32|[ParameterTypeDesignator](#parametertypedesignator)|Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field|
+|[EVariableParameterRecordType](../Enums/VariableParameterRecordType)|[ParameterTypeDesignator](#parametertypedesignator)|Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field|
 |float|[ParameterValue](#parametervalue)|The parameter value as defined by the ParameterType variable. Will only be utilized if the Parameter Type Designator is an articulated part (0)|
 |int32|[PartAttachedTo](#partattachedto)|The ID of the part to which this part is attached|
 
@@ -60,14 +60,12 @@ Category: `GRILL DIS|Structs`
 ### ChangeIndicator
 
 ```cpp
-int32 ChangeIndicator
+uint8 ChangeIndicator
 ```
 
 Indicates the change of any paramater for any articulated part. Increments by 1 for each change.
 
 Category: `GRILL DIS|Structs`
-
-Range: [0, 255]
 
 [Back to Top](#articulation-parameters)
 
@@ -90,14 +88,12 @@ Category: `GRILL DIS|Structs`
 ### ParameterTypeDesignator
 
 ```cpp
-int32 ParameterTypeDesignator
+EVariableParameterRecordType ParameterTypeDesignator
 ```
 
 Category: `GRILL DIS|Structs`
 
-Range: [0, 1]
-
-Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field.
+Identification of the Parameter Type Record shall be designated by this field.
 
 [Back to Top](#articulation-parameters)
 

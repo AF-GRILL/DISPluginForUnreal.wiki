@@ -45,7 +45,7 @@ struct FSimulationManagementFamilyPDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::SimulationManagementFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1SimulationManagementFamilyPdu.html)* SimulationManagementFamilyPDUIn)|Converts an OpenDIS SimulationManagementFamilyPdu struct to an [FSimulationManagementFamilyPDU](#simulation-management-family-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::SimulationManagementFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1SimulationManagementFamilyPdu.html)& SimulationManagementFamilyPDUIn)|Converts an OpenDIS SimulationManagementFamilyPdu struct to an [FSimulationManagementFamilyPDU](#simulation-management-family-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FSimulationManagementFamilyPDU](#simulation-management-family-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::SimulationManagementFamilyPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1SimulationManagementFamilyPdu.html)& SimulationManagementFamilyPDUOut)|Conversion to OpenDIS SimulationManagementFamilyPdu struct|
 
@@ -112,7 +112,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::SimulationManagementFamilyPdu* SimulationManagementFamilyPDUIn
+	const DIS::SimulationManagementFamilyPdu& SimulationManagementFamilyPDUIn
 )
 ```
 
@@ -129,6 +129,22 @@ Converts an OpenDIS SimulationManagementFamilyPdu struct to an [FSimulationManag
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS SimulationManagementFamilyPdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FSimulationManagementFamilyPDU](#simulation-management-family-pdu).|
+
+[Back to Top](#simulation-management-family-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::SimulationManagementFamilyPdu& SimulationManagementFamilyPDUOut
@@ -140,22 +156,6 @@ Conversion to an array of bytes. Allows for an [FSimulationManagementFamilyPDU](
 |Parameter|Description|
 |---|---|
 |SimulationManagementFamilyPDUOut|The OpenDIS SimulationManagementFamilyPdu struct representation of this [FSimulationManagementFamilyPDU](#simulation-management-family-pdu).|
-
-[Back to Top](#simulation-management-family-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS SimulationManagementFamilyPdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FSimulationManagementFamilyPDU](#simulation-management-family-pdu).|
 
 [Back to Top](#simulation-management-family-pdu)
 

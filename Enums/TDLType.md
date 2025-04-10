@@ -1,0 +1,184 @@
+# TDL Type
+
+This field shall specify the TDL Type as a 16-bit enumeration field when the encoding class is the raw binary, audio, application - specific, or database index representation of a TDL Message.
+
+```cpp
+enum class ETDLType : uint8
+{
+    Other,
+    PADIL,
+    NATOLink1,
+    ATDL1,
+    Link11B,
+    SituationalAwarenessDataLink,
+    Link16LegacyFormat_JTIDS_TADILJ,
+    Link16LegacyFormat_JTIDS_FDL_TADILJ,
+    Link11A,
+    IJMS,
+    Link4A,
+    Link4C,
+    TIBS,
+    ATL,
+    ConstantSource,
+    AbbreviatedCommandandControl,
+    MILSTAR,
+    ATHS,
+    OTHGOLD,
+    TACELINT,
+    WeaponsDataLink_AWW13,
+    AbbreviatedCommandAndControl_Deprecated,
+    EnhancedPositionLocationReportingSystem,
+    PositionLocationReportingSystem,
+    SINCGARS,
+    HaveQuickI,
+    HaveQuickII,
+    HaveQuickIIA,
+    IntraFlightDataLink1,
+    IntraFlightDataLink2,
+    ImprovedDataModem,
+    AirForceApplicationProgramDevelopment,
+    CooperativeEngagementCapability,
+    ForwardAreaAirDefenseDataLink,
+    GroundBasedDataLink,
+    IntraVehicularInfoSystem,
+    MarineTacticalSystem,
+    TacticalFireDirectionSystem,
+    IntegratedBroadcastService,
+    AirborneInformationTransfer,
+    AdvancedTacticalAirborneReconnaissanceSystemDataLink,
+    BattleGroupPassiveHorizonExtensionSystemDataLink,
+    CommonHighBandwidthDataLink,
+    GuardrailInteroperableDataLink,
+    GuardrailCSS1DataLink,
+    GuardrailCSS2DataLink,
+    GuardrailCSS2MultiRoleDataLink,
+    GuardrailCSS2DirectAirtoSatelliteRelayDataLink,
+    LineofSightDataLinkImplementation,
+    LightweightCDL,
+    L52M,
+    RivetReach_RivetOwlDataLink,
+    SeniorSpan,
+    SeniorSpur,
+    SeniorStretch,
+    SeniorYearInteroperableDataLink,
+    SpaceCDL,
+    TR1modeMISTAirborneDataLink,
+    KubandSATCOMDataLinkImplementation,
+    MissionEquipmentControlDatalink,
+    RadarDataTransmittingSetDataLink,
+    SurveillanceandControlDataLink,
+    TacticalUAVVideo,
+    UHFSATCOMDataLinkImplementation,
+    TacticalCommonDataLink,
+    LowLevelAirPictureInterface,
+    WeaponsDataLink_AGM130,
+    AutomaticIdentificationSystem,
+    WeaponsDataLink_AIM120,
+    WeaponsDataLink_AIM9,
+    GC3 = 99U,
+    Link16StandardizedFormat,
+    Link16EnhancedDataRate,
+    JTIDS_MIDSNetDataLoad,
+    Link22,
+    AFIWCIADSCommunicationsLinks,
+    F22IntraFlightDataLink,
+    LBandSATCOM,
+    TSAFCommunicationsLink,
+    EnhancedSINCGARS7_3,
+    F35MultifunctionAdvancedDataLink,
+    CursoronTarget,
+    AllPurposeStructuredEurocontrolSurveillanceInformationExchange
+};
+```
+
+---
+
+## Values
+
+|Name|Description|
+|---:|---|
+|Other||
+|PADIL||
+|NATOLink1||
+|ATDL1||
+|Link11B||
+|SituationalAwarenessDataLink||
+|Link16LegacyFormat_JTIDS_TADILJ||
+|Link16LegacyFormat_JTIDS_FDL_TADILJ||
+|Link11A||
+|IJMS||
+|Link4A||
+|Link4C||
+|TIBS||
+|ATL||
+|ConstantSource||
+|AbbreviatedCommandandControl||
+|MILSTAR||
+|ATHS||
+|OTHGOLD||
+|TACELINT||
+|WeaponsDataLink_AWW13||
+|AbbreviatedCommandAndControl_Deprecated||
+|EnhancedPositionLocationReportingSystem||
+|PositionLocationReportingSystem||
+|SINCGARS||
+|HaveQuickI||
+|HaveQuickII||
+|HaveQuickIIA||
+|IntraFlightDataLink1||
+|IntraFlightDataLink2||
+|ImprovedDataModem||
+|AirForceApplicationProgramDevelopment||
+|CooperativeEngagementCapability||
+|ForwardAreaAirDefenseDataLink||
+|GroundBasedDataLink||
+|IntraVehicularInfoSystem||
+|MarineTacticalSystem||
+|TacticalFireDirectionSystem||
+|IntegratedBroadcastService||
+|AirborneInformationTransfer||
+|AdvancedTacticalAirborneReconnaissanceSystemDataLink||
+|BattleGroupPassiveHorizonExtensionSystemDataLink||
+|CommonHighBandwidthDataLink||
+|GuardrailInteroperableDataLink||
+|GuardrailCSS1DataLink||
+|GuardrailCSS2DataLink||
+|GuardrailCSS2MultiRoleDataLink||
+|GuardrailCSS2DirectAirtoSatelliteRelayDataLink||
+|LineofSightDataLinkImplementation||
+|LightweightCDL||
+|L52M||
+|RivetReach_RivetOwlDataLink||
+|SeniorSpan||
+|SeniorSpur||
+|SeniorStretch||
+|SeniorYearInteroperableDataLink||
+|SpaceCDL||
+|TR1modeMISTAirborneDataLink||
+|KubandSATCOMDataLinkImplementation||
+|MissionEquipmentControlDatalink||
+|RadarDataTransmittingSetDataLink||
+|SurveillanceandControlDataLink||
+|TacticalUAVVideo||
+|UHFSATCOMDataLinkImplementation||
+|TacticalCommonDataLink||
+|LowLevelAirPictureInterface||
+|WeaponsDataLink_AGM130||
+|AutomaticIdentificationSystem||
+|WeaponsDataLink_AIM120||
+|WeaponsDataLink_AIM9||
+|GC3||
+|Link16StandardizedFormat||
+|Link16EnhancedDataRate||
+|JTIDS_MIDSNetDataLoad||
+|Link22||
+|AFIWCIADSCommunicationsLinks||
+|F22IntraFlightDataLink||
+|LBandSATCOM||
+|TSAFCommunicationsLink||
+|EnhancedSINCGARS7_3||
+|F35MultifunctionAdvancedDataLink||
+|CursoronTarget||
+|AllPurposeStructuredEurocontrolSurveillanceInformationExchange||
+
+---

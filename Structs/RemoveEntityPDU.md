@@ -44,7 +44,7 @@ struct FRemoveEntityPDU
 
 |Return|Name|Description|
 |---:|---|---|
-||[SetupFromOpenDIS](#setupfromopendis)([DIS::RemoveEntityPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1RemoveEntityPdu.html)* PDUIn)|Converts an OpenDIS RemoveEntityPdu struct to an [FRemoveEntityPDU](#remove-entity-pdu) struct.|
+||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::RemoveEntityPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1RemoveEntityPdu.html)& RemoveEntityPDUIn)|Converts an OpenDIS RemoveEntityPdu struct to an [FRemoveEntityPDU](#remove-entity-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FRemoveEntityPDU](#remove-entity-pdu) struct to be sent out with a UDP send socket.|
 ||[ToOpenDIS](#toopendis)([DIS::RemoveEntityPdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1RemoveEntityPdu.html)& PDUOut)|Conversion to OpenDIS RemoveEntityPdu struct|
 
@@ -99,7 +99,7 @@ Default destructor.
 ```cpp
 void SetupFromOpenDIS
 (
-	DIS::RemoveEntityPdu* RemoveEntityPDUIn
+	const DIS::RemoveEntityPdu& RemoveEntityPDUIn
 )
 ```
 
@@ -116,6 +116,22 @@ Converts an OpenDIS RemoveEntityPdu struct to an [FRemoveEntityPDU](#remove-enti
 ### ToBytes
 
 ```cpp
+virtual TArray<uint8> ToBytes() override
+```
+
+Conversion to OpenDIS RemoveEntityPdu struct
+
+|Returns|
+|---|
+|An array of bytes containing the information from this [FRemoveEntityPDU](#remove-entity-pdu).|
+
+[Back to Top](#remove-entity-pdu)
+
+---
+
+### ToOpenDIS
+
+```cpp
 void ToOpenDIS
 (
 	DIS::RemoveEntityPdu& RemoveEntityPDUOut
@@ -127,22 +143,6 @@ Conversion to an array of bytes. Allows for an [FRemoveEntityPDU](#remove-entity
 |Parameter|Description|
 |---|---|
 |RemoveEntityPDUOut|The OpenDIS RemoveEntityPdu struct representation of this [FRemoveEntityPDU](#remove-entity-pdu).|
-
-[Back to Top](#remove-entity-pdu)
-
----
-
-### ToOpenDIS
-
-```cpp
-virtual TArray<uint8> ToBytes() override
-```
-
-Conversion to OpenDIS RemoveEntityPdu struct
-
-|Returns|
-|---|
-|An array of bytes containing the information from this [FRemoveEntityPDU](#remove-entity-pdu).|
 
 [Back to Top](#remove-entity-pdu)
 

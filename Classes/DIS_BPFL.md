@@ -11,8 +11,8 @@ class UDIS_BPFL
 
 * [glm/gtx/quaternion](https://glm.g-truc.net/0.9.0/api/a00184.html)
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
-* [DISEnumsAndStructs](DISEnumsAndStructs)
-* [PDUMasterInclude](PDUMasterInclude)
+* [DISEnumsAndStructs](./DISEnumsAndStructs)
+* [PDUMasterInclude](./PDUMasterInclude)
 * [Kismet/BlueprintFunctionLibrary](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Engine/Kismet/UBlueprintFunctionLibrary/)
 * [GeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)
 
@@ -32,54 +32,52 @@ None
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|
-|Public|Static|void|[ApplyHeadingPitchRollToNorthEastDownVector](#applyheadingpitchrolltonortheastdownvector)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Applies the given heading, pitch, and roll in degrees to the local East North Down vectors|
-|Private|Static|void|[ApplyHeadingPitchToNorthEastDownVector](#applyheadingpitchtonortheastdownvector)(const float HeadingDegrees, const float PitchDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
-|Private|Static|void|[ApplyRollToNorthEastDownVector](#applyrolltonortheastdownvector)(const float RollDegrees, const [FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
-|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight)(const [FLatLonHeightDouble](LatLonHeightDouble) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble)& OutEcef)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision|
-|Public|Static|void|[CalculateEcefXYZFromLatLonHeight](#calculateecefxyzfromlatlonheight-1)(const [FLatLonHeightFloat](LatLonHeightFloat) LatLonHeightDegreesMeters, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& OutECEF)|Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in floating point (32-bit) precision|
-|Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
-|Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiRadiansAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiRadians, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in radians at the given Latitude and Longitude|
-|Public|Static|void|[CalculateHeadingPitchRollRadiansFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrollradiansfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollRadians)|Calculates the Heading, Pitch, and Roll in radians from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
-|Public|Static|void|[CalculateHeadingPitchRollRadiansFromPsiThetaPhiRadiansAtLatLon](#calculateheadingpitchrollradiansfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiRadians, const float LatitudeDegrees, const float LongitudeDegrees, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollRadians)|Calculates the Heading, Pitch, and Roll in radians from the given DIS orientation values Psi, Theta, and Phi in radians at the given Latitude and Longitude|
-|Public|Static|void|[CalculateLatLonFromNorthEastDownVectors](#calculatelatlonfromnortheastdownvectors)([FNorthEastDown](NorthEastDown) NorthEastDownVectors, float& LatitudeDegrees, float& LongitudeDegrees)|Calculates the latitude and longitude at the given East, North, and Up vectors|
-|Public|Static|void|[CalculateLatLonHeightFromEcefXYZ](#calculatelatlonheightfromecefxyz-double)(const [FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble) Ecef, [FLatLonHeightDouble](LatLonHeightDouble)& OutLatLonHeightDegreesMeters)|Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Height (LLH) all in double (64-bit) precision|
-|Public|Static|void|[CalculateLatLonHeightFromEcefXYZ](#calculatelatlonheightfromecefxyz-float)(const [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat) Ecef, [FLatLonHeightFloat](LatLonHeightFloat)& OutLatLonHeightDegreesMeters)|Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Height (LLH) all in double (32-bit) precision|
-|Public|Static|void|[CalculateNorthEastDownVectorsFromLatLon](#calculatenortheastdownvectorsfromlatlon)(const float LatitudeDegrees, const float LongitudeDegrees, [FNorthEastDown](NorthEastDown)& OutNorthEastDownVectors)|Calculates the East, North, and Up vectors at given latitude and longitude|
-|Public|Static|void|[CalculatePsiThetaPhiDegreesFromHeadingPitchRollDegreesAtLatLon](#calculatepsithetaphidegreesfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiDegrees)|Calculates the DIS orientation values Psi, Theta, and Phi in degrees with the given Heading, Pitch, and Roll in degrees at the given Latitude and Longitude|
-|Public|Static|void|[CalculatePsiThetaPhiDegreesFromHeadingPitchRollRadiansAtLatLon](#calculatepsithetaphidegreesfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollRadians, const float LatitudeDegrees, const float LongitudeDegrees, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiDegrees)|Calculates the DIS orientation values Psi, Theta, and Phi in degrees with the given Heading, Pitch, and Roll in radians at the given Latitude and Longitude|
-|Public|Static|void|[CalculatePsiThetaPhiRadiansFromHeadingPitchRollDegreesAtLatLon](#calculatepsithetaphiradiansfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiRadians)|Calculates the DIS orientation values Psi, Theta, and Phi in radians with the given Heading, Pitch, and Roll in degrees at the given Latitude and Longitude|
-|Public|Static|void|[CalculatePsiThetaPhiRadiansFromHeadingPitchRollRadiansAtLatLon](#calculatepsithetaphiradiansfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollRadians, const float LatitudeDegrees, const float LongitudeDegrees, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiRadians)|Calculates the DIS orientation values Psi, Theta, and Phi in radians with the given Heading, Pitch, and Roll in radians at the given Latitude and Longitude|
-|Public|Static|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)|[ConvertNedAndEnu](#convertnedandenu-fmatrix)([FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/) StartingVectors)|Convert between North, East, Down and East, North, Up orientation representation using double values|
-|Public|Static|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)|[ConvertNedAndEnu](#convertnedandenu-glmdmat3)([glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0) StartingVectors)|Convert between North, East, Down and East, North, Up orientation representation using double values|
-|Public|Static|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)|[CreateNCrossXMatrix](#createncrossxmatrix-fvector)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NVector)|Creates a 4x4 n^x matrix used for creating a rotation matrix|
-|Public|Static|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)|[CreateNCrossXMatrix](#createncrossxmatrix-glmdmat3)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) NVector)|Creates a 3x3 n^x matrix used for creating a rotation matrix|
-|Private|Static|void|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)[CreateRotationMatrix](#createrotationmatrix-fmatrix)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, float ThetaRadians, [FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)& OutRotationMatrix)|Creates a 4x4 rotation matrix around the given axis of rotation rotating by Theta radians|
-|Private|Static|void|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)[CreateRotationMatrix](#createncrossxmatrix-glmdmat3)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, float ThetaRadians, [glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)& OutRotationMatrix)|Creates a 3x3 rotation matrix around the given axis of rotation rotating by Theta radians|
-|Public|Static|void|[GetEastNorthUpVectorsFromNorthEastDownVectors](#geteastnorthupvectorsfromnortheastdownvectors)([FNorthEastDown](NorthEastDown) NorthEastDownVectors, [FEastNorthUp](EastNorthUp)& EastNorthUpVectors)|Get the East, North, and Up vectors from the North, East, and Down vector struct|
-|Public|Statc|void|[GetEastNorthUpVectorsFromUnrealLocation](#geteastnorthupvectorsfromunreallocation)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FEastNorthUp](EastNorthUp) EastNorthUpVectors)|Gets the East, North, and Up vector representation of the given Unreal location|
-|Public|Static|void|[GetEcefXYZAndPsiThetaPhiDegreesFromUnreal](#getecefxyzandpsithetaphidegreesfromunreal)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& EcefXYZ, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiDegrees)|Gets the ECEF location and the Psi (Yaw), Theta (Pitch), and Phi (Roll) in degrees of the given Unreal rotation at the given Unreal location|
-|Public|Static|void|[GetEcefXYZAndPsiThetaPhiRadiansFromUnreal](#getecefxyzandpsithetaphiradiansfromunreal)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& EcefXYZ, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiRadians)|Gets the ECEF location and the Psi (Yaw), Theta (Pitch), and Phi (Roll) in radians of the given Unreal rotation at the given Unreal location|
-|Public|Static|void|[GetEcefXYZFromUnrealLocation](#getecefxyzfromunreallocation)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat)& ECEF)|Calculate the ECEF location of the given Unreal location|
-|Public|Static|void|[GetHeadingPitchRollFromUnrealRotation](#getheadingpitchrollfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FHeadingPitchRoll](HeadingPitchRoll)& HeadingPitchRollDegrees)|Gets the Heading, Pitch, and Roll in degrees of the given Unreal rotation at the given Unreal location|
-|Public|Static|void|[GetLatLonHeightFromUnrealLocation](#getlatlonheightfromunreallocation)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FLatLonHeightFloat](LatLonHeightFloat)& LatLonHeightDegreesMeters)|Calculate the latitude in degrees, longitude in degrees, and height in meters of the given Unreal location|
-|Public|Static|void|[GetNorthEastDownVectorsFromEastNorthUpVectors](#getnortheastdownvectorsfromeastnorthupvectors)([FEastNorthUp](EastNorthUp) EastNorthUpVectors, [FNorthEastDown](NorthEastDown)& NorthEastDownVectors)|Get the North, East, and Down vectors from the East, North, and Up vector struct|
-|Public|Static|void|[GetNorthEastDownVectorsFromUnrealLocation](#getnortheastdownvectorsfromunreallocation)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FNorthEastDown](NorthEastDown)& NorthEastDownVectors)|Gets the North, East, and Down vector representation of the given Unreal location|
-|Public|Static|void|[GetPsiThetaPhiDegreesFromUnrealRotation](#getpsithetaphidegreesfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiDegrees)|Gets the Psi (Yaw), Theta (Pitch), and Phi (Roll) in degrees of the given Unreal rotation at the given Unreal location|
-|Public|Static|void|[GetPsiThetaPhiRadiansFromUnrealRotation](#getpsithetaphiradiansfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FPsiThetaPhi](PsiThetaPhi)& PsiThetaPhiRadians)|Gets the Psi (Yaw), Theta (Pitch), and Phi (Roll) in radians of the given Unreal rotation at the given Unreal location|
-|Public|Static|void|[GetUnrealLocationAndOrientationFromEntityStatePdu](#getunreallocationandorientationfromentitystatepdu)(const [FEntityStatePDU](EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Gets the Unreal X, Y, Z coordinates and rotation from a DIS entity state PDU. Location values returned change depending on if GeoReferencing Subsystem is set to Flat Earth or Round Earth|
-|Public|Static|void|[GetUnrealLocationFromEcefXYZ](#getunreallocationfromecefxyz-double)(const [FEarthCenteredEarthFixedDouble](EarthCenteredEarthFixedDouble) EcefXYZ, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Get the Unreal location from the given ECEF XYZ location|
-|Public|Static|void|[GetUnrealLocationFromEcefXYZ](#getunreallocationfromecefxyz-float)(const [FEarthCenteredEarthFixedFloat](EarthCenteredEarthFixedFloat) EcefXYZ, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Get the Unreal location from the given ECEF XYZ location|
-|Public|Static|void|[GetUnrealLocationFromEntityStatePdu](#getunreallocationfromentitystatepdu)(const [FEntityStatePDU](EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Gets the Unreal X, Y, Z coordinates of the entity from the given ECEF values in the DIS entity state pdu. Values returned change depending on if GeoReferencing Subsystem is set to Flat Earth or Round Earth|
-|Public|Static|void|[GetUnrealLocationFromLatLonHeight](#getunreallocationfromlatlonheight)(const [FLatLonHeightFloat](LatLonHeightFloat) LatLonHeightDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Get the Unreal location from the given latitude in degrees, longitude in degrees, and height in meters location|
-|Public|Static|void|[GetUnrealRotationFromEntityStatePdu](#getunrealrotationfromentitystatepdu)(const [FEntityStatePDU](EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Gets Unreal rotation from a DIS entity state PDU|
-|Public|Static|void|[GetUnrealRotationFromHeadingPitchRollDegreesAtLatLon](#getunrealrotationfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Heading, Pitch, Roll rotation in degrees|
-|Public|Static|void|[GetUnrealRotationFromHeadingPitchRollRadiansAtLatLon](#getunrealrotationfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](HeadingPitchRoll) HeadingPitchRollRadians, const float LatitudeDegrees, const float LongitudeDegrees, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Heading, Pitch, Roll rotation in radians|
-|Public|Static|void|[GetUnrealRotationFromPsiThetaPhiDegreesAtLatLon](#getunrealrotationfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiDegrees, const float LatitudeDegrees, const float LongitudeDegrees, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Psi, Theta, Phi rotation in degrees|
-|Public|Static|void|[GetUnrealRotationFromPsiThetaPhiRadiansAtLatLon](#getunrealrotationfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](PsiThetaPhi) PsiThetaPhiRadians, const float LatitudeDegrees, const float LongitudeDegrees, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Psi, Theta, Phi rotation in radians|
-|Public|Static|void|[RotateVectorAroundAxisByDegrees](#rotatevectoraroundaxisbydegrees-fvector)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) VectorToRotate, float ThetaDegrees, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta degrees|
-|Public|Static|void|[RotateVectorAroundAxisByDegrees](#rotatevectoraroundaxisbydegrees-glmdvec3)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) VectorToRotate, float ThetaDegrees,[glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta degrees|
-|Public|Static|void|[RotateVectorAroundAxisByRadians](#rotatevectoraroundaxisbyradians-fvector)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) VectorToRotate, float ThetaRadians, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta radians|
-|Public|Static|void|[RotateVectorAroundAxisByRadians](#rotatevectoraroundaxisbyradians-glmdvec3)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) VectorToRotate, double ThetaRadians, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta radians|
+|Public|Static|void|[ApplyHeadingPitchRollToNorthEastDownVector](#applyheadingpitchrolltonortheastdownvector)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollDegrees, const [FNorthEastDown](../Structs/NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Applies the given heading, pitch, and roll in degrees to the local East North Down vectors|
+|Private|Static|void|[ApplyHeadingPitchToNorthEastDownVector](#applyheadingpitchtonortheastdownvector)(const float HeadingDegrees, const float PitchDegrees, const [FNorthEastDown](../Structs/NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
+|Private|Static|void|[ApplyRollToNorthEastDownVector](#applyrolltonortheastdownvector)(const float RollDegrees, const [FNorthEastDown](../Structs/NorthEastDown) NorthEastDownVectors, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutX, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutY, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutZ)|Rotates the given East, North, and Up vectors by the given Heading and Pitch|
+|Public|Static|void|[CalculateEcefXYZFromLatLonAltitude](#calculateecefxyzfromlatlonaltitude)(const [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutEcef)|Converts Latitude, Longitude, and Altitude (LLA) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision|
+|Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FHeadingPitchRoll](../Structs/HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
+|Public|Static|void|[CalculateHeadingPitchRollDegreesFromPsiThetaPhiRadiansAtLatLon](#calculateheadingpitchrolldegreesfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FHeadingPitchRoll](../Structs/HeadingPitchRoll)& HeadingPitchRollDegrees)|Calculates the Heading, Pitch, and Roll in degrees from the given DIS orientation values Psi, Theta, and Phi in radians at the given Latitude and Longitude|
+|Public|Static|void|[CalculateHeadingPitchRollRadiansFromPsiThetaPhiDegreesAtLatLon](#calculateheadingpitchrollradiansfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FHeadingPitchRoll](../Structs/HeadingPitchRoll)& HeadingPitchRollRadians)|Calculates the Heading, Pitch, and Roll in radians from the given DIS orientation values Psi, Theta, and Phi in degrees at the given Latitude and Longitude|
+|Public|Static|void|[CalculateHeadingPitchRollRadiansFromPsiThetaPhiRadiansAtLatLon](#calculateheadingpitchrollradiansfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FHeadingPitchRoll](../Structs/HeadingPitchRoll)& HeadingPitchRollRadians)|Calculates the Heading, Pitch, and Roll in radians from the given DIS orientation values Psi, Theta, and Phi in radians at the given Latitude and Longitude|
+|Public|Static|void|[CalculateLatLonFromNorthEastDownVectors](#calculatelatlonfromnortheastdownvectors)([FNorthEastDown](../Structs/NorthEastDown) NorthEastDownVectors, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates)& LatLonAltDegreesMeters)|Calculates the latitude and longitude at the given East, North, and Up vectors|
+|Public|Static|bool|[CalculateLatLonAltitudeFromEcefXYZ](#calculatelatlonaltitudefromecefxyz)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) Ecef, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates)& OutLatLonAltDegreesMeters)|Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Altitude (LLA) all in double (64-bit) precision|
+|Public|Static|void|[CalculateNorthEastDownVectorsFromLatLon](#calculatenortheastdownvectorsfromlatlon)([FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FNorthEastDown](../Structs/NorthEastDown)& OutNorthEastDownVectors)|Calculates the East, North, and Up vectors at given latitude and longitude|
+|Public|Static|void|[CalculatePsiThetaPhiDegreesFromHeadingPitchRollDegreesAtLatLon](#calculatepsithetaphidegreesfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiDegrees)|Calculates the DIS orientation values Psi, Theta, and Phi in degrees with the given Heading, Pitch, and Roll in degrees at the given Latitude and Longitude|
+|Public|Static|void|[CalculatePsiThetaPhiDegreesFromHeadingPitchRollRadiansAtLatLon](#calculatepsithetaphidegreesfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiDegrees)|Calculates the DIS orientation values Psi, Theta, and Phi in degrees with the given Heading, Pitch, and Roll in radians at the given Latitude and Longitude|
+|Public|Static|void|[CalculatePsiThetaPhiRadiansFromHeadingPitchRollDegreesAtLatLon](#calculatepsithetaphiradiansfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiRadians)|Calculates the DIS orientation values Psi, Theta, and Phi in radians with the given Heading, Pitch, and Roll in degrees at the given Latitude and Longitude|
+|Public|Static|void|[CalculatePsiThetaPhiRadiansFromHeadingPitchRollRadiansAtLatLon](#calculatepsithetaphiradiansfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiRadians)|Calculates the DIS orientation values Psi, Theta, and Phi in radians with the given Heading, Pitch, and Roll in radians at the given Latitude and Longitude|
+|Public|Static|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)|[ConvertNedAndEnu](#convertnedandenu)([FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/) StartingVectors)|Convert between North, East, Down and East, North, Up orientation representation using double values|
+|Public|Static|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)|[ConvertNedAndEnu](#convertnedandenu-1)([glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0) StartingVectors)|Convert between North, East, Down and East, North, Up orientation representation using double values|
+|Public|Static|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)|[CreateNCrossXMatrix](#createncrossxmatrix)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) NVector)|Creates a 4x4 n^x matrix used for creating a rotation matrix|
+|Public|Static|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)|[CreateNCrossXMatrix](#createncrossxmatrix-1)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) NVector)|Creates a 3x3 n^x matrix used for creating a rotation matrix|
+|Private|Static|[FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)|[CreateRotationMatrix](#createrotationmatrix)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, float ThetaRadians, [FMatrix](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FMatrix/Determinant/)& OutRotationMatrix)|Creates a 4x4 rotation matrix around the given axis of rotation rotating by Theta radians|
+|Private|Static|[glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)|[CreateRotationMatrix](#createrotationmatrix-1)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, float ThetaRadians, [glm::dmat3](https://glm.g-truc.net/0.9.0/api/a00114.html#a92c12ba0463edf4aa5d6d0e506591cf0)& OutRotationMatrix)|Creates a 3x3 rotation matrix around the given axis of rotation rotating by Theta radians|
+|Public|Static|void|[GetEastNorthUpVectorsFromNorthEastDownVectors](#geteastnorthupvectorsfromnortheastdownvectors)([FNorthEastDown](../Structs/NorthEastDown) NorthEastDownVectors, [FEastNorthUp](../Structs/EastNorthUp)& EastNorthUpVectors)|Get the East, North, and Up vectors from the North, East, and Down vector struct|
+|Public|Statc|void|[GetEastNorthUpVectorsFromUnrealLocation](#geteastnorthupvectorsfromunreallocation)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FEastNorthUp](../Structs/EastNorthUp) EastNorthUpVectors)|Gets the East, North, and Up vector representation of the given Unreal location|
+|Public|Static|void|[GetEcefXYZAndPsiThetaPhiDegreesFromUnreal](#getecefxyzandpsithetaphidegreesfromunreal)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& EcefXYZ, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiDegrees)|Gets the ECEF location and the Psi (Yaw), Theta (Pitch), and Phi (Roll) in degrees of the given Unreal rotation at the given Unreal location|
+|Public|Static|void|[GetEcefXYZAndPsiThetaPhiRadiansFromUnreal](#getecefxyzandpsithetaphiradiansfromunreal)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& EcefXYZ, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiRadians)|Gets the ECEF location and the Psi (Yaw), Theta (Pitch), and Phi (Roll) in radians of the given Unreal rotation at the given Unreal location|
+|Public|Static|void|[GetEcefXYZFromUnrealLocation](#getecefxyzfromunreallocation)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& ECEF)|Calculate the ECEF location of the given Unreal location|
+|Public|Static|void|[GetHeadingPitchRollFromUnrealRotation](#getheadingpitchrollfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FHeadingPitchRoll](../Structs/HeadingPitchRoll)& HeadingPitchRollDegrees)|Gets the Heading, Pitch, and Roll in degrees of the given Unreal rotation at the given Unreal location|
+|Public|Static|void|[GetLatLonAltitudeFromUnrealLocation](#getlatlonaltitudefromunreallocation)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates)& LatLonAltDegreesMeters)|Calculate the latitude in degrees, longitude in degrees, and altitude in meters of the given Unreal location|
+|Public|Static|void|[GetNEDVectorRotationOffset](#getnedvectorrotationoffset)(const [FNorthEastDown](../Structs/NorthEastDown) StartNEDVectors, const [FNorthEastDown](../Structs/NorthEastDown) DestinationNEDVectors, double& RollOffset, double& PitchOffset, double& YawOffset)|Gets the rotational offset between the two given NED vectors|
+|Public|Static|void|[GetNorthEastDownVectorsFromEastNorthUpVectors](#getnortheastdownvectorsfromeastnorthupvectors)([FEastNorthUp](../Structs/EastNorthUp) EastNorthUpVectors, [FNorthEastDown](../Structs/NorthEastDown)& NorthEastDownVectors)|Get the North, East, and Down vectors from the East, North, and Up vector struct|
+|Public|Static|void|[GetNorthEastDownVectorsFromUnrealLocation](#getnortheastdownvectorsfromunreallocation)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FNorthEastDown](../Structs/NorthEastDown)& NorthEastDownVectors)|Gets the North, East, and Down vector representation of the given Unreal location|
+|Public|Static|void|[GetPsiThetaPhiDegreesFromUnrealRotation](#getpsithetaphidegreesfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiDegrees)|Gets the Psi (Yaw), Theta (Pitch), and Phi (Roll) in degrees of the given Unreal rotation at the given Unreal location|
+|Public|Static|void|[GetPsiThetaPhiRadiansFromUnrealRotation](#getpsithetaphiradiansfromunrealrotation)(const [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/) UnrealRotation, const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) UnrealLocation, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FPsiThetaPhi](../Structs/PsiThetaPhi)& PsiThetaPhiRadians)|Gets the Psi (Yaw), Theta (Pitch), and Phi (Roll) in radians of the given Unreal rotation at the given Unreal location|
+|Public|Static|void|[GetUnrealLocationAndRotationFromEntityStatePdu](#getunreallocationandrotationfromentitystatepdu)(const [FEntityStatePDU](../Structs/EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Gets the Unreal X, Y, Z coordinates and rotation from a DIS entity state PDU. Location values returned change depending on if GeoReferencing Subsystem is set to Flat Earth or Round Earth|
+|Public|Static|void|[GetUnrealLocationFromEcefXYZ](#getunreallocationfromecefxyz)(const [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) EcefXYZ, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Get the Unreal location from the given ECEF XYZ location|
+|Public|Static|void|[GetUnrealLocationFromEntityStatePdu](#getunreallocationfromentitystatepdu)(const [FEntityStatePDU](../Structs/EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Gets the Unreal X, Y, Z coordinates of the entity from the given ECEF values in the DIS entity state pdu. Values returned change depending on if GeoReferencing Subsystem is set to Flat Earth or Round Earth|
+|Public|Static|void|[GetUnrealLocationFromLatLonAltitude](#getunreallocationfromlatlonaltitude)(const [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& UnrealLocation)|Get the Unreal location from the given latitude in degrees, longitude in degrees, and altitude in meters location|
+|Public|Static|void|[GetUnrealRotationFromEntityStatePdu](#getunrealrotationfromentitystatepdu)(const [FEntityStatePDU](../Structs/EntityStatePDU) EntityStatePdu, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Gets Unreal rotation from a DIS entity state PDU|
+|Public|Static|void|[GetUnrealRotationFromHeadingPitchRollDegreesAtLatLon](#getunrealrotationfromheadingpitchrolldegreesatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Heading, Pitch, Roll rotation in degrees|
+|Public|Static|void|[GetUnrealRotationFromHeadingPitchRollRadiansAtLatLon](#getunrealrotationfromheadingpitchrollradiansatlatlon)(const [FHeadingPitchRoll](../Structs/HeadingPitchRoll) HeadingPitchRollRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Heading, Pitch, Roll rotation in radians|
+|Public|Static|void|[GetUnrealRotationFromPsiThetaPhiDegreesAtLatLon](#getunrealrotationfrompsithetaphidegreesatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiDegrees, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Psi, Theta, Phi rotation in degrees|
+|Public|Static|void|[GetUnrealRotationFromPsiThetaPhiRadiansAtLatLon](#getunrealrotationfrompsithetaphiradiansatlatlon)(const [FPsiThetaPhi](../Structs/PsiThetaPhi) PsiThetaPhiRadians, [FGeographicCoordinates](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/GeographicCoordinates?application_version=4.27#unreal.GeographicCoordinates) LatLonAltDegreesMeters, [AGeoReferencingSystem](https://docs.unrealengine.com/5.1/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)* GeoReferencingSystem, [FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/__ctor/)& UnrealRotation)|Get the Unreal rotation from the given Psi, Theta, Phi rotation in radians|
+|Public|Static|void|[RotateVectorAroundAxisByDegrees](#rotatevectoraroundaxisbydegrees)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) VectorToRotate, float ThetaDegrees, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta degrees|
+|Public|Static|void|[RotateVectorAroundAxisByDegrees](#rotatevectoraroundaxisbydegrees-1)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) VectorToRotate, float ThetaDegrees,[glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta degrees|
+|Public|Static|void|[RotateVectorAroundAxisByRadians](#rotatevectoraroundaxisbyradians)([FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) VectorToRotate, float ThetaRadians, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/) AxisVector, [FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta radians|
+|Public|Static|void|[RotateVectorAroundAxisByRadians](#rotatevectoraroundaxisbyradians-1)([glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) VectorToRotate, double ThetaRadians, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218) AxisVector, [glm::dvec3](https://glm.g-truc.net/0.9.0/api/a00114.html#a0f0fcb7b631cbbac4341badb01d84218)& OutRotatedVector)|Rotates the vector VectorToRotate around given axis AxisVector by Theta radians|
 
 [Back to Top](#dis-bpfl)
 
@@ -108,9 +106,9 @@ Category: `GRILL DIS|Unit Conversions`
 |---|---|
 |HeadingPitchRollDegrees|The degrees from North of the facing direction (heading), the degrees rotated about the local Y axis (pitch), and the degrees rotated about the local X axis (roll)|
 |NorthEastDownVectors|The vectors pointing to the North, to the East, and toward the center of the Earth|
-|OutX|The x axis (forward) vector with the heading and pitch applied|
-|OutY|The y axis (right) vector with the heading and pitch applied|
-|OutZ|The z axis (down) vector with the heading and pitch applied|
+|OutX|The x axis (forward) vector with the heading, pitch, and roll applied|
+|OutY|The y axis (right) vector with the heading, pitch, and roll applied|
+|OutZ|The z axis (down) vector with the heading, pitch, and roll applied|
 
 [Back to Top](#dis-bpfl)
 
@@ -158,59 +156,36 @@ private static void ApplyRollToNorthEastDownVector
 )
 ```
 
-Rotates the given East, North, and Up vectors by the given Heading and Pitch.
+Rotates the given East, North, and Up vectors by the given roll.
 
 |Parameter|Description|
 |---|---|
 |RollDegrees|The degrees rotated about the local X axis (tilt left and right)|
 |NorthEastDownVectors|The vectors pointing to the North, to the East, and toward the center of the Earth|
-|OutX|The x axis (forward) vector with the heading and pitch applied|
-|OutY|The y axis (right) vector with the heading and pitch applied|
-|OutZ|the z axis (up) vector with the heading and pitch applied|
+|OutX|The x axis (forward) vector with the roll applied|
+|OutY|The y axis (right) vector with the roll applied|
+|OutZ|the z axis (up) vector with the roll applied|
 
 [Back to Top](#dis-bpfl)
 
 ---
 
-### CalculateEcefXYZFromLatLonHeight
+### CalculateEcefXYZFromLatLonAltitude
 
 ```cpp
-public static void CalculateEcefXYZFromLatLonHeight
+public static void CalculateEcefXYZFromLatLonAltitude
 (
-    const FLatLonHeightDouble LatLonHeightDegreesMeters,
+    const FGeographicCoordinates LatLonAltDegreesMeters,
     FEarthCenteredEarthFixedDouble& OutEcef
 )
 ```
 
-Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision.
+Converts Latitude, Longitude, and Altitude (LLA) to DIS X, Y, Z coordinates (ECEF) all in double (64-bit) precision.
 
 |Parameter|Description|
 |---|---|
-|LatLonHeightDegreesMeters|The latitude in degrees, longitude in degrees, and height in meters|
+|LatLonAltDegreesMeters|The latitude in degrees, longitude in degrees, and altitude in meters|
 |OutEcef|The converted ECEF location|
-
-[Back to Top](#dis-bpfl)
-
----
-
-### CalculateEcefXYZFromLatLonHeight
-
-```cpp
-public static void CalculateEcefXYZFromLatLonHeight
-(
-    const FLatLonHeightFloat LatLonHeightDegreesMeters,
-    FEarthCenteredEarthFixedFloat& OutECEF
-)
-```
-
-Converts Latitude, Longitude, and Height (LLH) to DIS X, Y, Z coordinates (ECEF) all in floating point (32-bit) precision.
-
-Category: `GRILL DIS|Unit Conversions`
-
-|Parameter|Description|
-|---|---|
-|LatLonHeightDegreesMeters|The latitude in degrees, longitude in degrees, and height in meters|
-|OutECEF|The converted ECEF location in double|
 
 [Back to Top](#dis-bpfl)
 
@@ -222,8 +197,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculateHeadingPitchRollDegreesFromPsiThetaPhiDegreesAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FHeadingPitchRoll& HeadingPitchRollDegrees
 )
 ```
@@ -235,8 +209,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiDegrees|The rotation about the Z axis in degrees (Psi),the rotation about the Y axis in degrees (Theta), the rotation about the X axis in degrees (Phi)|
-|LatitudeDegrees|The target latitude given in degrees|
-|LongitudeDegrees|The target longitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |HeadingPitchRollDegrees|The degrees from North of the facing direction (heading), the degrees rotated about the local Y axis (pitch), and the degrees rotated about the local X axis (roll)|
 
 [Back to Top](#dis-bpfl)
@@ -249,8 +222,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculateHeadingPitchRollDegreesFromPsiThetaPhiRadiansAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FHeadingPitchRoll& HeadingPitchRollDegrees
 )
 ```
@@ -262,8 +234,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiRadians|The rotation about the Z axis in radians (Psi),the rotation about the Y axis in radians (Theta), the rotation about the X axis in radians (Phi)|
-|LatitudeDegrees|The target latitude given in degrees|
-|LongitudeDegrees|The target longitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |HeadingPitchRollDegrees|The degrees from North of the facing direction (heading), the degrees rotated about the local Y axis (pitch), and the degrees rotated about the local X axis (roll)|
 
 [Back to Top](#dis-bpfl)
@@ -276,8 +247,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculateHeadingPitchRollRadiansFromPsiThetaPhiDegreesAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FHeadingPitchRoll& HeadingPitchRollRadians
 )
 ```
@@ -289,7 +259,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiDegrees|The rotation about the Z axis in degrees (Psi),the rotation about the Y axis in degrees (Theta), the rotation about the X axis in degrees (Phi)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |HeadingPitchRollRadians|The radians from North of the facing direction (heading), the radians rotated about the local Y axis (pitch), and the radians rotated about the local X axis (roll)|
 
@@ -303,8 +273,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculateHeadingPitchRollRadiansFromPsiThetaPhiRadiansAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FHeadingPitchRoll& HeadingPitchRollRadians
 )
 ```
@@ -316,7 +285,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiRadians|The rotation about the Z axis in radians (Psi),the rotation about the Y axis in radians (Theta), the rotation about the X axis in radians (Phi)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |HeadingPitchRollRadians|The radians from North of the facing direction (heading), the radians rotated about the local Y axis (pitch), and the radians rotated about the local X axis (roll)|
 
@@ -342,52 +311,33 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |NorthEastDownVectors|The vectors pointing to the North, to the East, and toward the center of the Earth|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 
 [Back to Top](#dis-bpfl)
 
 ---
 
-### CalculateLatLonHeightFromEcefXYZ
+### CalculateLatLonAltitudeFromEcefXYZ
 
 ```cpp
-public static void CalculateLatLonHeightFromEcefXYZ
+public static bool CalculateLatLonAltitudeFromEcefXYZ
 (
-    const FEarthCenteredEarthFixedDouble Ecef,
-    FLatLonHeightDouble& OutLatLonHeightDegreesMeters
+    const FVector Ecef,
+    FGeographicCoordinates& OutLatLonAltDegressMeters
 )
 ```
 
-Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Height (LLH) all in double (64-bit) precision.
+Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Altitude (LLA) all in double (64-bit) precision.
 
 |Parameter|Description|
 |---|---|
 |Ecef|The ECEF location|
-|OutLatLonHeightDegreesMeters|The converted latitude in degrees, longitude in degrees, and height in meters|
+|OutLatLonAltDegressMeters|The converted latitude in degrees, longitude in degrees, and altitude in meters|
 
-[Back to Top](#dis-bpfl)
-
----
-
-### CalculateLatLonHeightFromEcefXYZ
-
-```cpp
-public static void CalculateLatLonHeightFromEcefXYZ
-(
-    const FEarthCenteredEarthFixedFloat Ecef,
-    FLatLonHeightFloat& OutLatLonHeightDegreesMeters
-)
-```
-
-Converts DIS X, Y, Z coordinates (ECEF) to Latitude, Longitude, and Height (LLH) all in double (32-bit) precision.
-
-Category: `GRILL DIS|Unit Conversions`
-
-|Parameter|Description|
-|---|---|
-|Ecef|The ECEF location|
-|OutLatLonHeightDegreesMeters|The converted latitude in degrees, longitude in degrees, and height in meters|
+|Returns|
+|---|
+|Whether or not the calculation was successful. Will only be unsuccessful if the given ECEF coordinates result in a NaN calculation.|
 
 [Back to Top](#dis-bpfl)
 
@@ -398,8 +348,7 @@ Category: `GRILL DIS|Unit Conversions`
 ```cpp
 public static void CalculateNorthEastDownVectorsFromLatLon
 (
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FNorthEastDown& OutNorthEastDownVectors
 )
 ```
@@ -410,7 +359,7 @@ Category: `GRILL DIS|Unit Conversions`
 
 |Parameter|Description|
 |---|---|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |OutNorthEastDownVectors|The local vectors pointing North, pointing East, and toward the center of the Earth at the given latitude and longitude|
 
@@ -424,8 +373,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculatePsiThetaPhiDegreesFromHeadingPitchRollDegreesAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FPsiThetaPhi& PsiThetaPhiDegrees
 )
 ```
@@ -437,7 +385,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollDegrees|The degrees from North of the facing direction (heading), the degrees rotated about the local Y axis (pitch), and the degrees rotated about the local X axis (roll)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |PsiThetaPhiDegrees|The rotation about the Z axis in degrees (Psi),the rotation about the Y axis in degrees (Theta), the rotation about the X axis in degrees (Phi)|
 
@@ -451,8 +399,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculatePsiThetaPhiDegreesFromHeadingPitchRollRadiansAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FPsiThetaPhi& PsiThetaPhiDegrees
 )
 ```
@@ -464,7 +411,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollRadians|The radians from North of the facing direction (heading), the radians rotated about the local Y axis (pitch), and the radians rotated about the local X axis (roll)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |PsiThetaPhiDegrees|The rotation about the Z axis in degrees (Psi),the rotation about the Y axis in degrees (Theta), the rotation about the X axis in degrees (Phi)|
 
@@ -478,8 +425,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculatePsiThetaPhiRadiansFromHeadingPitchRollDegreesAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FPsiThetaPhi& PsiThetaPhiRadians
 )
 ```
@@ -491,7 +437,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollDegrees|The degrees from North of the facing direction (heading), the degrees rotated about the local Y axis (pitch), and the degrees rotated about the local X axis (roll)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |PsiThetaPhiRadians|The rotation about the Z axis in radians (Psi),the rotation about the Y axis in radians (Theta), the rotation about the X axis in radians (Phi)|
 
@@ -505,8 +451,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void CalculatePsiThetaPhiRadiansFromHeadingPitchRollRadiansAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     FPsiThetaPhi& PsiThetaPhiRadians
 )
 ```
@@ -518,7 +463,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollRadians|The radians from North of the facing direction (heading), the radians rotated about the local Y axis (pitch), and the radians rotated about the local X axis (roll)|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |PsiThetaPhiRadians|The rotation about the Z axis in radians (Psi),the rotation about the Y axis in radians (Theta), the rotation about the X axis in radians (Phi)|
 
@@ -822,26 +767,55 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### GetLatLonHeightFromUnrealLocation
+### GetLatLonAltitudeFromUnrealLocation
 
 ```cpp
-public static void GetLatLonHeightFromUnrealLocation
+public static void GetLatLonAltitudeFromUnrealLocation
 (
     const FVector UnrealLocation,
     AGeoReferencingSystem* GeoReferencingSystem,
-    FLatLonHeightFloat& LatLonHeightDegreesMeters
+    FGeographicCoordinates & LatLonAltDegreesMeters
 )
 ```
 
-Calculate the latitude in degrees, longitude in degrees, and height in meters of the given Unreal location.
+Calculate the latitude in degrees, longitude in degrees, and altitude in meters of the given Unreal location.
 
 Category: `GRILL DIS|Unit Conversions`
 
 |Parameter|Description|
 |---|---|
-|UnrealLocation|The Unreal location to convert to latitude, longitude, height|
+|UnrealLocation|The Unreal location to convert to latitude, longitude, altitude|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
-|LatLonHeightDegreesMeters|The latitude in degrees, longitude in degrees, and height in meters of the given Unreal location|
+|LatLonAltDegreesMeters|The latitude in degrees, longitude in degrees, and altitude in meters of the given Unreal location|
+
+[Back to Top](#dis-bpfl)
+
+---
+
+### GetNEDVectorRotationOffset
+
+```cpp
+public static void GetNEDVectorRotationOffset
+(
+    const FNorthEastDown StartNEDVectors,
+    const FNorthEastDown DestinationNEDVectors,
+    double& RollOffset,
+    double& PitchOffset,
+    double& YawOffset
+)
+```
+
+Gets the rotational offset between the two given NED vectors
+
+Category: `GRILL DIS|Unit Conversions`
+
+|Parameter|Description|
+|---|---|
+|StartNEDVectors|The North, East, Down vectors of the starting location|
+|DestinationNEDVectors|The North, East, Down vectors of the destination location|
+|RollOffset|The Unreal Engine Roll offset in degrees to go from the origin to the destination|
+|PitchOffset|The Unreal Engine Pitch offset in degrees to go from the origin to the destination|
+|YawOffset|The Unreal Engine Yaw offset in degrees to go from the origin to the destination|
 
 [Back to Top](#dis-bpfl)
 
@@ -946,10 +920,10 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### GetUnrealLocationAndOrientationFromEntityStatePdu
+### GetUnrealLocationAndRotationFromEntityStatePdu
 
 ```cpp
-public static void GetUnrealLocationAndOrientationFromEntityStatePdu
+public static void GetUnrealLocationAndRotationFromEntityStatePdu
 (
     const FEntityStatePDU EntityStatePdu,
     AGeoReferencingSystem* GeoReferencingSystem,
@@ -996,31 +970,6 @@ Get the Unreal location from the given ECEF XYZ location.
 
 ---
 
-### GetUnrealLocationFromEcefXYZ
-
-```cpp
-public static void GetUnrealLocationFromEcefXYZ
-(
-    const FEarthCenteredEarthFixedFloat EcefXYZ,
-    AGeoReferencingSystem* GeoReferencingSystem,
-    FVector& UnrealLocation
-)
-```
-
-Get the Unreal location from the given ECEF XYZ location.
-
-Category: `GRILL DIS|Unit Conversions`
-
-|Parameter|Description|
-|---|---|
-|EcefXYZ|The ECEF XYZ location to get the Unreal location from|
-|GeoReferencingSystem|The GeoReferencing Subsystem reference|
-|UnrealLocation|The Unreal location of the given ECEF XYZ location|
-
-[Back to Top](#dis-bpfl)
-
----
-
 ### GetUnrealLocationFromEntityStatePdu
 
 ```cpp
@@ -1046,24 +995,24 @@ Category: `GRILL DIS|Unit Conversions`
 
 ---
 
-### GetUnrealLocationFromLatLonHeight
+### GetUnrealLocationFromLatLonAltitude
 
 ```cpp
-public static void GetUnrealLocationFromLatLonHeight
+public static void GetUnrealLocationFromLatLonAltitude
 (
-    const FLatLonHeightFloat LatLonHeightDegreesMeters,
+    const FGeographicCoordinates  LatLonAltDegreesMeters,
     AGeoReferencingSystem* GeoReferencingSystem,
     FVector& UnrealLocation
 )
 ```
 
-Get the Unreal location from the given latitude in degrees, longitude in degrees, and height in meters location.
+Get the Unreal location from the given latitude in degrees, longitude in degrees, and altitude in meters location.
 
 Category: `GRILL DIS|Unit Conversions`
 
 |Parameter|Description|
 |---|---|
-|LatLonHeightDegreesMeters|The LLH location to get the Unreal location from|
+|LatLonAltDegreesMeters|The LLH location to get the Unreal location from|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
 |UnrealLocation|The Unreal location of the given LLH location|
 
@@ -1102,8 +1051,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void GetUnrealRotationFromHeadingPitchRollDegreesAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     AGeoReferencingSystem* GeoReferencingSystem,
     FRotator& UnrealRotation
 )
@@ -1116,7 +1064,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollDegrees|The Heading, Pitch, Roll rotation in degrees to get the Unreal rotation from|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
 |UnrealRotation|The Unreal rotation of the given Heading, Pitch, Roll rotation|
@@ -1131,8 +1079,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void GetUnrealRotationFromHeadingPitchRollRadiansAtLatLon
 (
     const FHeadingPitchRoll HeadingPitchRollRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     AGeoReferencingSystem* GeoReferencingSystem,
     FRotator& UnrealRotation
 )
@@ -1145,7 +1092,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |HeadingPitchRollRadians|The Heading, Pitch, Roll rotation in radians to get the Unreal rotation from|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
 |UnrealRotation|The Unreal rotation of the given Heading, Pitch, Roll rotation|
@@ -1160,8 +1107,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void GetUnrealRotationFromPsiThetaPhiDegreesAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiDegrees,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     AGeoReferencingSystem* GeoReferencingSystem,
     FRotator& UnrealRotation
 )
@@ -1174,7 +1120,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiDegrees|The Psi, Theta, Phi rotation in degrees to get the Unreal rotation from|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
 |UnrealRotation|The Unreal rotation of the given Psi, Theta, Phi rotation|
@@ -1189,8 +1135,7 @@ Category: `GRILL DIS|Unit Conversions`
 public static void GetUnrealRotationFromPsiThetaPhiRadiansAtLatLon
 (
     const FPsiThetaPhi PsiThetaPhiRadians,
-    const float LatitudeDegrees,
-    const float LongitudeDegrees,
+    FGeographicCoordinates LatLonAltDegreesMeters,
     AGeoReferencingSystem* GeoReferencingSystem,
     FRotator& UnrealRotation
 )
@@ -1203,7 +1148,7 @@ Category: `GRILL DIS|Unit Conversions`
 |Parameter|Description|
 |---|---|
 |PsiThetaPhiRadians|The Psi, Theta, Phi rotation in radians to get the Unreal rotation from|
-|LatitudeDegrees|The target latitude given in degrees|
+|LatLonAltDegreesMeters|The target latitude given in degrees, longitude given in degrees, and altitude given in meters|
 |LongitudeDegrees|The target longitude given in degrees|
 |GeoReferencingSystem|The GeoReferencing Subsystem reference|
 |UnrealRotation|The Unreal rotation of the given Psi, Theta, Phi rotation|
