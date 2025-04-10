@@ -45,31 +45,31 @@ None
 
 |Type|Name|Description|
 |---|---|---|
-|uint8|[EBeamFunction](../Enums/BeamFunction)|This field shall specify the function of a particular beam. This field shall be represented by an 8-bit enumeration|
-|uint8|[EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm)|Algorithm to use in computing dead reckoning|
-|uint8|[EDetonationResult](../Enums/DetonationResult)|The result of a detonation|
-|uint8|[EDISCullingMode](../Enums/DISCullingMode)|Type of entity culling to perform|
-|uint8|[EEmitterSystemFunction](../Enums/EmitterSystemFunction)|This field shall specify the function for a particular emitter. This field is intended to help receiving entities determine if the Electromagnetic Emission PDU is of interest to the systems simulated by that entity. This field shall be represented by an 8-bit enumeration.|
-|uint8|[EEntityCapabilities](../Enums/EntityCapabilities)|Describes the capabilities of an entity|
-|uint8|[EEncodingClass](../Enums/EncodingClass)|This field shall specify the encoding class of an encoding scheme. This field shall be represented by an 8-bit enumeration|
-|uint8|[EEncodingType](../Enums/EncodingType)|This field shall specify the encoding Type of an encoding scheme. This field shall be represented by an 8-bit enumeration|
-|uint8|[EEntityDamage](../Enums/EntityDamage)|Describes the damaged appearance of an entity|
-|uint8|[EEntityStateSendingMode](../Enums/EntityStateSendingMode)|Type of PDU to send for entity state updates|
-|uint8|[EForceID](../Enums/ForceID)|Force identifier for an entity|
-|uint8|[EFrozenBehavior](../Enums/FrozenBehavior)|Describes the behavior to perform when frozen|
-|uint8|[EGroundClampingMode](../Enums/GroundClampingMode)|Type of ground clamping to use for an entity when available|
-|uint8|[EHatchState](../Enums/HatchState)|Describes the state of the hatch|
-|uint8|[EHighDensityTrackJam](../Enums/HighDensityTrackJam)|This field shall be used to indicate whether or not the receiving simulation applications can assume that all targets, in the scan pattern which the sending emitter can track (for a phased array system) or jam (for a jamming system), are being tracked or jammed respectively. This field shall be represented by an 8-bit enumberation|
-|uint8|[EPaintScheme](../Enums/PaintScheme)|Describes the paint scheme|
-|uint8|[EProtocolFamily](../Enums/ProtocolFamily)|Describes the protocol family that a DIS PDU belongs to|
-|uint8|[EProtocolVersion](../Enums/ProtocolVersion)|Describes the protocol version that a DIS PDU belongs to|
-|uint8|[EPDUType](../Enums/PDUType)|Designator for the type of PDU|
-|uint8|[EReason](../Enums/Reason)|Reason for the Stop/Freeze PDU|
-|uint8|[EStateUpdateIndicator](../Enums/StateUpdateIndicator)|This field shall be used to indicate if the data in the PDU represents a state update or just data that has changed since issuance of the last Emitter PDU. This field shall be represented by an 8-bit enumeration|
-|uint8|[ETimestampFormat](../Enums/TimestampFormat)|The format a timestamp field is recorded in.|
-|uint8|[ETrailingEffects](../Enums/TrailingEffects)|Describes the any trailing effects|
-|uint8|[ETDLType](../Enums/TDLType)|This field shall specify the TDL Type as a 16-bit enumeration field when the encoding class is the raw binary, audio, application - specific, or database index representation of a TDL Message.|
-|uint8|[EVariableParameterRecordType](../Enums/VariableParameterRecordType)|Describes the identification of a Parameter Type Record of an articulation parameter|
+|uint8|[EBeamFunction](BeamFunction)|This field shall specify the function of a particular beam. This field shall be represented by an 8-bit enumeration|
+|uint8|[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|Algorithm to use in computing dead reckoning|
+|uint8|[EDetonationResult](DetonationResult)|The result of a detonation|
+|uint8|[EDISCullingMode](DISCullingMode)|Type of entity culling to perform|
+|uint8|[EEmitterSystemFunction](EmitterSystemFunction)|This field shall specify the function for a particular emitter. This field is intended to help receiving entities determine if the Electromagnetic Emission PDU is of interest to the systems simulated by that entity. This field shall be represented by an 8-bit enumeration.|
+|uint8|[EEntityCapabilities](EntityCapabilities)|Describes the capabilities of an entity|
+|uint8|[EEncodingClass](EncodingClass)|This field shall specify the encoding class of an encoding scheme. This field shall be represented by an 8-bit enumeration|
+|uint8|[EEncodingType](EncodingType)|This field shall specify the encoding Type of an encoding scheme. This field shall be represented by an 8-bit enumeration|
+|uint8|[EEntityDamage](EntityDamage)|Describes the damaged appearance of an entity|
+|uint8|[EEntityStateSendingMode](EntityStateSendingMode)|Type of PDU to send for entity state updates|
+|uint8|[EForceID](ForceID)|Force identifier for an entity|
+|uint8|[EFrozenBehavior](FrozenBehavior)|Describes the behavior to perform when frozen|
+|uint8|[EGroundClampingMode](GroundClampingMode)|Type of ground clamping to use for an entity when available|
+|uint8|[EHatchState](HatchState)|Describes the state of the hatch|
+|uint8|[EHighDensityTrackJam](HighDensityTrackJam)|This field shall be used to indicate whether or not the receiving simulation applications can assume that all targets, in the scan pattern which the sending emitter can track (for a phased array system) or jam (for a jamming system), are being tracked or jammed respectively. This field shall be represented by an 8-bit enumberation|
+|uint8|[EPaintScheme](PaintScheme)|Describes the paint scheme|
+|uint8|[EProtocolFamily](ProtocolFamily)|Describes the protocol family that a DIS PDU belongs to|
+|uint8|[EProtocolVersion](ProtocolVersion)|Describes the protocol version that a DIS PDU belongs to|
+|uint8|[EPDUType](PDUType)|Designator for the type of PDU|
+|uint8|[EReason](Reason)|Reason for the Stop/Freeze PDU|
+|uint8|[EStateUpdateIndicator](StateUpdateIndicator)|This field shall be used to indicate if the data in the PDU represents a state update or just data that has changed since issuance of the last Emitter PDU. This field shall be represented by an 8-bit enumeration|
+|uint8|[ETimestampFormat](TimestampFormat)|The format a timestamp field is recorded in.|
+|uint8|[ETrailingEffects](TrailingEffects)|Describes the any trailing effects|
+|uint8|[ETDLType](TDLType)|This field shall specify the TDL Type as a 16-bit enumeration field when the encoding class is the raw binary, audio, application - specific, or database index representation of a TDL Message.|
+|uint8|[EVariableParameterRecordType](VariableParameterRecordType)|Describes the identification of a Parameter Type Record of an articulation parameter|
 
 [Back to Top](#dis-enums-and-structs)
 
@@ -79,26 +79,26 @@ None
 
 |Name|Description|
 |---|---|
-|[FArticulationParameters](../Structs/ArticulationParameters)||
-|[FBeamData](../Structs/BeamData)||
-|[FBurstDescriptor](../Structs/BurstDescriptor)||
-|[FClockTime](../Structs/ClockTime)||
-|[FDeadReckoningParameters](../Structs/DeadReckoningParameters)||
-|[FEastNorthUp](../Structs/EastNorthUp)||
-|[FElectromagneticEmissionBeamData](../Structs/ElectromagneticEmissionBeamData)||
-|[FElectromagneticEmissionSystemData](../Structs/ElectromagneticEmissionSystemData)||
-|[FEmitterSystem](../Structs/EmitterSystem)||
-|[FEnchodingScheme](../Structs/EncodingScheme)||
-|[FEntityAppearance](../Structs/EntityAppearance)||
-|[FEntityID](../Structs/EntityID)||
-|[FEntityType](../Structs/EntityType)||
-|[FEventID](../Structs/EventID)||
-|[FFundamentalParameterData](../Structs/FundamentalParameterData)||
-|[FHeadingPitchRoll](../Structs/HeadingPitchRoll)||
-|[FNorthEastDown](../Structs/NorthEastDown)||
-|[FPsiThetaPhi](../Structs/PsiThetaPhi)||
-|[FTimestamp](../Structs/Timestamp)||
-|[FTrackJamTarget](../Structs/TrackJamTarget)||
+|[FArticulationParameters](ArticulationParameters)||
+|[FBeamData](BeamData)||
+|[FBurstDescriptor](BurstDescriptor)||
+|[FClockTime](ClockTime)||
+|[FDeadReckoningParameters](DeadReckoningParameters)||
+|[FEastNorthUp](EastNorthUp)||
+|[FElectromagneticEmissionBeamData](ElectromagneticEmissionBeamData)||
+|[FElectromagneticEmissionSystemData](ElectromagneticEmissionSystemData)||
+|[FEmitterSystem](EmitterSystem)||
+|[FEnchodingScheme](EncodingScheme)||
+|[FEntityAppearance](EntityAppearance)||
+|[FEntityID](EntityID)||
+|[FEntityType](EntityType)||
+|[FEventID](EventID)||
+|[FFundamentalParameterData](FundamentalParameterData)||
+|[FHeadingPitchRoll](HeadingPitchRoll)||
+|[FNorthEastDown](NorthEastDown)||
+|[FPsiThetaPhi](PsiThetaPhi)||
+|[FTimestamp](Timestamp)||
+|[FTrackJamTarget](TrackJamTarget)||
 
 [Back to Top](#dis-enums-and-structs)
 

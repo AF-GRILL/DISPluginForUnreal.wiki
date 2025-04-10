@@ -16,9 +16,9 @@ class UDISSendComponent
 
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * [TimerManager.h](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/FTimermanager/)
-* [DISEnumsAndStructs.h](./DISEnumsAndStructs)
-* [PDUMasterInclude.h](./PDUMasterInclude)
-* [UDPSubsystem.h](./UDPSubsystem)
+* [DISEnumsAndStructs.h](DISEnumsAndStructs)
+* [PDUMasterInclude.h](PDUMasterInclude)
+* [UDPSubsystem.h](UDPSubsystem)
 * [Components/ActorComponent.h](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Components/UActorComponent/)
 
 [Back to Top](#dis-send-component)
@@ -29,20 +29,20 @@ class UDISSendComponent
 
 |Access||Type|Name|Description|
 |---|---|---:|---|---|
-|Public||[EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|The dead reckoning algorithm to use|
+|Public||[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|The dead reckoning algorithm to use|
 |Public||float|[DeadReckoningOrientationThresholdDegrees](#dead-reckoning-orientation-threshold-degrees)|If the dead reckoning orientation deviates more than this value away from the actual orientation, a new Entity State PDU will be sent|
 |Public||float|[DeadReckoningPositionThresholdMeters](#dead-reckoning-position-threshold-meters)|If the dead reckoning position deviates more than this value away from the actual position in any axis, a new Entity State PDU will be sent|
 |Private||double|[DeltaTimeSinceLastCalculationUpdate](#delta-time-since-last-calculation-update)|The time in seconds since the last linear velocity, linear acceleration, and angular velocity parameters were calculated.|
 |Private||double|[DeltaTimeSinceLastPDU](#delta-time-since-last-pdu)|The time in seconds since the last PDU was recieved for this entity|
-|Private||[ADISGameManager](./DISGameManager)*|[DISGameManager](#dis-game-manager)|A reference to the DIS game manager|
+|Private||[ADISGameManager](DISGameManager)*|[DISGameManager](#dis-game-manager)|A reference to the DIS game manager|
 |Public||float|[DISHeartbeatSeconds](#dis-heartbeat-seconds)|How often an Entity State PDU should be sent out for this entity|
 |Public||int32|[EntityAppearance](#entity-appearance)|Specifies the dynamic changes to the entities appearance attributes|
-|Public||[EEntityCapabilities](../Enums/EntityCapabilities)|[EntityCapabilities](#entity-capabilities)|The DIS Capabilities that the entity should have|
-|Public||[EForceID](../Enums/ForceID)|[EntityForceID](#entity-force-id)|Specifies the team or side the DIS entity is on|
+|Public||[EEntityCapabilities](EntityCapabilities)|[EntityCapabilities](#entity-capabilities)|The DIS Capabilities that the entity should have|
+|Public||[EForceID](ForceID)|[EntityForceID](#entity-force-id)|Specifies the team or side the DIS entity is on|
 |Public||int32|[EntityID](#entity-id)|The Entity ID of the associated entity. Each Entity ID should be unique to an entity in the sim. The Site ID and Application ID will be retrieved from the DISGameManager|
 |Public||[FString](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Containers/FString/)|[EntityMarking](#entity-marking)|Designates a friendly name for the DIS entity|
-|Public||[EEntityStateSendingMode](../Enums/EntityStateSendingMode)|[EntityStatePDUSendingMode](#entity-state-pdu-sending-mode)|Dictates if none are sent, Entity State PDUs are sent, or Entity State Update PDUs are sent|
-|Public||[FEntityType](../Structs/EntityType)|[EntityType](#entity-type)|The Entity Type of the associated entity. Specifies the kind of entity, the country of design, the domain, the specific identification of the entity, and any extra information necessary for describing the entity.|
+|Public||[EEntityStateSendingMode](EntityStateSendingMode)|[EntityStatePDUSendingMode](#entity-state-pdu-sending-mode)|Dictates if none are sent, Entity State PDUs are sent, or Entity State Update PDUs are sent|
+|Public||[FEntityType](EntityType)|[EntityType](#entity-type)|The Entity Type of the associated entity. Specifies the kind of entity, the country of design, the domain, the specific identification of the entity, and any extra information necessary for describing the entity.|
 |Private||[AGeoReferencingSystem](https://docs.unrealengine.com/4.27/en-US/API/Plugins/GeoReferencing/AGeoReferencingSystem/)*|[GeoReferencingSystem](#geo-referencing-system)|A reference to Unreal Engine's GeoReferencing system|
 |Private||[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[LastCalculatedAngularVelocity](#last-calculated-angular-velocity)|The angluar velocity at the last calculation step|
 |Private||[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[LastCalculatedBodyLinearAcceleration](#last-calculated-body-linear-acceleration)|The body linear acceleration at the last calculation step|
@@ -52,9 +52,9 @@ class UDISSendComponent
 |Private||[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[LastCalculatedUnrealLinearVelocity](#last-calculated-unreal-linear-velocity)|The Unreal linear velocity at the last calculation step|
 |Private||[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[LastCalculatedUnrealLocation](#last-calculated-unreal-location)|The Unreal location at the last calculation step|
 |Private||[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[LastCalculatedUnrealRotation](#last-calculated-unreal-rotation)|The Unreal rotation at the last calculation step|
-|Public||[FEntityStatePDU](../Structs/EntityStatePDU)|[MostRecentDeadReckonedEntityStatePDU](#most-recent-dead-reckoned-entity-state-pdu)|The most recent Dead Reckoned Entity State PDU that has been calculated|
-|Public||[FEntityStatePDU](../Structs/EntityStatePDU)|[MostRecentEntityStatePDU](#most-recent-entity-state-pdu)|The most recent Entity State PDU that has been received|
-|Private||[UUDPSubSystem](./UDPSubsystem)*|UDPSubsystem|A reference to the UDP subsystem|
+|Public||[FEntityStatePDU](EntityStatePDU)|[MostRecentDeadReckonedEntityStatePDU](#most-recent-dead-reckoned-entity-state-pdu)|The most recent Dead Reckoned Entity State PDU that has been calculated|
+|Public||[FEntityStatePDU](EntityStatePDU)|[MostRecentEntityStatePDU](#most-recent-entity-state-pdu)|The most recent Entity State PDU that has been received|
+|Private||[UUDPSubSystem](UDPSubsystem)*|UDPSubsystem|A reference to the UDP subsystem|
 
 [Back to Top](#dis-send-component)
 
@@ -78,13 +78,13 @@ class UDISSendComponent
 |Public||bool|[CheckEcefPositionThreshold](#check-ecef-position-threshold)()|Checks whether or not the ECEF position threshold between the actual position and Dead Reckoning position has been exceeded.|
 |Public||bool|[CheckOrientationMatrixThreshold](#check-orientation-matrix-threshold)()|Checks whether or not the orientation threshold between the actual orientation and Dead Reckoning orientation has been exceeded|
 |Public||bool|[CheckOrientationQuaternionThreshold](#check-orientation-quaternion-threshold)()|Checks whether or not the orientation threshold between the actual orientation and Dead Reckoning orientation has been exceeded|
-|Protected||bool|[EmitAppropriatePDU](#emit-appropriate-pdu)([FEntityStatePDU](../Structs/EntityStatePDU) pduToSend)|Takes in an Entity State PDU and emits it as an Entity State or Entity State Update PDU|
+|Protected||bool|[EmitAppropriatePDU](#emit-appropriate-pdu)([FEntityStatePDU](EntityStatePDU) pduToSend)|Takes in an Entity State PDU and emits it as an Entity State or Entity State Update PDU|
 |Protected|virtual|void|[EndPlay](#end-play)(const [EEndPlayReason::Type](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Engine/EEndPlayReason__Type/) EndPlayReason)|Overridable function called whenever this actor is being removed from a level|
-|Public||[FEntityStatePDU](../Structs/EntityStatePDU)|[FormEntityStatePDU](#form-entity-state-pdu)()|Forms an Entity State PDU based on current known information about the Entity|
+|Public||[FEntityStatePDU](EntityStatePDU)|[FormEntityStatePDU](#form-entity-state-pdu)()|Forms an Entity State PDU based on current known information about the Entity|
 |Public||bool|[SendEntityStatePDU](#send-entity-state-pdu)()|Attempts to send an updated Entity State or Entity State Update PDU|
-|Public||void|[SetDeadReckoningAlgorithm](#set-dead-reckoning-algorithm)([EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm) NewDeadReckoningAlgorithm)|Updates the Dead Reckoning algorithm being used by the Send Component|
+|Public||void|[SetDeadReckoningAlgorithm](#set-dead-reckoning-algorithm)([EDeadReckoningAlgorithm](DeadReckoningAlgorithm) NewDeadReckoningAlgorithm)|Updates the Dead Reckoning algorithm being used by the Send Component|
 |Public||void|[SetEntityAppearance](#set-entity-appearance)(int32 NewEntityAppearance)|Updates the appearance of the entity|
-|Public||void|[SetEntityCapabilities](#set-entity-capabilities)([EEntityCapabilities](../Enums/EntityCapabilities) NewEntityCapabilities)|Updates the Capabilities that the entity has|
+|Public||void|[SetEntityCapabilities](#set-entity-capabilities)([EEntityCapabilities](EntityCapabilities) NewEntityCapabilities)|Updates the Capabilities that the entity has|
 |Public|virtual|void|[TickComponent](#tick-component)(float DeltaTime, [ELevelTick](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Engine/ELevelTick/) TickType, [FActorComponentTickFunction](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Engine/Engine/FActorComponenttickFunction/)* ThisTickFunction)|Function called every frame on this ActorComponent|
 |Protected||void|[UpdateEntityStateCalculations](#update-entity-state-calculations)()|Updates last calculated linear velocity, linear acceleration, and angular velocity|
 

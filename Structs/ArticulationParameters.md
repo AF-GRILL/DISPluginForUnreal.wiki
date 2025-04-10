@@ -14,10 +14,10 @@ struct FArticulationParameters
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityType](./EntityType)|[AttachedPartType](#attachedparttype)|The type of the entity. Will only be utilized if the Parameter Type Designator is an attached part (1)|
+|[FEntityType](EntityType)|[AttachedPartType](#attachedparttype)|The type of the entity. Will only be utilized if the Parameter Type Designator is an attached part (1)|
 |uint8|[ChangeIndicator](#changeindicator)|Indicates the change of any paramater for any articulated part. Increments by 1 for each change|
 |int32|[ParameterType](#parametertype)|The type class (multiples of 32 in the range 1,024 - 4,294,967,264) and type metric (0 - 31) of the articulated part|
-|[EVariableParameterRecordType](../Enums/VariableParameterRecordType)|[ParameterTypeDesignator](#parametertypedesignator)|Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field|
+|[EVariableParameterRecordType](VariableParameterRecordType)|[ParameterTypeDesignator](#parametertypedesignator)|Identification of whether the Parameter Type Record is for an articulated (0) or attached part (1) shall be designated by this field|
 |float|[ParameterValue](#parametervalue)|The parameter value as defined by the ParameterType variable. Will only be utilized if the Parameter Type Designator is an articulated part (0)|
 |int32|[PartAttachedTo](#partattachedto)|The ID of the part to which this part is attached|
 

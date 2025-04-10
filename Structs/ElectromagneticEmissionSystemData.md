@@ -14,9 +14,9 @@ struct FElectromagneticEmissionSystemData
 
 |Type|Name|Description|
 |---:|---|---|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FElectromagneticEmissionBeamData](./ElectromagneticEmissionBeamData)\>|[BeamDataRecords](#beamdatarecords)|Variable length list of track/jam targets|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FElectromagneticEmissionBeamData](ElectromagneticEmissionBeamData)\>|[BeamDataRecords](#beamdatarecords)|Variable length list of track/jam targets|
 |int32|[EmissionsPadding](#emissionspadding)|Padding|
-|[FEmitterSystem](./EmitterSystem)|[EmitterSystem](#emittersystem)|This field shall specify information about a particular emitter system.|
+|[FEmitterSystem](EmitterSystem)|[EmitterSystem](#emittersystem)|This field shall specify information about a particular emitter system.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Location](#location)|This field shall specify the location of the antenna beam source with respect to the emitting entity's coordinate system.|
 |uint8|[SystemDataLength](#systemdatalength)|This field shall specify the length of this emitter system's data.|
 

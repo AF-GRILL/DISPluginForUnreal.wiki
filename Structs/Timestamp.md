@@ -18,7 +18,7 @@ struct FTimestamp
 |int32|[Minutes](#minutes)|The minutes that have elapsed since the beginning of the current hour|
 |int32|[Seconds](#seconds)|The seconds that have elapsed since the beginning of the current minute|
 |private float|[timeConversion](#timeconversion)|The conversion value to use when converting the received DIS PDU timestamp value to/from seconds|
-|[ETimestampFormat](../Enums/TimestampFormat)|[TimestampFormat](#timestampformat)|The format that this timestamp is represented in|
+|[ETimestampFormat](TimestampFormat)|[TimestampFormat](#timestampformat)|The format that this timestamp is represented in|
 
 [Back to Top](#timestamp)
 

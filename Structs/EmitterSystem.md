@@ -16,7 +16,7 @@ struct FEmitterSystem
 |---:|---|---|
 |uint8|[EmitterIDNumber](#emitteridnumber)|This field shall specify the emitter identification number for a specific emitter system.|
 |int32|[EmitterName](#emittername)|This field shall specify the emitter name for a particular emitter.|
-|[EEmitterSystemFunction](../Enums/EmitterSystemFunction)|[Function](#function)|This field shall specify the function for a particular emitter.  This field is intended to help receiving entities determine if the Electromagnetic Emission PDU is of interest to the systems simulated by that entity.|
+|[EEmitterSystemFunction](EmitterSystemFunction)|[Function](#function)|This field shall specify the function for a particular emitter.  This field is intended to help receiving entities determine if the Electromagnetic Emission PDU is of interest to the systems simulated by that entity.|
 
 [Back to Top](#emitter-system)
 

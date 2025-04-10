@@ -15,14 +15,14 @@ struct FElectromagneticEmissionBeamData
 |Type|Name|Description|
 |---:|---|---|
 |uint8|[BeamDataLength](#beam-data-length)|This field shall specify the length of this beam's data (including track/jam information) in 32-bit words.|
-|[EBeamFunction](../Enums/BeamFunction)|[BeamFunction](#beam-function)|The beam function of a particular beam|
+|[EBeamFunction](BeamFunction)|[BeamFunction](#beam-function)|The beam function of a particular beam|
 |uint8|[BeamIDNumber](#beam-id-number)|This field shall specify a unique emitter database number assigned to differentiate between otherwise similar or identical emitter beams within an emitter system.|
 |int32|[BeamParameterIndex](#beam-parameter-index)|This field shall specify a Beam Parameter Index number that shall be used by receiving entities in conjunction with the Emitter Name field to provide a pointer to the stored database parameters required to regenerate the beam.|
-|[FFundamentalParameterData](./FundamentalParameterData)|[FundamentalParameterData](#fundamental-parameter-data)|This field shall specify dynamic parameters of the emitter|
-|[EHighDensityTrackJam](../Enums/HighDensityTrackJam)|[HighDensityTrackJam](#high-density-track-jam)|This field shall be used to indicate whether or not the receiving simulation applications can assume that all targets, in the scan pattern which the sending emitter can track or jam, are being tracked or jammed respectively|
+|[FFundamentalParameterData](FundamentalParameterData)|[FundamentalParameterData](#fundamental-parameter-data)|This field shall specify dynamic parameters of the emitter|
+|[EHighDensityTrackJam](HighDensityTrackJam)|[HighDensityTrackJam](#high-density-track-jam)|This field shall be used to indicate whether or not the receiving simulation applications can assume that all targets, in the scan pattern which the sending emitter can track or jam, are being tracked or jammed respectively|
 |int64|[JammingModeSequence](#jamming-mode-sequence)|This field shall be used to identify one or multiple jamming techniques being applied|
 |int32|[Pad4](#pad4)|Padding.|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FTrackJamTarget](./TrackJamTarget)\>|[TrackJamTargets](#track-jam-targets)|This field shall identify the targets in an emitter track or emitters a system is attempting to jam|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FTrackJamTarget](TrackJamTarget)\>|[TrackJamTargets](#track-jam-targets)|This field shall identify the targets in an emitter track or emitters a system is attempting to jam|
 
 [Back to Top](#electromagnetic-emission-beam-data)
 

@@ -12,7 +12,7 @@ struct FPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/Pdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1Pdu.html)
-* [DISEnumsAndStructs.h](../Classes/DISEnumsAndStructs)
+* [DISEnumsAndStructs.h](DISEnumsAndStructs)
 
 [Back to Top](#pdu)
 
@@ -25,10 +25,10 @@ struct FPDU
 |uint8|[ExerciseID](#exerciseid)|The DIS Exercise ID that this PDU is associated with|
 |int32|[Length](#length)|Length, in bytes, of the PDU|
 |uint8|[Padding](#padding)|Zero-filled array of padding|
-|[EPDUType](../Enums/PDUType)|[PduType](#pdutype)|Type of pdu, unique for each PDU struct|
-|[EProtocolFamily](../Enums/ProtocolFamily)|[ProtocolFamily](#protocolfamily)|Value that refers to the protocol family, e.g. SimulationManagement, etc.|
-|[EProtocolVersion](../Enums/ProtocolVersion)|[ProtocolVersion](#protocolversion)|The version of the protocol. 5=DIS-1995, 6=DIS-1998.|
-|[FTimestamp](./Timestamp)|[Timestamp](#timestamp)|Timestamp, either relative or UTC. This field shall specify the time which the data in the PDU is valid.|
+|[EPDUType](PDUType)|[PduType](#pdutype)|Type of pdu, unique for each PDU struct|
+|[EProtocolFamily](ProtocolFamily)|[ProtocolFamily](#protocolfamily)|Value that refers to the protocol family, e.g. SimulationManagement, etc.|
+|[EProtocolVersion](ProtocolVersion)|[ProtocolVersion](#protocolversion)|The version of the protocol. 5=DIS-1995, 6=DIS-1998.|
+|[FTimestamp](Timestamp)|[Timestamp](#timestamp)|Timestamp, either relative or UTC. This field shall specify the time which the data in the PDU is valid.|
 
 [Back to Top](#pdu)
 

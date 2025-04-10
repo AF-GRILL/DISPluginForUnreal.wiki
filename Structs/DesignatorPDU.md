@@ -12,7 +12,7 @@ struct FDesignatorPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/DesignatorPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1DesignatorPdu.html)
-* [PDUs/DistributedEmissionsFamily/GRILL_DistributedEmissionsFamilyPDU.h](./DistributedEmissionsFamilyPDU)
+* [PDUs/DistributedEmissionsFamily/GRILL_DistributedEmissionsFamilyPDU.h](DistributedEmissionsFamilyPDU)
 
 [Back to Top](#designator-pdu)
 
@@ -23,9 +23,9 @@ struct FDesignatorPDU
 |Type|Name|Description|
 |---:|---|---|
 |int32|[CodeName](#code-name)|This field shall identify the code name for the designator system.|
-|[EDeadReckoningAlgorithm](../Enums/DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|This field will be used to provide parameters for dead reckoning the position of the designator spot.|
-|[FEntityID](./EntityID)|[DesignatedEntityID](#designated-entity-id)|The site, application, and unique identifier for the entity that is currently being designated.|
-|[FEntityID](./EntityID)|[DesignatingEntityID](#designating-entity-id)|The site, application, and unique identifier for the entity that is positioning the designator.|
+|[EDeadReckoningAlgorithm](DeadReckoningAlgorithm)|[DeadReckoningAlgorithm](#dead-reckoning-algorithm)|This field will be used to provide parameters for dead reckoning the position of the designator spot.|
+|[FEntityID](EntityID)|[DesignatedEntityID](#designated-entity-id)|The site, application, and unique identifier for the entity that is currently being designated.|
+|[FEntityID](EntityID)|[DesignatingEntityID](#designating-entity-id)|The site, application, and unique identifier for the entity that is positioning the designator.|
 |int32|[DesignatorCode](#designator-code)|This field shall identify the designator code being used by the designating entity.|
 |float|[DesignatorPower](#designator-power)|This field shall identify the designator output power in watts.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[DesignatorSpotLocation](#designator-spot-location)|This field shall identify the location of the designator spot with respect to the world coordinate system.|

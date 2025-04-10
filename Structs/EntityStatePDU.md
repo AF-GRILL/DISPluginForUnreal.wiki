@@ -12,7 +12,7 @@ struct FEntityStatePDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/EntityStatePdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)
-* [PDUs/EntityInfoFamily/GRILL_EntityStateUpdatePDU.h](./EntityStateUpdatePDU)
+* [PDUs/EntityInfoFamily/GRILL_EntityStateUpdatePDU.h](EntityStateUpdatePDU)
 
 [Back to Top](#entity-state-pdu)
 
@@ -22,17 +22,17 @@ struct FEntityStatePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityType](./EntityType)|[AlternativeEntityType](#alternativeentitytype)|The type of the entity as it should appear to entities of other forces.|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
-|[EEntityCapabilities](../Enums/EntityCapabilities)|[Capabilities](#capabilities)|A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.|
-|[FDeadReckoningParameters](./DeadReckoningParameters)|[DeadReckoningParameters](#deadreckoningparameters)|The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.|
+|[FEntityType](EntityType)|[AlternativeEntityType](#alternativeentitytype)|The type of the entity as it should appear to entities of other forces.|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
+|[EEntityCapabilities](EntityCapabilities)|[Capabilities](#capabilities)|A series of enumerations used to describe the capabilities of the entity according to SISO-REF-010-2015 UID 55.|
+|[FDeadReckoningParameters](DeadReckoningParameters)|[DeadReckoningParameters](#deadreckoningparameters)|The dead reckoning algorithm to use for the entity accompanied by the required additional parameters.|
 |int32|[EntityAppearance](#entityappearance)|A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.|
-|[FEntityID](./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
+|[FEntityID](EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearVelocity](#entitylinearvelocity)|The entity's linear velocity in meters per second.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EcefLocation](#eceflocation)|The location of the entity in ECEF - double (64-bit) precision.|
 |[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityOrientation](#entityorientation)|The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.|
-|[FEntityType](./EntityType)|[EntityType](#entitytype)|The type of the entity|
-|[EForceID](../Enums/ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
+|[FEntityType](EntityType)|[EntityType](#entitytype)|The type of the entity|
+|[EForceID](ForceID)|[ForceID](#forceid)|Enumeration to distinguish different teams or sides in a scenario.|
 |[FString](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/StringHandling/FString/)|[Marking](#marking)|String representing the name of the entity (Maximum 11 characters).|
 
 [Back to Top](#entity-state-pdu)
@@ -57,14 +57,14 @@ struct FEntityStatePDU
 |---:|---|---|
 ||[SetupFromOpenDIS](#setupfromopendis)(const [DIS::EntityStatePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)& EntityStatePDUIn)|Converts an OpenDIS EntityStatePdu struct to an [FEntityStatePDU](#entity-state-pdu) struct.|
 |[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<uint8\>|[ToBytes](#tobytes)()|Conversion to an array of bytes. Allows for an [FEntityStatePDU](#entity-state-pdu) struct to be sent out with a UDP send socket.|
-|[FEntityStateUpdatePDU](./EntityStateUpdatePDU)|[ToEntityStateUpdatePDU](#toentitystateupdatepdu)()|Converts this [FEntityStatePDU](#entity-state-pdu) struct to an [FEntityStateUpdatePDU](./EntityStateUpdatePDU) struct.|
+|[FEntityStateUpdatePDU](EntityStateUpdatePDU)|[ToEntityStateUpdatePDU](#toentitystateupdatepdu)()|Converts this [FEntityStatePDU](#entity-state-pdu) struct to an [FEntityStateUpdatePDU](EntityStateUpdatePDU) struct.|
 ||[ToOpenDIS](#toopendis)([DIS::EntityStatePdu](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStatePdu.html)& EntityStatePDUOut)|Conversion to OpenDIS EntityStatePdu struct|
 
 ## Operator Overloads
 
 |Return|Name|Description|
 |---:|---|---|
-|[FEntityStatePDU](#entity-state-pdu)&|[operator=](#operator)([FEntityStateUpdatePDU](./EntityStateUpdatePDU) EntityStateUpdatePDUIn)|Converts an [FEntityStateUpdatePDU](./EntityStateUpdatePDU) struct to an [FEntityStatePDU](#entity-state-pdu) struct.|
+|[FEntityStatePDU](#entity-state-pdu)&|[operator=](#operator)([FEntityStateUpdatePDU](EntityStateUpdatePDU) EntityStateUpdatePDUIn)|Converts an [FEntityStateUpdatePDU](EntityStateUpdatePDU) struct to an [FEntityStatePDU](#entity-state-pdu) struct.|
 
 [Back to Top](#entity-state-pdu)
 
@@ -341,11 +341,11 @@ FEntityStatePDU& operator=
 )
 ```
 
-Converts an [FEntityStateUpdatePDU](./EntityStateUpdatePDU) struct to an [FEntityStatePDU](#entity-state-pdu) struct.
+Converts an [FEntityStateUpdatePDU](EntityStateUpdatePDU) struct to an [FEntityStatePDU](#entity-state-pdu) struct.
 
 |Parameter|Description|
 |---|---|
-|EntityStateUpdatePDUIn|The [FEntityStateUpdatePDU](./EntityStateUpdatePDU) to convert.|
+|EntityStateUpdatePDUIn|The [FEntityStateUpdatePDU](EntityStateUpdatePDU) to convert.|
 
 |Returns|
 |---|

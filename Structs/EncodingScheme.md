@@ -14,8 +14,8 @@ struct FEncodingScheme
 
 |Type|Name|Description|
 |---:|---|---|
-|[EEncodingClass](../Enums/EncodingClass)|[EncodingClass](#encodingclass)|This field shall enumerate the encoding class of the encoding scheme.|
-|[EEncodingType](../Enums/EncodingType)|[EncodingType](#encodingtype)|This field shall represent the encoding type of the encoding scheme.|
+|[EEncodingClass](EncodingClass)|[EncodingClass](#encodingclass)|This field shall enumerate the encoding class of the encoding scheme.|
+|[EEncodingType](EncodingType)|[EncodingType](#encodingtype)|This field shall represent the encoding type of the encoding scheme.|
 
 [Back to Top](#encoding-scheme)
 

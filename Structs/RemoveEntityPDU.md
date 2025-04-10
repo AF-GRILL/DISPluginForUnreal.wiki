@@ -12,7 +12,7 @@ struct FRemoveEntityPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/RemoveEntityPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1RemoveEntityPdu.html)
-* [PDUs/SimManagementFamily/GRILL_SimulationManagementFamilyPDU.h](./SimulationManagementFamilyPDU)
+* [PDUs/SimManagementFamily/GRILL_SimulationManagementFamilyPDU.h](SimulationManagementFamilyPDU)
 
 [Back to Top](#remove-entity-pdu)
 

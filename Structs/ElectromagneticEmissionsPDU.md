@@ -12,7 +12,7 @@ struct FElectromagneticEmissionsPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/ElectromagneticEmissionsPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1ElectromagneticEmissionsPdu.html)
-* [PDUs/DistributedEmissionsFamily/GRILL_DistributedEmissionsFamilyPDU.h](./DistributedEmissionsFamilyPDU)
+* [PDUs/DistributedEmissionsFamily/GRILL_DistributedEmissionsFamilyPDU.h](DistributedEmissionsFamilyPDU)
 
 [Back to Top](#electromagnetic-emissions-pdu)
 
@@ -22,11 +22,11 @@ struct FElectromagneticEmissionsPDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityID](./EntityID)|[EmittingEntityID](#emitting-entity-id)|The site, application, and unique identifier for this entity.|
-|[FEventID](./EventID)|[EventID](#event-id)|The event ID from the originating Electromagnetic Emissions PDU if one exist, otherwise the event number shall be 0.|
+|[FEntityID](EntityID)|[EmittingEntityID](#emitting-entity-id)|The site, application, and unique identifier for this entity.|
+|[FEventID](EventID)|[EventID](#event-id)|The event ID from the originating Electromagnetic Emissions PDU if one exist, otherwise the event number shall be 0.|
 |int32|[PaddingForEmissionsPDU](#padding-for-emissions-pdu)|Padding.|
-|[EStateUpdateIndicator](../Enums/StateUpdateIndicator)|[StateUpdateIndicator](#state-update-indicator)|This field shall be used to indicate if the data in the PDU represents a state update or just data that has changed since issuance of the last Emitter PDU.|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FElectromagneticEmissionSystemData](./ElectromagneticEmissionSystemData)\>|[Systems](#systems)|Array of electromagnetic emissions systems data records.|
+|[EStateUpdateIndicator](StateUpdateIndicator)|[StateUpdateIndicator](#state-update-indicator)|This field shall be used to indicate if the data in the PDU represents a state update or just data that has changed since issuance of the last Emitter PDU.|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FElectromagneticEmissionSystemData](ElectromagneticEmissionSystemData)\>|[Systems](#systems)|Array of electromagnetic emissions systems data records.|
 
 [Back to Top](#electromagnetic-emissions-pdu)
 

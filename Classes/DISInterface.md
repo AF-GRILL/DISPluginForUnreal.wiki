@@ -10,8 +10,8 @@ class UDISInterface
 ## Includes
 
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
-* [DISRecieveComponent.h](./DISReceiveComponent)
-* [DISSendComponent.h](./DISSendComponent)
+* [DISRecieveComponent.h](DISReceiveComponent)
+* [DISSendComponent.h](DISSendComponent)
 
 [Back to Top](#dis-interface)
 
@@ -29,8 +29,8 @@ None
 
 |Access||Return|Name|Description|
 |---|---|---:|---|---|
-|Public||[UDISReceiveComponent](./DISReceiveComponent)*|[GetActorDISReceiveComponent](#getactordisreceivecomponent)()|Gets this actor's DIS Receive Component if one exists|
-|Public||[UDISSendComponent](./DISSendComponent)*|[GetActorDISSendComponent](#getactordissendcomponent)|Gets this actor's DIS Send component if one exists|
+|Public||[UDISReceiveComponent](DISReceiveComponent)*|[GetActorDISReceiveComponent](#getactordisreceivecomponent)()|Gets this actor's DIS Receive Component if one exists|
+|Public||[UDISSendComponent](DISSendComponent)*|[GetActorDISSendComponent](#getactordissendcomponent)|Gets this actor's DIS Send component if one exists|
 
 [Back to Top](#dis-interface)
 

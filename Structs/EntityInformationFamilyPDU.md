@@ -12,7 +12,7 @@ struct FEntityInformationFamilyPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/EntityInformationFamilyPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityInformationFamilyPdu.html)
-* [PDUs/GRILL_PDU.h](./PDU)
+* [PDUs/GRILL_PDU.h](PDU)
 
 [Back to Top](#entity-information-family-pdu)
 

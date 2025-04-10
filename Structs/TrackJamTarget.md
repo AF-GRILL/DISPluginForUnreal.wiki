@@ -16,7 +16,7 @@ struct FTrackJamTarget
 |---:|---|---|
 |uint8|[BeamID](#beamid)|The Beam Identifier shall be Beam ID number of the emitter beam for which the jamming emission is intended.|
 |uint8|[EmitterID](#emitterid)|The Emitter Identifier shall be the Emitter ID number of the emitter for which the jamming emission is intended.|
-|[FEntityID](./EntityID.md)|[TrackJam](#trackjam)|This field shall identify the targets in an emitter track or emitters a system is attempting to jam.|
+|[FEntityID](EntityID.md)|[TrackJam](#trackjam)|This field shall identify the targets in an emitter track or emitters a system is attempting to jam.|
 
 [Back to Top](#track-jam-target)
 

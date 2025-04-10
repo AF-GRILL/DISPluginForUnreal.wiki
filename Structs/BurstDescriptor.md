@@ -14,7 +14,7 @@ struct FBurstDescriptor
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityType](./EntityType)|[EntityType](#entity-type)|The entity type of the munition.|
+|[FEntityType](EntityType)|[EntityType](#entity-type)|The entity type of the munition.|
 |int32|[Fuse](#fuse)|The fuse shall be specified by a 16-bit enumeration and specify the type of fuse the munition has.|
 |int32|[Quantity](#quantity)|Quantity shall represent the number of rounds fired in the burst for the munition specified.|
 |int32|[Rate](#rate)|The Rate shall represent the rounds per minute for the munition specified.|

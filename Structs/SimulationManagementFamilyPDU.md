@@ -12,7 +12,7 @@ struct FSimulationManagementFamilyPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/SimulationManagementFamilyPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1SimulationManagementFamilyPdu.html)
-* [PDUs/GRILL_PDU.h](./PDU)
+* [PDUs/GRILL_PDU.h](PDU)
 
 [Back to Top](#simulation-management-family-pdu)
 
@@ -22,8 +22,8 @@ struct FSimulationManagementFamilyPDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityID](./EntityID)|[OriginatingEntityID](#originatingentityid)|The site, application, and reference number of the originating simulation or entity.|
-|[FEntityID](./EntityID)|[ReceivingEntityID](#receivingentityid)|The site, application, and reference number of the receiving simulation or entity. This can be used to filter packets to the correct simulations/entities.|
+|[FEntityID](EntityID)|[OriginatingEntityID](#originatingentityid)|The site, application, and reference number of the originating simulation or entity.|
+|[FEntityID](EntityID)|[ReceivingEntityID](#receivingentityid)|The site, application, and reference number of the receiving simulation or entity. This can be used to filter packets to the correct simulations/entities.|
 
 [Back to Top](#simulation-management-family-pdu)
 

@@ -12,7 +12,7 @@ struct FDistributedEmissionsFamilyPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/DistributedEmissionsFamilyPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1DistributedEmissionsFamilyPdu.html)
-* [PDUs/GRILL_PDU.h](./PDU)
+* [PDUs/GRILL_PDU.h](PDU)
 
 [Back to Top](#distributed-emissions-family-pdu)
 

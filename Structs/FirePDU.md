@@ -12,7 +12,7 @@ struct FFirePDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/FirePdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1FirePdu.html)
-* [PDUs/WarfareFamily/GRILL_WarfareFamilyPDU.h](./WarfareFamilyPDU)
+* [PDUs/WarfareFamily/GRILL_WarfareFamilyPDU.h](WarfareFamilyPDU)
 
 [Back to Top](#fire-pdu)
 
@@ -22,11 +22,11 @@ struct FFirePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FBurstDescriptor](./BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
-|[FEventID](./EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
+|[FBurstDescriptor](BurstDescriptor)|[BurstDescriptor](#burstdescriptor)|Description of the detonation in the form of a munition descriptor, an explosion descriptor, or an expendable descriptor|
+|[FEventID](EventID)|[EventID](#eventid)|The event ID from the originating Fire PDU if one exist, otherwise the event number shall be 0.|
 |int64|[FireMissionIndex](#firemissionindex)|The index number of the fire mission.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EcefLocation](#eceflocation)|The location from which the munition was launched in world coordinates.|
-|[FEntityID](./EntityID)|[MunitionEntityID](#munitionentityid)|The ID of the munition or expendable entity.|
+|[FEntityID](EntityID)|[MunitionEntityID](#munitionentityid)|The ID of the munition or expendable entity.|
 |float|[Range](#range)|The range that an entity's fire control system has assumed in computing the fire control solution in meters. For systems where the range is unknown, range shall be 0|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[Velocity](#velocity)|The velocity of the fired munition at the point when the issuing simulation application intends the externally visable effects of the launch to first become apparent represented in world coordinates in meters per second.|
 

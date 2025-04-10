@@ -12,7 +12,7 @@ struct FEntityStateUpdatePDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/EntityStateUpdatePdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1EntityStateUpdatePdu.html)
-* [PDUs/EntityInfoFamily/GRILL_EntityInformationFamilyPDU.h](./EntityInformationFamilyPDU)
+* [PDUs/EntityInfoFamily/GRILL_EntityInformationFamilyPDU.h](EntityInformationFamilyPDU)
 
 [Back to Top](#entity-state-update-pdu)
 
@@ -22,9 +22,9 @@ struct FEntityStateUpdatePDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](./ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
+|[TArray](https://docs.unrealengine.com/5.1/en-US/API/Runtime/Core/Containers/TArray/)\<[FArticulationParameters](ArticulationParameters)\>|[ArticulationParameters](#articulationparameters)|A set of parameter values for each variable parameter record that is included.|
 |int32|[EntityAppearance](#entityappearance)|A series of enumerations used to describe the appearance of the entity according to SISO-REF-010-2015 UIDs 31-43.|
-|[FEntityID](./EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
+|[FEntityID](EntityID)|[EntityID](#entityid)|The site, application, and unique identifier for this entity.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EntityLinearVelocity](#entitylinearvelocity)|The entity's linear velocity in meters per second.|
 |[FVector](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FVector/)|[EcefLocation](#eceflocation)|The location of the entity in ECEF - double (64-bit) precision.|
 |[FRotator](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/Math/FRotator/)|[EntityOrientation](#entityorientation)|The orientation of the entity in Psi (Yaw), Theta (Pitch), Phi (Roll) - in radians.|

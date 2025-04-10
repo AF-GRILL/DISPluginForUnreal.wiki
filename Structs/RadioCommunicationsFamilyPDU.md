@@ -12,7 +12,7 @@ struct FRadioCommunicationsFamilyPDU
 * [CoreMinimal](https://docs.unrealengine.com/4.27/en-US/API/Runtime/Core/)
 * UObject/NoExportTypes.h
 * [\<dis6/RadioCommunicationsFamilyPdu.h\>](https://codedocs.xyz/open-dis/open-dis-cpp/classDIS_1_1RadioCommunicationsFamilyPdu.html)
-* [PDUs/GRILL_PDU.h](./PDU)
+* [PDUs/GRILL_PDU.h](PDU)
 
 [Back to Top](#radio-communications-family-pdu)
 
@@ -22,7 +22,7 @@ struct FRadioCommunicationsFamilyPDU
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityID](./EntityID.md)|[EntityID](#entityid)|The site, application, and unique identifier for the entity that is the source of the communication.|
+|[FEntityID](EntityID.md)|[EntityID](#entityid)|The site, application, and unique identifier for the entity that is the source of the communication.|
 |int32|[RadioID](#radioid)|The particular radio within an entity.|
 
 [Back to Top](#radio-communications-family-pdu)

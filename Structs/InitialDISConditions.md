@@ -14,7 +14,7 @@ struct FInitialDISConditions
 
 |Type|Name|Description|
 |---:|---|---|
-|[FEntityStatePDU](./EntityStatePDU)|[EntityStatePDU](#entitystatepdu)|The initial received Entity State PDU that this DIS entity was spawned from.|
+|[FEntityStatePDU](EntityStatePDU)|[EntityStatePDU](#entitystatepdu)|The initial received Entity State PDU that this DIS entity was spawned from.|
 |bool|[SpawnedFromNetwork](#spawnedfromnetwork)|Whether or not this DIS Entity was spawned from a received network packet.|
 
 [Back to Top](#initial-dis-conditions)
@@ -26,7 +26,7 @@ struct FInitialDISConditions
 |Name|Description|
 |---|---|
 |[FInitialDISConditions](#finitialdisconditions)()|Default constructor|
-|[FInitialDISConditions](#finitialdisconditions-1)([FEntityStatePDU](./EntityStatePDU) EntityStatePDU, bool SpawnedFromNetwork)|Constructor that takes in an Entity State PDU and a boolean.|
+|[FInitialDISConditions](#finitialdisconditions-1)([FEntityStatePDU](EntityStatePDU) EntityStatePDU, bool SpawnedFromNetwork)|Constructor that takes in an Entity State PDU and a boolean.|
 
 [Back to Top](#initial-dis-conditions)
 
@@ -84,7 +84,7 @@ Constructor that takes in an Entity State PDU and a boolean.
 
 |Parameter|Description|
 |---|---|
-|EntityStatePDU|The initial received [FEntityStatePDU](./EntityStatePDU) that this DIS entity was spawned from.|
+|EntityStatePDU|The initial received [FEntityStatePDU](EntityStatePDU) that this DIS entity was spawned from.|
 |SpawnedFromNetwork|Whether or not this DIS Entity was spawned from a received network packet.|
 
 [Back to Top](#initial-dis-conditions)
